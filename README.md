@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [BlindOracle](https://craigmbrown.com/blindoracle/)
+
+- **Offers:** Verifiable agent commerce: ERC-8004 agent passports, x402 payments settled in USDC on Base, delegation-proof chains and MASSAT security audits
+- **Access:** Streamable HTTP at `https://api.craigmbrown.com/v2/?src=sylviangth_awesome_remote_mcp_servers`. No authentication to connect or browse (`list_services` is free); paid tools return an x402 payment-required result payable in USDC on Base. Source: https://github.com/craigmbrown/blindoracle-mcp
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
