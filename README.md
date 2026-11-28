@@ -40,6 +40,7 @@ This repository showcases these plug-and-play MCP endpoints that can instantly e
 - 🎥 [Media & Content](#media--content) - Media processing and content management
 - 💳 [Payments & Commerce](#payments--commerce) - Payment processing and e-commerce solutions
 - 💹 [Finance & Crypto](#finance--crypto) - Financial services and cryptocurrency
+- 📝 [Productivity](#productivity) - Everyday document and government form tools
 
 ## Who's Behind This Repo
 
@@ -1380,6 +1381,13 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Hosted service for making small personalized browser games from a sender's description of the recipient's habits, interests or inside jokes. Free use is within daily allowances. Optional subscriptions include more games and editing.
 - **Access:** Connect to `https://playablegift.com/mcp` over Streamable HTTP. No sign in is needed. See the [agent guide](https://playablegift.com/agents) for setup and tool details.
+
+### Productivity
+
+#### [forms.](https://formsdot.com)
+
+- **Offers:** Fill official IRS, USCIS and U.S. passport forms as a PDF from chat (W-9, W-4, 1040, DS-82 and others). Preview is free; $4.90 per form after review.
+- **Access:** Connect any MCP client to `https://app.formsdot.com/mcp` (Streamable HTTP, no authentication). [Setup](https://github.com/benjammartin/formsdot-mcp)
 
 ## Auto Counter
 
