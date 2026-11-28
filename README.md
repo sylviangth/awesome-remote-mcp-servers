@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [InfraRabbit](https://infrarabbit.com)
+
+- **Offers:** Published list prices of VPS plans, GPU hours and LLM tokens, archived daily, with price history, dated changes, source URL and read date. Read-only.
+- **Access:** Free public endpoint at `https://infrarabbit.com/mcp` (Streamable HTTP); no account or API key required. Setup per client at https://github.com/InfraRabbit/mcp
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
