@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [Bundle MCP](https://bundle.direct/docs/mcp)
+
+- **Offers:** Read and work with a Bundle team workspace: search and post messages, create and update pages and database tasks, manage calendar events, and read and draft mail
+- **Access:** Connect to `https://app.bundle.direct/mcp` over Streamable HTTP with OAuth 2.1; choose one workspace and the permissions to grant. A paid Bundle workspace is required ($49.99/month flat, 14-day trial, no card). Mail is turned on per workspace by request. [Setup guide](https://bundle.direct/docs/mcp)
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
