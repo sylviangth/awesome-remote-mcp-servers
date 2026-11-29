@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [Beamfar MCP](https://beamfar.com/mcp-server)
+
+- **Offers:** Read-only external website monitoring and security inspection from two EU regions (Germany & Finland): uptime incidents, TLS/domain expiry, DNS/DMARC drift, SEO/noindex changes, leaked frontend secrets, CISA KEV advisories, and monthly client reports (16 tools)
+- **Access:** Connect Streamable HTTP at `https://api.beamfar.com/mcp` with OAuth 2.1 sign-in or a read-only Bearer API key. Permanent Free plan included (no credit card required); paid plans start at €19/month. [Setup guide](https://beamfar.com/mcp-server)
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
