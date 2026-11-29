@@ -188,7 +188,7 @@ See MindPal agents use other hosted MCP servers:
 
 #### [Nubbo](https://nubbo.app/integrations/mcp/)
 
-- **Offers:** Take control of your object storage from Claude, ChatGPT or Cursor. Works with any S3-compatible storage.
+- **Offers:** Take control of your object storage from your AI assistant. Works with any S3-compatible storage.
 - **Access:** Included in the Pro and Teams plans. Connect to `https://api.nubbo.app/mcp` (Streamable HTTP) with OAuth or a Nubbo API key; see the [MCP documentation](https://nubbo.app/integrations/mcp/).
 
 ### Data & Analytics
