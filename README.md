@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Keenable](https://docs.keenable.ai/mcp-server)
+
+- **Offers:** Web search and page fetch as clean markdown for AI agents (`search_web_pages`, `fetch_page_content`)
+- **Access:** Streamable HTTP at `https://api.keenable.ai/mcp` with an `X-API-Key` header. A keyless public endpoint is also available at `https://api.keenable.ai/mcp-public`. Get an API key at [keenable.ai](https://keenable.ai). Docs: [docs.keenable.ai/mcp-server](https://docs.keenable.ai/mcp-server)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
