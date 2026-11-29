@@ -186,6 +186,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read and write Rowflare bases (open-source Airtable alternative): describe bases, query, create, update and delete records, aggregate values, and manage tables, fields, views, automations and dashboards
 - **Access:** Free plan available. Create a personal access token in Rowflare Settings, then connect to `https://app.rowflare.com/mcp` (Streamable HTTP) with header `Authorization: Bearer <token>`. Self-hosted instances serve the same endpoint at `https://<your-instance>/mcp`.
 
+#### [Nubbo](https://nubbo.app/integrations/mcp/)
+
+- **Offers:** Take control of your object storage from your AI assistant. Works with any S3-compatible storage.
+- **Access:** Included in the Pro and Teams plans. Connect to `https://api.nubbo.app/mcp` (Streamable HTTP) with OAuth or a Nubbo API key; see the [MCP documentation](https://nubbo.app/integrations/mcp/).
+
 ### Data & Analytics
 
 #### [fmcg.network](https://fmcg.network)
