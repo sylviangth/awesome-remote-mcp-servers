@@ -582,6 +582,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 18 tools to list, search, add, edit and practise words in the user's own Lexpad vocabulary notebook; quiz answers given in chat are recorded as practice and move each word's review schedule. Free on every Lexpad plan within fair-use limits
 - **Access:** Add `https://api.lexpad.app/mcp` as a custom connector in ChatGPT or Claude (or `claude mcp add --transport http lexpad https://api.lexpad.app/mcp`) and approve on a Lexpad page (OAuth 2.1 with PKCE); needs a free Lexpad account
 
+#### [DeNasty Memory](https://denasty.me)
+
+- **Offers:** One shared memory per project for AI coding tools: recall, remember, forget, list projects, project brief and personal preferences. Centralized hosted service (Denha Nexus s.r.o.), not end-to-end encrypted; secret removal is pattern-based.
+- **Access:** Add `https://denasty.me/v1/mcp` (Streamable HTTP) to your MCP client and sign in with GitHub or Google (OAuth 2.1), or use a personal token. Free to sign up; setup guide at https://denasty.me/connect and https://github.com/notformal/denasty-mcp
+
 ### Marketing & CRM
 
 #### [datavessel MCP](https://datavessel.io/mcp)
