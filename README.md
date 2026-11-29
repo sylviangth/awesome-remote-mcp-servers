@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [LogBrew](https://logbrew.co)
+
+- **Offers:** Error tracking with logs and traces. Search issues and read the stack trace, logs, trace, release, and affected users behind each one. Resolve, assign, or archive issues with an optional write scope
+- **Access:** Add `https://logbrew.co/mcp` as a remote MCP server over Streamable HTTP and sign in with OAuth. Generous free tier with 100k errors and 50 GB of logs a month, no card needed. Setup guide at https://docs.logbrew.co/guides/mcp
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
