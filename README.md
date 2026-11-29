@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [Widejoin](https://widejoin.com/)
+
+- **Offers:** WordPress site management for AI agents: typed tools for 8 page builders, WooCommerce and 4 SEO plugins, plugin and theme setup, and settings. Every change is recorded and most can be undone in one call; deletes, plugin, theme and payment changes wait for a person by default
+- **Access:** Server available at `https://widejoin.com/mcp` with OAuth or a console token (free account at widejoin.com/sign-up). The free Widejoin plugin is installed on the WordPress site once. Free tier of 300 tool calls a day; Pro add-on from $99 a year. Docs: [widejoin.com/docs/connect](https://widejoin.com/docs/connect/)
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
