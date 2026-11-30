@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Publora](https://publora.com)
+
+- **Offers:** Draft, schedule and publish social posts to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram; upload media, read post and profile stats, comment and react on LinkedIn, and manage client workspaces with approvals for agencies (70+ tools). Free Starter plan includes MCP access; paid plans available
+- **Access:** Server available at `https://mcp.publora.com/mcp` (Streamable HTTP). Sign in with OAuth 2.1 (dynamic client registration, no API key), or send an `sk_` API key from the Publora dashboard as `Authorization: Bearer`. [Setup guide](https://docs.publora.com/mcp/client-setup)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
