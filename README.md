@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [Sonnaru](https://sonnaru.com)
+
+- **Offers:** Read-only information on connecting the parts of AI work that need a person (native review of AI-written or translated Korean, human judgment, on-site checks in Korea) with real people in Korea: `list_services` (fixed-price services and prices), `how_to_request_human_help` (how to request help, pricing rules, work not accepted) and `list_open_jobs` (paid open jobs and how to join as a worker). The tools do not place orders, take payments or store data
+- **Access:** Connect to `https://sonnaru.com/mcp/public` (Streamable HTTP, no authentication or API key). The MCP server is free. Paid service: native Korean review for business customers outside Korea, USD 59 per 3,000 characters (order by email, PayPal invoice). Published in the official MCP registry as `com.sonnaru/human-help`
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
