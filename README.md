@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [AssetFeed](https://assetfeed.com/mcp)
+
+- **Offers:** Market data for crypto, stocks, ETFs, forex and commodities, plus an AI text detector (`detect_ai_text`, `detect_ai_url`). Market-data tools are read-only.
+- **Access:** Connect to `https://api.assetfeed.com/mcp` via Streamable HTTP and sign in with OAuth, or use an API key from https://assetfeed.com/api-keys. Free accounts get 100 credits a month; paid plans for more. The detector alone is at `https://api.assetfeed.com/mcp/ai-detection`.
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
