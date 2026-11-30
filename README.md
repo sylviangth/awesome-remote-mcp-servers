@@ -169,6 +169,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Runs a containerized GPU job on a rented cloud machine under a hard dollar cap and returns the files it writes, with their SHA-256 hashes. Seven tools: a free estimate (expected price, time limit, whether prepaid credit covers it), submit, status, results, job list, dataset measurement and cancel
 - **Access:** Streamable HTTP endpoint at `https://symbioza.dev/mcp`. OAuth 2.1 sign-in in the browser (dynamic client registration, no API key). Estimates are free; running a job spends prepaid credit, never more than the job's budget. Pricing: https://symbioza.dev/pricing. Docs: https://symbioza.dev/agent
 
+#### [NodeRings](https://docs.noderings.com/docs/client-guides/mcp)
+
+- **Offers:** Search and compare hosting plans on the NodeRings cloud hosting marketplace, then manage virtual machines, one-click apps, DNS (GeoDNS) records and support tickets from an AI assistant
+- **Access:** Server available at `https://mcp.noderings.com/mcp` (Streamable HTTP) with OAuth 2.0 authorization code and PKCE. Official MCP Registry: `com.noderings/mcp`. Docs: https://docs.noderings.com/docs/client-guides/mcp. Product page: https://noderings.com/mcp
+
 ### Databases & Storage
 
 #### [Egnyte MCP](https://developers.egnyte.com/docs/Remote_MCP_Server)
