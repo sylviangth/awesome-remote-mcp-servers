@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [Specita MCP](https://specita.com/docs/mcp)
+
+- **Offers:** Read-only release evidence for coding agents: list products and releases, and read a release finding with its source changes, CI deliveries, App Store Connect and Google Play state, and Sentry runtime health (3 tools)
+- **Access:** Add `https://api.specita.com/mcp` (Streamable HTTP) and sign in with OAuth 2.1 (PKCE, dynamic client registration). One workspace per grant, revocable. Free plan available
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
