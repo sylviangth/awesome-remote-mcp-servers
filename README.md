@@ -171,7 +171,7 @@ See MindPal agents use other hosted MCP servers:
 
 #### [NodeRings](https://docs.noderings.com/docs/client-guides/mcp)
 
-- **Offers:** Search and compare hosting plans on the NodeRings cloud hosting marketplace, then manage virtual machines, one-click apps, DNS (GeoDNS) records and support tickets from an AI assistant
+- **Offers:** Search and compare hosting plans on the NodeRings cloud hosting marketplace, then manage virtual machines, snapshots, DNS zones and records, and support tickets from an AI assistant
 - **Access:** Server available at `https://mcp.noderings.com/mcp` (Streamable HTTP) with OAuth 2.0 authorization code and PKCE. Official MCP Registry: `com.noderings/mcp`. Docs: https://docs.noderings.com/docs/client-guides/mcp. Product page: https://noderings.com/mcp
 
 ### Databases & Storage
