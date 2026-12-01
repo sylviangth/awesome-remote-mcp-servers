@@ -1381,6 +1381,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Hosted service for making small personalized browser games from a sender's description of the recipient's habits, interests or inside jokes. Free use is within daily allowances. Optional subscriptions include more games and editing.
 - **Access:** Connect to `https://playablegift.com/mcp` over Streamable HTTP. No sign in is needed. See the [agent guide](https://playablegift.com/agents) for setup and tool details.
 
+#### [TypeMatchup](https://www.typematchup.org/)
+
+- **Offers:** Look up a Pokémon’s types, check weaknesses and resistances for dual-type defenders, and calculate the damage multiplier for a chosen attacking type.
+- **Access:** Connect to `https://www.typematchup.org/api/mcp` over Streamable HTTP. The five read-only tools are free to use without an account or API key.
+
 ## Auto Counter
 
 This repository automatically tracks the number of MCP servers listed. The counter is updated automatically via GitHub Actions whenever the README is modified, or you can run the update scripts manually:
