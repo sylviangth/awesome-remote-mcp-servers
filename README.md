@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [Quest: Hire a Human](https://hireahuman.quest/agents)
+
+- **Offers:** Hire verified local humans for real-world tasks an AI agent can't do: errands, in-person checks, on-site photos and event help. Post a quest, read and answer humans' questions, review offers, hire (returns a payment link the user pays themselves) and track the hire
+- **Access:** Remote MCP server at `https://mcp.hireahuman.quest/mcp` (Streamable HTTP). Sign in with OAuth 2.1 (dynamic client registration) or send a Quest API key. No fee to post; a booking fee applies when you hire. Listed in the official MCP Registry as `quest.hireahuman/quest`
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
