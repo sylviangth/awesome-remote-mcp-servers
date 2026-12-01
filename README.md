@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Signal8](https://signal8.ai/mcp)
+
+- **Offers:** Read-only SEC filing data and market data for US-listed companies: dilution snapshots (warrants, convertibles, shelf registrations, ATM programs, cash runway), insider and institutional ownership, congressional and executive-branch trades, FEC campaign finance, float, short interest, trading halts and reverse splits
+- **Access:** Connect to `https://mcp.signal8.ai/mcp` via Streamable HTTP and sign in with OAuth, or send a Signal8 API key as a Bearer token. A free Signal8 account gets 10 calls a day over OAuth; Signal8 Pro ($29.50/month) covers every tool ([pricing](https://signal8.ai/pro))
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
