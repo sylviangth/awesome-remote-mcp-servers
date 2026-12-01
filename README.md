@@ -582,6 +582,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 18 tools to list, search, add, edit and practise words in the user's own Lexpad vocabulary notebook; quiz answers given in chat are recorded as practice and move each word's review schedule. Free on every Lexpad plan within fair-use limits
 - **Access:** Add `https://api.lexpad.app/mcp` as a custom connector in ChatGPT or Claude (or `claude mcp add --transport http lexpad https://api.lexpad.app/mcp`) and approve on a Lexpad page (OAuth 2.1 with PKCE); needs a free Lexpad account
 
+#### [ilolink](https://ilolink.com/mcp)
+
+- **Offers:** Publish documents (Markdown, HTML, PDF, JSON, CSV, diagrams, images) to shareable links and read their analytics (views, comments), plus a shared team registry of skills, specs, plans, runbooks and decisions that agents list, read, write and propose changes to. 23 tools
+- **Access:** Remote endpoint at `https://mcp.ilolink.com/mcp` (Streamable HTTP) with OAuth 2.1 sign-in in the browser, no API key. Free for one person; team plans are a one-time payment. Docs at https://ilolink.com/mcp
+
 ### Marketing & CRM
 
 #### [datavessel MCP](https://datavessel.io/mcp)
