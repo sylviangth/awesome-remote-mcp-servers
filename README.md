@@ -990,6 +990,10 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
+#### [OpenRadar](https://openradar.fun)
+
+- **Offers:** Searches an aggregated, deduplicated feed of job vacancies and freelance gigs collected from Telegram channels and 80+ ATS vendors (Greenhouse, Lever, Ashby, Workday), returning each lead with its original post URL, plus salary estimates and market aggregates
+- **Access:** Free Streamable HTTP endpoint at `https://openradar.fun/mcp`; no account or API key required. Docs at [openradar.fun/docs](https://openradar.fun/docs)
 
 ### Communication & Collaboration
 
