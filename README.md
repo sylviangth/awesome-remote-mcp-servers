@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [Telofy MCP](https://telofy.de/integrationen/mcp-server)
+
+- **Offers:** Calls, caller requests, appointments and absences from a Telofy AI phone receptionist account (German-language SMB telephony, EU-hosted). Read-only by default; optional scopes let the assistant maintain the contact list and enter absences. It can never place calls.
+- **Access:** Server at `https://telofy.app/mcp` (Streamable HTTP) with OAuth sign-in and consent, or `https://api.telofy.app/mcp` with an API key as `Authorization: Bearer tlfy_...`. Paid plans from 79 EUR/month. Published in the official MCP registry as `app.telofy/telofy`.
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
