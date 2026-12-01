@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [DilutionScan](https://dilutionscan.com/ai-agents)
+
+- **Offers:** Read-only dilution research for small-cap US-listed companies from SEC filings: warrants, convertibles, preferred stock, shelf registrations, ATM programs, equity lines, baby-shelf capacity, cash runway, float and reverse splits, with each figure cited to the filing it came from (37 tools)
+- **Access:** Connect to `https://mcp.dilutionscan.com/mcp` via Streamable HTTP and sign in with OAuth. Requires the DilutionScan plan ($14.99/month) or Signal8 Pro ([pricing](https://dilutionscan.com/pricing))
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
