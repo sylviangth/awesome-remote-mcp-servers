@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Truth Signal](https://truthsignal.com/mcp)
+
+- **Offers:** Checks whether a business is legitimate from its website address: a truth score and the public evidence behind it (company register, review sites, domain history, email security, breaches), each fact with its date and source
+- **Access:** Free Streamable HTTP endpoint at `https://truthsignal.com/mcp`; no account or API key required for a daily allowance, and a key gives more. Setup for each client: [truthsignal.com/mcp](https://truthsignal.com/mcp)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
