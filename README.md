@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Appalize](https://www.appalize.com/docs/mcp)
+
+- **Offers:** App Store Optimization and app marketing for iOS and Android: keyword research and rank tracking, store listing audits and metadata, competitor and top chart data, review analysis, Apple Ads management, and App Store Connect / Google Play operations (467 tools). Read-only access available
+- **Access:** Server available at `https://api.appalize.com/api/mcp` (Streamable HTTP) with OAuth 2.1 sign-in (dynamic client registration + PKCE), or an API key in `X-API-Key`. Free plan with 50 calls per day; paid plans raise the limit. Setup: [github.com/appalize/appalize-mcp](https://github.com/appalize/appalize-mcp)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
