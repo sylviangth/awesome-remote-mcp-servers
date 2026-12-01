@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [SplitScanner](https://splitscanner.com/ai-agents)
+
+- **Offers:** Read-only reverse stock split research for US-listed companies: the upcoming calendar with each split's stage, ratio and approval route, ended and abandoned splits, split history, price moves after past splits, float and exchange listing standards, with each row cited to the SEC filing or exchange notice it came from (25 tools)
+- **Access:** Connect to `https://mcp.splitscanner.com/mcp` via Streamable HTTP and sign in with OAuth. Requires a SplitScanner subscription ($9.99/month) or Signal8 Pro ([pricing](https://splitscanner.com/pricing))
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
