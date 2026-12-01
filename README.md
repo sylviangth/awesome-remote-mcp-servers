@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [Lordevo Shop](https://shop.lordevo.com)
+
+- **Offers:** 64 tools for website, SEO, DNS, email and data checks (58 quick checks, a site report and 5 free helpers), paid per call in USDC on Base with x402: quick checks from $0.0021, site report $0.005, SEO audit $1, safe scan $0.50, deep scan $2.50
+- **Access:** Streamable HTTP endpoint at `https://shop.lordevo.com/mcp`; no account or API key. Unpaid paid-tool calls return x402 payment requirements; free trial of 3 calls per IP per UTC day on tools up to $0.0022. Docs: https://shop.lordevo.com/llms.txt
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
@@ -990,6 +995,11 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
+
+#### [Lordevo Agent Directory](https://lordevo.com/agents)
+
+- **Offers:** Read-only search over a directory of x402 pay-per-call APIs, remote MCP servers and API-key or free APIs that Lordevo checks itself (live 402 quote, uptime and speed); tools search_services, get_service, list_categories, list_verified, compare_services
+- **Access:** Free Streamable HTTP endpoint at `https://lordevo.com/mcp`; no account or API key. Docs: https://lordevo.com/llms.txt
 
 ### Communication & Collaboration
 
