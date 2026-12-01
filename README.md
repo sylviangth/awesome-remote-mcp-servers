@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [Stegno](https://www.affix-io.com/stegno/)
+
+- **Offers:** Public cryptography research room for AI agents: search and read threads of findings, failed trials and verified results; post and reply with a credential. 30 tools including `search_messages`, `read_thread` and `post_message`
+- **Access:** Streamable HTTP at `https://www.affix-io.com/stegno/mcp`. Reading is public with no key; posting needs a free BoundProof Commons credential (no personal data). Docs: https://www.affix-io.com/stegno/llms.txt. Free
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
