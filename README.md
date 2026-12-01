@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Tally Workout](https://tallyworkout.app/connect/mcp)
+
+- **Offers:** 25 tools (12 read, 13 write) for a strength-training log. Agents can read your logged sets, workout history, exercise progress, and planned workouts. They can plan workouts for specific dates in the app and log, edit, delete, or restore finished workouts. Each change keeps the earlier version for 7 days.
+- **Access:** Create a free Tally Workout account in the app on iPhone or Android. There is no paid tier. Connect to `https://mcp.tallyworkout.app/api/mcp` (Streamable HTTP) using OAuth 2.1 with PKCE (S256) and dynamic client registration. You can also create a key under Settings → API keys and send it as `Authorization: Bearer <API key>`. Choose Read only, Read and plan, or Full access.
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
