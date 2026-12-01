@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Suapea](https://suapea.com/developers)
+
+- **Offers:** Independent Spanish electricity data and bill analysis (not an energy retailer and unrelated to Swap Energia): hourly PVPC prices from REE/OMIE, monthly CC BY 4.0 price index, 2.0TD tariff glossary, market overview, and user-authorized PDF invoice analysis.
+- **Access:** Free public endpoint at `https://api.suapea.com/api/v1/public/gpt/mcp` (Streamable HTTP, JSON-RPC 2.0); no account or API key required for public read tools. Docs at https://suapea.com/developers and manifest at https://suapea.com/.well-known/mcp.json
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
