@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [IncoDesk MCP](https://incodesk.com/)
+
+- **Offers:** China 18-digit USCC supplier verification, 5,613 WCO 6-digit HS code tariff lookup, and EXW/FOB/CIF/DDP landed-cost modeling for cross-border importers
+- **Access:** Streamable HTTP endpoint at `https://incodesk.com/api/mcp` ([GitHub repo](https://github.com/yinghang815-create/incodesk-mcp)). Free baseline lookups with no signup required; optional bearer token for higher rate limits.
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
