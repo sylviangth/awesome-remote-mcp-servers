@@ -532,7 +532,7 @@ See MindPal agents use other hosted MCP servers:
 
 #### [Sandscale](https://mcp.sandscale.dev/mcp)
 
-- **Offers:** Creates a Firecracker microVM sandbox per task, runs commands in it and moves files in and out, with every call recorded in an audit log
+- **Offers:** Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.
 - **Access:** Streamable HTTP endpoint at `https://mcp.sandscale.dev/mcp` with OAuth 2.1 (sign in with a Sandscale account; free plan available)
 
 ### Knowledge & Memory
