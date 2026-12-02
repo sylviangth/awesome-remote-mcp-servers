@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Telo Health by BlynkAI](https://telo.blynkai.app/)
+
+- **Offers:** Queries sleep, activity, workouts, readiness scores, and health log entries synced from Apple Health to Telo.
+- **Access:** Connect to `https://api.incubator.blynkai.app/v1/health/mcp` using Streamable HTTP and OAuth. Telo for iPhone is required to sync data and generate a pairing code. See the [connection guide](https://telo.blynkai.app/apple-health-mcp/) for data coverage and access controls.
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
