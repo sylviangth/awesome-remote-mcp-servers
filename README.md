@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [SoldFetch](https://soldfetch.com)
+
+- **Offers:** Search public eBay sold and active listings, browse categories, and retrieve item details. Sold results report displayed prices, which may differ from final accepted offers. SoldFetch is not affiliated with eBay.
+- **Access:** Connect to `https://soldfetch.com/api/mcp` via Streamable HTTP with a SoldFetch API key. New accounts get 100 one-time free units, followed by [paid plans](https://soldfetch.com/pricing). See the [connection guide](https://github.com/ecom-crawl/soldfetch-mcp#connect).
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
