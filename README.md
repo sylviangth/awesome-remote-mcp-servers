@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [MultiPush](https://multi-push.com/docs/mcp)
+
+- **Offers:** Social media scheduling for Facebook, Instagram, X, Threads, LinkedIn and Bluesky: queue posts, review and approve drafts, and post or skip drafted replies to people asking for what you do on Threads and Bluesky
+- **Access:** Connect to `https://multi-push.com/mcp` (Streamable HTTP) with OAuth 2.1 sign-in, or a MultiPush API key as a Bearer token. 7-day free trial, then paid plans from $19/month; sign up at https://multi-push.com
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
