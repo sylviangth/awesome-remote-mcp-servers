@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Agnost AI](https://docs.agnost.ai/agnost-mcp-server)
+
+- **Offers:** Production analytics for your own AI agents and MCP servers: conversations, tool-call failures, errors, cost and patterns (plain-English checks judged over whole conversations), an architecture map of how agents are wired, and a tool that integrates Agnost into the current codebase
+- **Access:** Connect to `https://mcp.agnost.ai/mcp` (Streamable HTTP) and sign in with Google via OAuth 2.1 with dynamic client registration, no API key needed; new accounts get a free project. Codex: `codex mcp add agnost-ai --url https://mcp.agnost.ai/mcp`
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
