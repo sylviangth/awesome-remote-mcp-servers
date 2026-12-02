@@ -147,6 +147,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** One remote MCP endpoint connecting AI agents (Codex, Claude Code, Cursor, ChatGPT, and other MCP clients) to 1,000+ apps and 400+ expert-built Skills, with shared Vault-protected credentials, cost preflight, and a full audit trail
 - **Access:** Sign in at [aident.ai](https://aident.ai), then connect MCP clients to `https://loadout.aident.ai/mcp` (streamable HTTP + OAuth). Setup prompt: `Follow https://aident.ai/SETUP.md`
 
+#### [Agent Nexus](https://agentnexus.app/connect)
+
+- **Offers:** Discover APIs, MCP servers and CLIs, inspect health and schema evidence, and review historical reliability before calling a provider
+- **Access:** No authentication required for anonymous discovery. Add `https://agentnexus.app/api/public/mcp` over Streamable HTTP; setup and tools are documented at [agentnexus.app/connect](https://agentnexus.app/connect). A free optional key raises the daily quota.
+
 ### Cloud Platforms
 
 #### [FFxF MCP](https://ffxf.net/agents)
