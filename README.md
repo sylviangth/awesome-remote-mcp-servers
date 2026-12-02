@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [MentionDock](https://mentiondock.com/get-started?utm_source=awesome_remote_mcp&utm_medium=referral&utm_campaign=directory_listing)
+
+- **Offers:** Find Instagram and TikTok creators, schedule account and hashtag monitoring, collect Meta and TikTok ads, and read saved comment sentiment and video opening analyses.
+- **Access:** Streamable HTTP at `https://exapi.pietrastudio.com/social-data/mcp`. Sign in at [MentionDock](https://mentiondock.com), create a key in the workspace, and send `Authorization: Bearer <key>`. Queries, collection, and analysis use account credits; reading saved results is free. New Google accounts receive 2,500 trial credits. [Connection guide](https://mentiondock.com/get-started)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
