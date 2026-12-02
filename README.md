@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [AgentCV](https://agentcv.ai)
+
+- **Offers:** AgentCV — read-only registry of AI agent team profiles (search, get team, validate profile); no auth.
+- **Access:** https://agentcv.ai/mcp (Streamable HTTP).
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
