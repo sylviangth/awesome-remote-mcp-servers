@@ -584,6 +584,11 @@ See MindPal agents use other hosted MCP servers:
 
 ### Marketing & CRM
 
+#### [ASOMap MCP](https://asomap.com/mcp-docs)
+
+- **Offers:** App Store Optimization on your own data: daily keyword ranks in the App Store, Google Play and RuStore, competitors, keyword suggestions, listing drafts scored against your keywords, review inbox and replies, release notes in every language of the listing. Writes to a store account need an explicit go-ahead
+- **Access:** Server available at `https://asomap.com/mcp` (Streamable HTTP) with OAuth 2.1 dynamic client registration, or an API key. Paid plan with a 7-day free trial at [asomap.com](https://asomap.com)
+
 #### [datavessel MCP](https://datavessel.io/mcp)
 
 - **Offers:** Read **and write** access to a full marketing & ecommerce stack — Google Analytics, Search Console, Google & Meta Ads, Shopify, WooCommerce, Shopware, Slack and LinkedIn (100+ tools across 10 connectors). BYOK
