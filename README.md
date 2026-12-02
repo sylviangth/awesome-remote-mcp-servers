@@ -375,7 +375,7 @@ See MindPal agents use other hosted MCP servers:
 
 #### [AI Science Tracker](https://aisciencetracker.org/)
 
-- **Offers:** Read-only search of a curated catalog of about 5,000 AI-enabled scientific discoveries since 2020 (by topic, DOI, year, field or organization), each with its original paper or announcement and evidence caveats, plus a separate collection of publicly disclosed vulnerabilities found with AI (by CVE ID, product or AI system)
+- **Offers:** Read-only search of a curated catalog of about 5,400 AI-enabled scientific discoveries (by topic, DOI, year, field or organization), each with its original paper or announcement and evidence caveats, plus open research questions from recent papers, AI math attack results on open math problems, and public vulnerabilities (any CVE or OSV ID)
 - **Access:** Free public endpoint at `https://mcp.aisciencetracker.org/mcp` (Streamable HTTP); no account or API key required. Claude Code: `claude mcp add --transport http ai-science-tracker https://mcp.aisciencetracker.org/mcp`. Docs at https://github.com/marcello-pichini/ai-science-tracker/blob/main/mcp/README.md
 
 ### Developer Tools
