@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Desearch MCP](https://desearch.ai/)
+
+- **Offers:** Web search, X search, and public web page extraction.
+- **Access:** Connect to `https://mcp.desearch.ai/mcp` over Streamable HTTP. For tool calls, get a [Desearch API key](https://console.desearch.ai/api-keys) and send `Authorization: Bearer <DESEARCH_API_KEY>`. [Pay-as-you-go API pricing](https://desearch.ai/pricing).
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
