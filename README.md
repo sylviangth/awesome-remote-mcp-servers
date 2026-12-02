@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [AI Training Pay](https://www.aitrainingpay.com/developers#mcp)
+
+- **Offers:** Search open AI training jobs (RLHF, model evaluation, data annotation, expert review) from 16 platforms by field, language, country and listed pay; pay medians by field and platform; new roles; whether a platform is legit (who runs it, how it pays, lawsuits)
+- **Access:** Free, no sign-in. Add `https://www.aitrainingpay.com/api/mcp` (Streamable HTTP) to your MCP client
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
