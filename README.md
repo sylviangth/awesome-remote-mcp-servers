@@ -375,7 +375,7 @@ See MindPal agents use other hosted MCP servers:
 
 #### [MuniMCP](https://munimcp.com)
 
-- **Offers:** Normalized US municipal building permit search, statewide multi-city search, and permit detail lookups across 175 cities (48 states/DC) and 7 portal platforms with 6-hour health monitoring
+- **Offers:** Normalized US municipal building permit search, statewide multi-city search, and permit detail lookups across 200 US cities (all 50 states/DC) and 7 portal platforms with 6-hour health monitoring
 - **Access:** Connect directly to `https://munimcp.com/v1/mcp/municipal_permits_v1` (Streamable HTTP) with no API key for free discovery and 10 preview searches/day; paid Bearer API keys available for Starter ($29/mo) and Pro ($199/mo) at https://munimcp.com/docs
 
 ### Developer Tools
