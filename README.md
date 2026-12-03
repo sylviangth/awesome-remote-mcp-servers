@@ -582,6 +582,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 18 tools to list, search, add, edit and practise words in the user's own Lexpad vocabulary notebook; quiz answers given in chat are recorded as practice and move each word's review schedule. Free on every Lexpad plan within fair-use limits
 - **Access:** Add `https://api.lexpad.app/mcp` as a custom connector in ChatGPT or Claude (or `claude mcp add --transport http lexpad https://api.lexpad.app/mcp`) and approve on a Lexpad page (OAuth 2.1 with PKCE); needs a free Lexpad account
 
+#### [ValorBrain](https://valorbrain.com.br/en/?utm_source=awesome-remote-mcp-servers&utm_medium=diretorio&utm_campaign=autoridade)
+
+- **Offers:** Shared memory for teams of people and AI agents: facts with source, version and validity, decisions and handoffs that Claude Code, Codex, Cursor, Gemini CLI and other MCP clients read and write in the same workspace, with per-source permissions and an audit trail
+- **Access:** Add `https://mcpbrain.valor.digital/mcp` (Streamable HTTP) as a remote MCP server and sign in with OAuth 2.1 (dynamic client registration), or send a `vbm_` token from the dashboard as a bearer token. Setup: https://valorbrain.com.br/en/connect.md. Free plan for one person and one project; paid plans from US$39/month
+
 ### Marketing & CRM
 
 #### [datavessel MCP](https://datavessel.io/mcp)
