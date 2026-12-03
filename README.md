@@ -533,7 +533,7 @@ See MindPal agents use other hosted MCP servers:
 #### [Cnamio](https://cnamio.com)
 
 - **Offers:** Custom domains for a SaaS app's users: finds the domain's DNS provider, creates the records with a provider API token the domain owner supplies or returns the exact records to copy, confirms propagation on the authoritative nameservers and sends a signed webhook. Existing DNS records are never deleted
-- **Access:** Add `https://api.cnamio.com/mcp` (Streamable HTTP) as a remote MCP server. The integration guide, a sandbox session and sign-up work without credentials; the domain tools use OAuth 2.1, or HTTP Basic with the application id and secret. A free plan is available; plans are listed at [cnamio.com/pricing](https://cnamio.com/pricing). Setup: [cnamio.com/agents](https://cnamio.com/agents)
+- **Access:** Add `https://api.cnamio.com/mcp` (Streamable HTTP) as a remote MCP server. The integration guide, a sandbox session and sign-up work without credentials; the domain tools use OAuth 2.1, or HTTP Basic with the application id and secret. Pay as you go: no monthly fee, the first 10 domains a month free, then US$1.50 per domain connected, with a monthly cap you set; plans are listed at [cnamio.com/pricing](https://cnamio.com/pricing). Setup: [cnamio.com/agents](https://cnamio.com/agents)
 
 ### Knowledge & Memory
 
