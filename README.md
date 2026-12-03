@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [Watchlog MCP](https://www.watchlog.dev)
+
+- **Offers:** Track watch prices, by reference number or single listing, with a scheduled watchlist, price history and alerts
+- **Access:** Connect to `https://www.watchlog.dev/api/mcp` (Streamable HTTP) with OAuth, or send your API key as `Authorization: Bearer`. Get a key at [watchlog.dev](https://www.watchlog.dev): free plan, then paid plans
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
