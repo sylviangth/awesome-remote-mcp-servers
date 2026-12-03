@@ -371,6 +371,14 @@ See MindPal agents use other hosted MCP servers:
 #### [TidyUse](https://tidyuse.com)
 
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
+
+#### [All AI Data API](https://allai-api.allaihq.workers.dev/)
+
+- **Offers:** Hosted tools for documents, PDFs, codes and data (over 1,100 tools). Client configs + docs (MIT).
+- **Access:** Connect over streamable HTTP at https://allai-api.allaihq.workers.dev/mcp. No key to connect, or for the 3 free calls a day. After that, one-time prepaid credits or x402 in USDC on Base. No subscription.
+
+
+
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
 ### Developer Tools
