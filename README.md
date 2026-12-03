@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Piloterr MCP](https://www.piloterr.com)
+
+- **Offers:** Scrape 300+ websites (Amazon, LinkedIn, Google, Zillow, Crunchbase and more) as structured JSON: the agent searches the endpoint catalog, reads an endpoint's parameters and calls it
+- **Access:** Connect to `https://mcp.piloterr.com` (Streamable HTTP) with OAuth, or send your API key in the `x-api-key` header or as `Authorization: Bearer`. Get a key at [piloterr.com](https://www.piloterr.com): 500 free credits at sign-up, paid plans from $49 a month
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
