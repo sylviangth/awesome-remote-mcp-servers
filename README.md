@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [ZalTrack MCP](https://www.zaltrack.dev)
+
+- **Offers:** Track Zalando prices and products with a scheduled watchlist, price history and alerts; search Zalando stores to find articles
+- **Access:** Connect to `https://www.zaltrack.dev/api/mcp` (Streamable HTTP) with OAuth, or send your API key as `Authorization: Bearer`. Get a key at [zaltrack.dev](https://www.zaltrack.dev): free plan, then paid plans
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
