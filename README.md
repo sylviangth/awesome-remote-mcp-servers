@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [Crevio MCP](https://crevio.co/docs/developer/mcp)
+
+- **Offers:** Delegate small-business work to the Crevio agent (refund an order, send an invoice, write and schedule posts) and follow it as a run you can continue and approve, or run scripts against the Crevio API (products, orders, contacts) and the apps connected to the account
+- **Access:** Add `https://mcp.crevio.co/mcp` (Streamable HTTP) and sign in with OAuth 2.1 (dynamic client registration; works on the free plan), or pass an API token. Client configs: [creviolabs/crevio-mcp](https://github.com/creviolabs/crevio-mcp)
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
