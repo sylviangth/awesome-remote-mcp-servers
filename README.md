@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [GimmePage](https://gimmepage.com/)
+
+- **Offers:** Fetch public web pages as Markdown or raw content, with optional browser rendering.
+- **Access:** Connect to `https://gimmepage.com/mcp` over Streamable HTTP with a GimmePage API key in the `Authorization: Bearer` header. Successful fetches use prepaid credits, starting at $5. See the [MCP setup guide](https://gimmepage.com/docs/mcp).
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
