@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [CaptureKit MCP](https://www.capturekit.dev)
+
+- **Offers:** Capture any website as PNG, JPEG, WebP or PDF, extract its content as Markdown or HTML, or have AI summarize what the site offers
+- **Access:** Connect to `https://mcp.capturekit.dev` (Streamable HTTP) with OAuth, or send your API key in the `x-api-key` header or as `Authorization: Bearer`. Get a key at [capturekit.dev](https://www.capturekit.dev): free plan with 100 credits, then paid plans
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
