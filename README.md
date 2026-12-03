@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [BlackVault Remote Commander](https://commander.liquiditylabsstudio.com/)
+
+- **Offers:** List and check explicitly paired Windows devices and, when authorized, work with files and operate the desktop or terminal. Write and execution tools can change the device.
+- **Access:** Connect to `https://commander.liquiditylabsstudio.com/mcp` using Streamable HTTP and OAuth. A Commander account and a paired Windows device are required. See the [setup guide](https://github.com/theliquidationlab/blackvault-commander-mcp#readme) and the official site for plan limits.
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
