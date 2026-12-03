@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [bitemporal.dev](https://bitemporal.dev)
+
+- **Offers:** Zero-lookahead Point-in-Time AS OF slices and SQL aggregations across 49 regulatory, SEC filing, EPA emissions, WARN layoff, energy queue, drug shortage, and AI/GPU pricing Parquet datasets (`known_time_utc` + `event_period_end_utc`)
+- **Access:** Connect directly to `https://bitemporal.dev/mcp` (Streamable HTTP) with no API key for free discovery (`list_datasets`, `describe_dataset`) and 10 live preview calls/day (`preview_pit_rows`), or pay per query with x402 USDC on Base ($0.02-$0.08) or a Bearer API key at https://bitemporal.dev/docs
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
