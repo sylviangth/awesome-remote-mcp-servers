@@ -806,7 +806,7 @@ See MindPal agents use other hosted MCP servers:
 
 #### [PinQube MCP](https://pinqube.com/mcp)
 
-- **Offers:** Pinterest keyword research: real monthly search volume and 12-month trends for any keyword, related keywords, top-saved pins and public account analytics
+- **Offers:** Pinterest research tools: keyword search with search volume (`idea.search`), most popular keywords (`idea.popular`), public account lookup and search with follower, pin and board counts (`account.get`, `account.search`, `account.popular`), and pin lookup by URL or ID with saves, reactions, comments and related keywords (`pin.get`). Independent dataset, not an official Pinterest service
 - **Access:** Streamable HTTP endpoint at `https://mcp.pinqube.com/mcp` with a Bearer token from your PinQube profile (Premium plan required). Setup for Codex, Claude Code, Claude Desktop, Cursor and VS Code: https://pinqube.com/mcp
 
 ### Search & Data Extraction
