@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Global Database](https://github.com/global-database/mcp-server)
+
+- **Offers:** Verified company data from 400+ official business registries: company search and verification, KYB (officers, shareholders, ultimate beneficial owners, group structure), filed financials, people search and B2B prospecting
+- **Access:** Connect to `https://mcp.globaldatabase.com/mcp` (Streamable HTTP) and sign in with OAuth 2.1 (dynamic client registration, nothing to paste). Requires a Global Database account; access follows your subscription plan. Claude Code: `claude mcp add --transport http global-database https://mcp.globaldatabase.com/mcp`
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
