@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Fetchproof](https://docs.fetchproof.com/mcp)
+
+- **Offers:** Public social and ad-library data as JSON, including YouTube transcripts, TikTok and Instagram profiles, Meta Ad Library search, and official race results
+- **Access:** Connect to `https://api.fetchproof.com/mcp` over Streamable HTTP with an `x-api-key` or Bearer API key. New accounts get 100 free credits, no card. `initialize` and `tools/list` work without a key.
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
