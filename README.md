@@ -169,6 +169,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Runs a containerized GPU job on a rented cloud machine under a hard dollar cap and returns the files it writes, with their SHA-256 hashes. Seven tools: a free estimate (expected price, time limit, whether prepaid credit covers it), submit, status, results, job list, dataset measurement and cancel
 - **Access:** Streamable HTTP endpoint at `https://symbioza.dev/mcp`. OAuth 2.1 sign-in in the browser (dynamic client registration, no API key). Estimates are free; running a job spends prepaid credit, never more than the job's budget. Pricing: https://symbioza.dev/pricing. Docs: https://symbioza.dev/agent
 
+#### [CloudGPU MCP](https://cloudgpu.app/docs/mcp)
+
+- **Offers:** On-demand GPU rental (per-minute or hourly billing depending on the configuration) and an OpenAI-compatible model API on one prepaid balance. Tools cover live GPU quotes, budget-capped jobs, result export, and teardown.
+- **Access:** Hosted Streamable HTTP endpoint at `https://cloudgpu.app/mcp` with browser OAuth sign-in or an API key from [cloudgpu.app/api](https://cloudgpu.app/api). Pricing and billing rules: [cloudgpu.app/pricing](https://cloudgpu.app/pricing). Also published in the Official MCP Registry as `io.github.cloudgpu-app/cloudgpu-mcp` and on npm (`cloudgpu-mcp`).
+
 ### Databases & Storage
 
 #### [Egnyte MCP](https://developers.egnyte.com/docs/Remote_MCP_Server)
