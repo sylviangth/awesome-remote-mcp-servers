@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [PinQube MCP](https://pinqube.com/mcp)
+
+- **Offers:** Pinterest research tools: keyword search with search volume (`idea.search`), most popular keywords (`idea.popular`), public account lookup and search with follower, pin and board counts (`account.get`, `account.search`, `account.popular`), and pin lookup by URL or ID with saves, reactions, comments and related keywords (`pin.get`). Independent dataset, not an official Pinterest service
+- **Access:** Streamable HTTP endpoint at `https://mcp.pinqube.com/mcp` with a Bearer token from your PinQube profile (Premium plan required). Setup for Codex, Claude Code, Claude Desktop, Cursor and VS Code: https://pinqube.com/mcp
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
