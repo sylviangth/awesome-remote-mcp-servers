@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Autom MCP](https://www.autom.dev)
+
+- **Offers:** Google, Bing, Brave, Yahoo and DuckDuckGo results as structured JSON: web, news, maps, images, videos, shopping, jobs and autocomplete, with country and language targeting
+- **Access:** Connect to `https://mcp.autom.dev` (Streamable HTTP) with OAuth, or send your API key in the `x-api-key` header or as `Authorization: Bearer`. Get a key at [autom.dev](https://www.autom.dev): paid plans from $50 a month, failed requests are not billed
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
