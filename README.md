@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [What's On Miami](https://whatsonmiami.com/ai/)
+
+- **Offers:** Miami and Miami Beach events and what a typical hotel costs each night against a quiet night, with how many hotels were sold out; the cheapest checked nights in a date range; Art Basel week; restaurants, bars, nightlife, museums and things to do by neighbourhood and open now; and the aircraft over Miami now. 13 read-only tools
+- **Access:** Connect to `https://whatsonmiami.com/mcp` (Streamable HTTP, no auth, free); also in the official MCP Registry as `com.whatsonmiami/whats-on-miami`
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
