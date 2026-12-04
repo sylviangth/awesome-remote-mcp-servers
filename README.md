@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Trackingplan MCP](https://www.trackingplan.com/docs/mcp-endpoint)
+
+- **Offers:** An agent that answers questions about the tracking your site sends (hits, dataLayer, consent and tag manager history) and shows the queries behind each answer. It can also create or edit events in your tracking plan, with your approval
+- **Access:** Hosted endpoint at `https://mcp.trackingplan.com/mcp` with OAuth sign-in to a Trackingplan account. Paid plans start with a 9-day free trial
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
