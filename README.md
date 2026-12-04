@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [CyberWareX Agent Search](https://cyberwarex.com/assets/search-quickstart.html)
+
+- **Offers:** Live web search with filters by age and site, search plus page text in one call, batch search, dated news briefs, cited short answers, and any URL read as clean Markdown (6 tools: `web_search`, `read_page`, `search_and_read`, `web_search_batch`, `news`, `answer`)
+- **Access:** Streamable HTTP endpoint at `https://search.cyberwarex.com/mcp`, no account or API key. 3 free calls a day per IP; after that an unpaid tool call returns an x402 invoice (USDC on Base, $0.001 to $0.03 per call) and the agent pays and retries with `x_payment`
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
