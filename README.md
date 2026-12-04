@@ -806,8 +806,8 @@ See MindPal agents use other hosted MCP servers:
 
 #### [Pipeyield](https://pipeyield.com/claude)
 
-- **Offers:** Free Google Ads search-term review for Claude: turns a search terms report into negative keywords (phrase and exact).
-- **Access:** Server available at `https://app.pipeyield.com/mcp`. No Pipeyield sign-in. Claude gives you a link to upload your Google Ads search terms report on Pipeyield's page. One free review a month per Google Ads account. Weekly reviews are paid.
+- **Offers:** Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.
+- **Access:** Server available at `https://app.pipeyield.com/mcp` (Streamable HTTP) with OAuth sign-in.
 
 ### Search & Data Extraction
 
