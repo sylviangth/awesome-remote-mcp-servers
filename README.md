@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [Send Christmas Postcard](https://sendchristmaspostcard.com)
+
+- **Offers:** Quote, preview and mail real paper Christmas postcards worldwide from €3.25 per card, postage and VAT included
+- **Access:** No sign-up or API key. Connect to `https://sendchristmaspostcard.com/mcp` (Streamable HTTP); each order is paid on Stripe Checkout or by MPP
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
