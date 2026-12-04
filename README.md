@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Borbur Salary & Tax Calculators](https://borbur.net/developers/)
+
+- **Offers:** 31 read-only calculators on 2026 rules: take-home pay (Spain by region, UK, US, Canada), employer cost in 17 countries, Beckham Law, Spain pension, UAE gratuity and Golden Visa, tax-residency day tests
+- **Access:** Free, no sign-in: connect to `https://borbur.net/mcp` (Streamable HTTP); no account or API key required. Docs at https://borbur.net/developers/
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
