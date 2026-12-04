@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Mimetic](https://trymimetic.com/docs/mcp)
+
+- **Offers:** Website audits ranked by what each problem costs in sales (broken checkouts, tracking that stopped firing, pages search engines and AI assistants can't read), plus read-only GA4, Search Console, Google Ads, Shopify, PostHog, Mixpanel and Klaviyo queries for sites you own
+- **Access:** Add `https://mcp.trymimetic.com/mcp` as a remote server and sign in through the browser (OAuth). The first audit of a domain is free; ongoing monitoring and fix PRs are paid
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
