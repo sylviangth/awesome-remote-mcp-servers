@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [PulsePost](https://nindzia.com)
+
+- **Offers:** Hosted MCP tools to list connected social channels, read per-network posting rules, create drafts, schedule or publish posts, manage the queue, and upload media from a URL.
+- **Access:** Add `https://nindzia.com/mcp` (Streamable HTTP) in an MCP client and sign in with OAuth, or send an API key as `Authorization: Bearer`. Docs: https://nindzia.com/ai-agents. Plans from $9/month with a 14-day trial; MCP is on every plan.
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
