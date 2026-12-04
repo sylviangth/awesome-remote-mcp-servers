@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [KilnVM](https://kilnvm.dev/mcp)
+
+- **Offers:** Isolated non-root `linux/amd64` container sandboxes pre-loaded with 30+ DevSecOps, OpenAPI, Rego, AST, SBOM, and SQL CLIs (`yq`, `opa`, `conftest`, `ast-grep`, `sops`, `age`, `syft`, `vacuum`, `oasdiff`, `vale`, `fga`, `duckdb`, `trivy`, `jq`, `rg`) with outbound networking blocked and 3 tools (`list_toolkits`, `run_cli_sandbox`, `get_github_sandbox_url`).
+- **Access:** Connect to `https://api.kilnvm.dev/mcp` (Streamable HTTP). Free unauthenticated discovery plus 300 free sandbox runs/month with a Bearer API key at https://kilnvm.dev/mcp
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
