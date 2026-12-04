@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Stopover](https://flystopover.com)
+
+- **Offers:** Plans multi-city trips: given a home city, 2 to 7 cities and a date window, prices every order of the cities and returns the cheapest order, dates, flights or trains for each leg and booking links. Free fare sources (Kiwi.com, Ryanair and recently seen fares)
+- **Access:** Free, no key or account: add `https://mcp.flystopover.com/mcp` as a remote MCP server (Streamable HTTP). Setup notes at flystopover.com/claude
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
