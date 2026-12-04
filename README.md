@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [LemonGauge](https://lemongauge.com)
+
+- **Offers:** Used-car powertrain reliability scores, sales-adjusted NHTSA complaints, deduplicated factory TSBs, 17-digit vPIC VIN decoding, and timestamped mechanic teardown data across 2015-2024 models (7 tools).
+- **Access:** Connect directly to `https://lemongauge.com/mcp` (Streamable HTTP) with no API key for discovery, model/powertrain lookups, comparisons, VIN decoding, and TSB search; optional x402 USDC on Base ($0.05) for 25-VIN batch lot screening. Docs at https://lemongauge.com/methodology/
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
