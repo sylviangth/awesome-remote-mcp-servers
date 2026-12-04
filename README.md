@@ -1085,6 +1085,11 @@ See MindPal agents use other hosted MCP servers:
 
 ### Media & Content
 
+#### [Audiala MCP](https://mcp.audiala.com)
+
+- **Offers:** Cultural audio-guide previews (45-second narrated audio + source-cited stories), city must-see overviews, and trip-planner handoff links covering 44,000+ places across 1,900+ cities in 11 languages (built by [Audiala](https://audiala.com)).
+- **Access:** Connect to `https://mcp.audiala.com/mcp` over Streamable HTTP. Free, read-only, no authentication or API key required. Published in the official MCP Registry as `com.audiala/mcp`.
+
 #### [Pagelive MCP](https://pagelive.io/mcp)
 
 - **Offers:** Publish HTML built in chat as a private, view-tracked link, update it, list pages, read view stats, and read and answer comments
