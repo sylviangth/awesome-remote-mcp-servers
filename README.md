@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [Chert](https://docs.trychert.com/claude-code)
+
+- **Offers:** Read a Chert project's FaceTime lines, call states and transcripts, plus iMessage conversations. Access is read-only by default.
+- **Access:** Connect to `https://app.chert.dev/api/mcp` over Streamable HTTP and sign in with Chert OAuth. Chert offers a 24-hour trial and paid plans.
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
