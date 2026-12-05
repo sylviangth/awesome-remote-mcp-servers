@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [Neattrim](https://neattrim.com/docs/mcp)
+
+- **Offers:** Video, audio and image tools: trim, compress and convert video, make GIFs, cut and boost audio, convert and resize images, remove backgrounds, generate and burn in subtitles, transcribe speech, translate subtitles, turn lectures into notes, clean up talking videos and cut long videos into vertical shorts. Every tool runs on Neattrim's servers
+- **Access:** Streamable HTTP endpoint `https://api.neattrim.com/mcp` with OAuth sign-in (dynamic client registration); voice and video generation on `https://api.neattrim.com/generate/mcp`, everything on `https://api.neattrim.com/full/mcp` (OAuth or API key). Free accounts can use it within their monthly allowance. Official MCP Registry: `com.neattrim/core`
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
