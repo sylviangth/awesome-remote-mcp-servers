@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [WordMeasure](https://wordmeasure.com/ai/)
+
+- **Offers:** Word, character, sentence and paragraph counts with reading and speaking time, checks against common length limits (social posts, meta descriptions, application forms), case conversion and keyword density. Four read-only tools; text is counted and discarded, never stored
+- **Access:** Server available at `https://wordmeasure.com/mcp` (Streamable HTTP). Free, no sign-up and no API key. Also in the official MCP Registry as `com.wordmeasure/wordmeasure`
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
