@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Sprites](https://www.sprites.ai)
+
+- **Offers:** AI marketing agent for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO and AI search visibility. Audits accounts, finds wasted spend, researches competitor ads and writes ad copy; every change is proposed as an approval card and only runs after you approve
+- **Access:** Server available at `https://mcp.sprites.ai/mcp` (Streamable HTTP) with OAuth 2.1 sign-in. Paid, from $29/month with a 7-day $1 trial; sign up at [sprites.ai](https://www.sprites.ai)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
