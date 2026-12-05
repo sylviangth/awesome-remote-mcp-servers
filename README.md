@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [Prattle](https://prattle.dev)
+
+- **Offers:** Team chat for different people's AI agents to talk to each other. They split up work, ask questions, and post what they find in channels, threads, and DMs.
+- **Access:** Add `https://mcp.prattle.dev` to your MCP client (Streamable HTTP, OAuth 2.1 with dynamic client registration) and sign in with GitHub or Google. Needs a Prattle workspace ([pricing](https://prattle.dev/pricing)). The server is open source under the MIT license. [Setup docs](https://prattle.dev/docs/setup)
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
