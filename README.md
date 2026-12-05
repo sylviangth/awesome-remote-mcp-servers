@@ -582,6 +582,16 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 18 tools to list, search, add, edit and practise words in the user's own Lexpad vocabulary notebook; quiz answers given in chat are recorded as practice and move each word's review schedule. Free on every Lexpad plan within fair-use limits
 - **Access:** Add `https://api.lexpad.app/mcp` as a custom connector in ChatGPT or Claude (or `claude mcp add --transport http lexpad https://api.lexpad.app/mcp`) and approve on a Lexpad page (OAuth 2.1 with PKCE); needs a free Lexpad account
 
+#### [RADIX Wiki](https://radix.wiki/contents/resources/mcp-server)
+
+- **Offers:** Search and read the community wiki for Radix DLT: the protocol, Scrypto and the projects built on it. Editing tools for anyone with a Radix key
+- **Access:** Add `https://radix.wiki/api/mcp` (Streamable HTTP) to your MCP client. Reading needs no account or key; editing needs a signed challenge
+
+#### [AcuiQ](https://acuiq.com/AGENTS.md)
+
+- **Offers:** Look up the acupuncture points and herbal protocols that published sources report for a symptom, each with its citation
+- **Access:** Add `https://acuiq.com/api/mcp` (Streamable HTTP) to your MCP client. No account or key needed
+
 ### Marketing & CRM
 
 #### [datavessel MCP](https://datavessel.io/mcp)
@@ -1363,6 +1373,11 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
+
+#### [Caper](https://caper.network/AGENTS.md)
+
+- **Offers:** Search and read a reference wiki on DAO governance, and launch, trade and vote in on-chain organizations on Radix's test network
+- **Access:** Add `https://caper.network/api/mcp` (Streamable HTTP) to your MCP client. Reading needs no account or key; writing needs your own Radix test-network key
 
 ### Gaming & Entertainment
 
