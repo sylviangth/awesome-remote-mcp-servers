@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Realtimer](https://realtimer.ai/help/claude/)
+
+- **Offers:** Read your saved Realtimer sales calls from your AI app: search past calls, open full transcripts and AI summaries, and ask for a follow-up or the next steps agreed. Two read-only tools, list_calls and get_call; nothing can be changed, deleted or sent
+- **Access:** Server available at `https://realtimer.ai/api/mcp` (Streamable HTTP) with OAuth 2.1 sign-in: sign in with your Realtimer account and click Allow, no API key. Calls are saved on Realtimer Pro (7-day free trial). [Setup guide](https://realtimer.ai/help/claude/)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
