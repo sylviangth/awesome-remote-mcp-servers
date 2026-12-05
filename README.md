@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Apex Flow Web Scraper](https://webscraper.apexflowlabs.com)
+
+- **Offers:** Scrape, crawl, map and search public web pages, PDFs and DOCX files as Markdown or exact CSS fields with a source receipt, plus change tracking and Firecrawl-compatible tool names
+- **Access:** Streamable HTTP endpoint at `https://webscraper.apexflowlabs.com/v1/mcp`. Scrape, map and search work without an account; for crawl, batch and change tracking add the header `Authorization: Bearer YOUR_API_KEY` (free trial key at [webscraper.apexflowlabs.com](https://webscraper.apexflowlabs.com)). Docs: [docs.html](https://webscraper.apexflowlabs.com/docs.html)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
