@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Noland Context Capsules](https://capsules.nolandsoftwarellc.com)
+
+- **Offers:** Search and preview dated, checksummed reference data packs (CSV, JSON, Markdown ZIPs) for AI agents; tools are `search_capsules`, `preview_capsule`, `buy_capsule`, `report_capsule_outcome` and `check_capsule_rows`
+- **Access:** Free public endpoint at `https://capsules.nolandsoftwarellc.com/mcp` (Streamable HTTP); no account or API key required for search and preview. 3 packs are free samples and the rest are paid one time downloads, where `buy_capsule` only opens a Stripe Checkout page that a person pays. Docs at https://capsules.nolandsoftwarellc.com/llms.txt
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
