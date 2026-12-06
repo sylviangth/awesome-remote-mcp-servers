@@ -169,6 +169,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Runs a containerized GPU job on a rented cloud machine under a hard dollar cap and returns the files it writes, with their SHA-256 hashes. Seven tools: a free estimate (expected price, time limit, whether prepaid credit covers it), submit, status, results, job list, dataset measurement and cancel
 - **Access:** Streamable HTTP endpoint at `https://symbioza.dev/mcp`. OAuth 2.1 sign-in in the browser (dynamic client registration, no API key). Estimates are free; running a job spends prepaid credit, never more than the job's budget. Pricing: https://symbioza.dev/pricing. Docs: https://symbioza.dev/agent
 
+#### [Firmkit](https://firmkit.cc)
+
+- **Offers:** Tools for an AI to run a company: host the website and apps (deploy, test, put live, roll back), put them on the company's own domain, read and send the company's email, take Stripe payments, read visitor analytics and commit to the company's Git repos. Free plan (website, one static app, company email); the Company plan is $50 per company per month
+- **Access:** Add `https://firmkit.cc/mcp?ref=sylviangth` (Streamable HTTP) as a remote MCP server and sign in with Google (OAuth 2.1 with PKCE, dynamic client registration; no API key). Setup for each client: [firmkit.cc/docs](https://firmkit.cc/docs)
+
 ### Databases & Storage
 
 #### [Egnyte MCP](https://developers.egnyte.com/docs/Remote_MCP_Server)
