@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [Simafri Suite](https://www.simafri.com/en/suite/)
+
+- **Offers:** Business email on your own domain: read, search, reply to, write, forward, schedule and file mail, keep drafts and work helpdesk tickets, with the rights of the person who connected the assistant
+- **Access:** Server available at `https://suite-mcp.simafri.com/mcp` (Streamable HTTP). Add it as a custom connector and sign in to approve access, or send an API key created in Settings as `Authorization: Bearer <key>`. A paid Simafri Suite account is required: from US$3.99/month billed yearly (US$4.99 billed monthly), excl. tax, unlimited users. [Documentation](https://docs.simafri.com/en/suite/assistant-ia/)
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
