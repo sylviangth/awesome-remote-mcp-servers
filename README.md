@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [QRdx](https://qrdx.dev/docs/developers/mcp)
+
+- **Offers:** Design QR codes with a scan check, returned as PNG and SVG with a link that opens the design in the QRdx editor; draw barcodes such as EAN-13, UPC-A, Code 128, Data Matrix, PDF417 and Aztec; build Wi-Fi, contact, email, SMS, location and payment payloads; create dynamic QR codes whose destination can be changed after printing, and read their scan counts
+- **Access:** Server available at `https://mcp.qrdx.dev/mcp` (Streamable HTTP). The QR code, barcode and payload tools need no account or key; the four dynamic-code tools ask you to sign in to QRdx (10 dynamic codes on the free plan, unlimited on paid plans from $5/month). Listed in the official MCP Registry as `dev.qrdx/qrdx`
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
