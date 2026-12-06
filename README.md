@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [EU C&I BESS Grid MCP](https://github.com/Linker-Technology-GmbH/eu-bess-grid-mcp)
+
+- **Offers:** Free read-only European commercial battery storage (30 kW to 5 MWh) grid compliance lookup (VDE-AR-N 4105/4110, DE/AT/CH/DK), EU CN 2026/ADR classifications, and inverter-battery compatibility via Streamable HTTP and OpenAPI 3.0.3.
+- **Access:** Public remote endpoint at `https://eu-bess-grid-mcp.srchesterjohn.workers.dev/mcp` (no account or API key required). Docs at https://eu-bess-grid-mcp.srchesterjohn.workers.dev/docs
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
