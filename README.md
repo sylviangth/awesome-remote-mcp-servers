@@ -1381,6 +1381,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Hosted service for making small personalized browser games from a sender's description of the recipient's habits, interests or inside jokes. Free use is within daily allowances. Optional subscriptions include more games and editing.
 - **Access:** Connect to `https://playablegift.com/mcp` over Streamable HTTP. No sign in is needed. See the [agent guide](https://playablegift.com/agents) for setup and tool details.
 
+#### [GaugeDB](https://gaugedb.com/chatgpt)
+
+- **Offers:** Steam game data: live player counts, reviews, regional prices with historical lows, deals, top and upcoming games, and player and price history. Seven read-only tools.
+- **Access:** Free, no auth. Connect to `https://gaugedb.com/integrations/public-games/mcp` over Streamable HTTP. Setup steps at https://gaugedb.com/chatgpt
+
 ## Auto Counter
 
 This repository automatically tracks the number of MCP servers listed. The counter is updated automatically via GitHub Actions whenever the README is modified, or you can run the update scripts manually:
