@@ -991,6 +991,12 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [SocialMediaScraper](https://socialmediascraper.org/)
+
+- **Offers:** Public social-media research through six hosted tools: discover and inspect operations, retrieve data, and check usage, limits and request status. Supports profile, post, comment and transcript research; hosted tools differ from the optional local client adapters.
+- **Access:** Connect to `https://socialmediascraper.org/mcp` using Streamable HTTP with OAuth or your own customer API key as an `Authorization: Bearer <key>` header. See the [MCP setup guide](https://socialmediascraper.org/mcp/) and [API documentation](https://socialmediascraper.org/docs/). Data queries require prepaid credits; connecting a client does not provide free data. Check [pricing](https://socialmediascraper.org/pricing/) and reconcile uncertain requests before retrying.
+
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
