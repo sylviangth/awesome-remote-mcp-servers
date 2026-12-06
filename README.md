@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Fundedlytics](https://fundedlytics.com/developers/mcp)
+
+- **Offers:** Prop firm payouts counted from public blockchain transfers, firm rules side by side, a dated rule change log, and rule checks for a set of trades. Every result links its source
+- **Access:** Streamable HTTP endpoint `https://fundedlytics.com/mcp` with a Fundedlytics API key in the `X-API-Key` header. The key is free with a free account (10 requests a minute, 100 a day); Pro ($9.99 a month) adds wallet search, full history and higher limits. Official Registry: `com.fundedlytics/mcp`
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
