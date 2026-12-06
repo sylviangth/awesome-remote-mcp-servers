@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [Proofscene](https://proofscene.com/apps/)
+
+- **Offers:** Shows a company's logo turning in 3D in the chat, taken from its website, with the link that makes it a 3D logo animation video, spinning GIF, logo intro, STL or 3MF 3D-print file or 3D card mockup (`show_logo_in_3d`). Also finds a company's official logo with download links for SVG, PNG, PDF or EPS, white or transparent (`find_company_logo`), and explains interactive 3D proofs for print shops (`explain_3d_proofs`). All three tools are read-only
+- **Access:** Server available at `https://proofscene.com/api/mcp` (Streamable HTTP), no account or API key. Also in the official MCP Registry as `com.proofscene/proofscene`. [Setup guide](https://proofscene.com/apps/)
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
