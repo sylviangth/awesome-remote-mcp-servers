@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Followop](https://www.followop.com.br/en/for-agents)
+
+- **Offers:** WhatsApp sales tools for businesses in Brazil: connect a WhatsApp number, train the AI agent that answers leads, build follow-up sequences that stop when the lead replies, create and send Meta official API templates, turn Hotmart, Kiwify, Eduzz and Stripe events into abandoned cart recovery, and work the CRM (boards, lead cards, notes, tasks, Google Meet calls). 110 tools. Brazilian phone numbers only; tool descriptions are in Portuguese
+- **Access:** Server available at `https://pay.followop.com.br/followop/mcp` (Streamable HTTP) with OAuth 2.1 sign-in to a Followop account (dynamic client registration), or a `fop_` API key as a Bearer token. Paid plans billed in BRL, with a free trial that needs no card
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
