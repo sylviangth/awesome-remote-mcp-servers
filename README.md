@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [Shopix AI](https://shopix-ai.company/en/integrations/agent-tools)
+
+- **Offers:** E-commerce product photography, Amazon/Shopify/Taobao listing sets, full detail-page sequences, image translation, apparel try-on, and short product videos from a single product photo
+- **Access:** Streamable HTTP endpoint at `https://shopix-ai.company/api/mcp` (supports anonymous `initialize` & `tools/list`; authenticated calls use OAuth 2.1 or a `sk_shopix_` API key; free sign-up with credit-based generation; manifest at [github.com/oscar-47/shopix-ai-mcp](https://github.com/oscar-47/shopix-ai-mcp))
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
