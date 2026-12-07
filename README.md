@@ -582,6 +582,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 18 tools to list, search, add, edit and practise words in the user's own Lexpad vocabulary notebook; quiz answers given in chat are recorded as practice and move each word's review schedule. Free on every Lexpad plan within fair-use limits
 - **Access:** Add `https://api.lexpad.app/mcp` as a custom connector in ChatGPT or Claude (or `claude mcp add --transport http lexpad https://api.lexpad.app/mcp`) and approve on a Lexpad page (OAuth 2.1 with PKCE); needs a free Lexpad account
 
+#### [Valutorio Sync](https://valutorio.com/?ct=dirty-15)
+
+- **Offers:** Search, read, write, list and delete notes in a Markdown vault. Tools: `search_notes`, `read_note`, `write_note`, `list_notes`, `delete_note`. The vault is the one kept in the Valutorio Mac and iPhone apps.
+- **Access:** Free to download; the MCP endpoint needs Valutorio Sync ($5.99 / €5.99 a month). Streamable HTTP at `https://sync.valutorio.com/mcp`. OAuth (paste your vault token once on the sign-in page), or a fixed `Authorization: Bearer vmcp_...` header. Hosted, closed source. Privacy policy: https://valutorio.com/privacy
+
 ### Marketing & CRM
 
 #### [datavessel MCP](https://datavessel.io/mcp)
