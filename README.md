@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [PriceBell MCP](https://www.pricebell.dev)
+
+- **Offers:** Track Google Shopping prices in 33 countries with a scheduled watchlist, price history, sellers, cross-country comparison and alerts; search Google Shopping to find product IDs
+- **Access:** Connect to `https://www.pricebell.dev/api/mcp` (Streamable HTTP) with OAuth, or send your API key as `Authorization: Bearer`. Get a key at [pricebell.dev](https://www.pricebell.dev): free plan, then paid plans
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
