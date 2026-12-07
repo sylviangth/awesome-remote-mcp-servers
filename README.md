@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [OursMeme Perpetual DEX MCP](https://ours.meme/agent)
+
+- **Offers:** Non-custodial perpetual futures trading and market data on BNB Chain (currently deployed on BSC Testnet) across BTC, ETH, and 24/7 Pyth-priced Gold markets, exposing 48 tools via the general remote MCP plus a 50-tool Binance Agentic Wallet MCP with bounded session keys and no raw private key custody.
+- **Access:** Free Streamable HTTP remote endpoints at `https://devapi.ours.meme/api/mcp` and `https://devapi.ours.meme/api/baw/mcp`. Public market-data tools require no auth; trading actions use bounded session signing. Docs: https://ours.meme/agent.md?lang=en and https://ours.meme/baw.md?lang=en. Repo: https://github.com/muranwirebaugh-cmyk/ours-mcp
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
