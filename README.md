@@ -804,12 +804,12 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
-#### [Storra for Brands](https://getstorra.com/ai)
+#### [Storra for Brands](https://github.com/storra-eng/storra-mcp)
 
 - **Offers:** Find real charity stories a brand could fund as a cause-marketing campaign. Read-only.
 - **Access:** Server available at `https://mcp.getstorra.com/brands?src=sylviangth-awesome-remote-mcp-servers` (Streamable HTTP). Free, no sign-in or API key.
 
-#### [Storra for Creators](https://getstorra.com/ai)
+#### [Storra for Creators](https://github.com/storra-eng/storra-mcp)
 
 - **Offers:** Find real charity stories a creator could make content about, with the brief. Read-only.
 - **Access:** Server available at `https://mcp.getstorra.com/creators?src=sylviangth-awesome-remote-mcp-servers` (Streamable HTTP). Free, no sign-in or API key.
