@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [FilmeeAi](https://filmee.app/developers/mcp/claude?ref=sylviangth)
+
+- **Offers:** Auto-edit a recorded talking-head video from a direct file URL (trim silence at both ends, burned-in subtitles in 8 languages, skin beautify, royalty-free BGM under the voice, explainer animation matched to what is said), or turn a one-line story idea into a narrated picture-book style anime video (1-10 min, 16:9 or 9:16), then return a watch link
+- **Access:** Server available at `https://filmee.app/mcp` (Streamable HTTP) with OAuth sign-in to a FilmeeAi account; free accounts get 200 credits/month, paid plans from $19/mo, and `create_anime_video` with `test_mode: true` returns a sample at no charge. Also in the official MCP Registry as `app.filmee/anime-video`
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
