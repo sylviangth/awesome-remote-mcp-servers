@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [Elsinore TikTok Shop Alerts](https://github.com/yeongjunyoo/elsinore-tiktok-shop-alerts)
+
+- **Offers:** Read-only daily diffs of US TikTok Shop price drops, promotions and new products: 5 tools, 3 prompts and 2 resources (open source, MIT)
+- **Access:** Server available at `https://api.elsinore.app/mcp` (Streamable HTTP), no authentication required; free to use
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
