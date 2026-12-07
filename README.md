@@ -584,6 +584,11 @@ See MindPal agents use other hosted MCP servers:
 
 ### Marketing & CRM
 
+#### [NameIO MCP](https://getnameio.com/docs/mcp)
+
+- **Offers:** AI visibility (GEO/AEO) and SEO workflows for ecommerce and lead-gen sites — track how ChatGPT and AI assistants recommend or cite your brand vs competitors, inspect Search Console, GA4, keywords, backlinks, and crawler readiness, and draft reviewable page fixes
+- **Access:** Hosted Streamable HTTP server at `https://app.getnameio.com/mcp` with OAuth 2.1 dynamic client registration (also listed in the Official MCP Registry as `com.getnameio/nameio`). Free starter tier includes 1,000 credits (no card required); 15 open-source companion skills at [github.com/ludditenoti-maker/nameio-plugin](https://github.com/ludditenoti-maker/nameio-plugin)
+
 #### [datavessel MCP](https://datavessel.io/mcp)
 
 - **Offers:** Read **and write** access to a full marketing & ecommerce stack — Google Analytics, Search Console, Google & Meta Ads, Shopify, WooCommerce, Shopware, Slack and LinkedIn (100+ tools across 10 connectors). BYOK
