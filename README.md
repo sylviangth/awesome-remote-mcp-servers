@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [AllRatesToday](https://allratestoday.com)
+
+- **Offers:** Exchange-rate tools: mid-market rates and conversion, and the official rate tables of central banks and tax and customs authorities with each institution's own rate date. Dated tables and rate history need a paid plan
+- **Access:** Connect to `https://allratestoday.com/api/mcp` via Streamable HTTP; tools that need a key take it as an `Authorization: Bearer` header. Source of the matching stdio server at https://github.com/AllRates-Today/mcp-server
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
