@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [LinkedCamp MCP](https://www.linkedcamp.com/mcp)
+
+- **Offers:** LinkedIn and email outreach from your AI assistant: build campaigns, triage replies in the unified inbox, manage leads and pull reports through 133 tools
+- **Access:** Streamable HTTP endpoint `https://mcp.linkedcamp.com/mcp`; sign in with OAuth 2.1 (PKCE) or use a LinkedCamp API key. Requires a LinkedCamp plan with API access (Pro or Agency). Docs: https://docs.linkedcamp.com/mcp/overview
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
