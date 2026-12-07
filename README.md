@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Versabot](https://www.versabot.co/mcp-server)
+
+- **Offers:** Marketing workspace for small businesses and agencies: check leads and revenue by source, read funnel reports, draft and schedule social posts, build landing pages and start A/B tests
+- **Access:** Connect to `https://www.versabot.co/api/growth/v2/mcp` over Streamable HTTP and sign in with OAuth. No API key needed. Paid plans start at $49.99/month after a 7-day trial
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
