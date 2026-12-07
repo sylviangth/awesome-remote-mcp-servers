@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Fera Terra MCP](https://feraterra.app)
+
+- **Offers:** Deterministic C++23 L3 FIFO order-book simulation, passive maker spread sweeps, Hyperliquid and Polymarket market tape fetching, and wallet fill execution audits
+- **Access:** Free public endpoint at `https://mcp.feraterra.app/mcp` (Streamable HTTP); no account or API key required for Hobby tier. Docs at https://feraterra.app
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
