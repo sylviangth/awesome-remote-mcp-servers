@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Send MCP](https://send-mcp.com)
+
+- **Offers:** Cold email infrastructure for Claude and other MCP clients: sending domains and mailboxes (DNS, SPF, DKIM and DMARC set up automatically), mailbox capacity checks, sending emails the user approves, reading and answering replies in-thread, and opt-out suppression. Senders are attested by a human in the portal; sending pauses on high bounce or complaint rates. Paid: $3 per mailbox per month
+- **Access:** Server available at `https://api.send-mcp.com/mcp` (Streamable HTTP) with `Authorization: Bearer <API key>`. Create the key in the [Send MCP portal](https://send-mcp.com), whose Connect to Claude page gives a ready-to-paste link. [Setup docs](https://github.com/SolventLife/send-mcp)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
