@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Skaler](https://skaler.app/mcp)
+
+- **Offers:** Meta ads creative analytics (which ads win by hook, angle, format and persona, with ROAS and CPA), competitor ad research from an ad library, and ad launching as drafts or paused ads. Paid plans from $83/mo billed yearly; free demo account for the MCP server
+- **Access:** Add `https://skaler.app/api/mcp` (Streamable HTTP) as a remote MCP server and sign in with OAuth 2.1 (dynamic client registration). Setup for Claude, ChatGPT and other clients: https://skaler.app/mcp
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
