@@ -129,8 +129,8 @@ See MindPal agents use other hosted MCP servers:
 
 #### [OpenAny](https://mcp.openany.si)
 
-- **Offers:** The B2A (business to agent) marketplace. One MCP endpoint for 3,200+ APIs and 168+ AI models (GPT, Claude, Gemini, DeepSeek, Qwen, Midjourney, Veo, Kling, and more). Searching and checking prices is free; you pay per call.
-- **Access:** Connect over Streamable HTTP to `https://mcp.openany.si`. Browsing, search, and price checks need no key. Sign up at [openany.si](https://openany.si) for an API key only when you want to run a call.
+- **Offers:** The B2A Gateway: give your agent access to models, data APIs, and tools to get real work done. 168+ models (GPT, Claude, Gemini, DeepSeek, Qwen, Midjourney, Veo, Kling, and more) and 4,200+ APIs, one key, pay per use, no subscriptions.
+- **Access:** Connect over Streamable HTTP to `https://mcp.openany.si/`. No key is needed to connect. Client guides: [Dify](https://openany.si/docs/agents/dify/), [Cherry Studio](https://openany.si/docs/agents/cherry-studio/), [TRAE](https://openany.si/docs/agents/trae/).
 
 #### [Scalekit AgentKit](https://www.scalekit.com/agentkit)
 
