@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [Boran Compliance MCP](https://www.szboran.cn/en/tools/mcp/)
+
+- **Offers:** 13 read-only EU & UK cross-border e-commerce compliance tools (live EU VIES VAT lookup, EU EOS & UK HMRC EORI batch validation, France ADEME SYDEREP EPR search, UK CDS/PVA check, 16-country VAT calculator, Feb 18, 2027 EU Battery Passport classifier, EU GPSR label spec builder, marketplace compliance error diagnostics, and Nice trademark classes), plus 4 regulatory datasets and 3 audit prompts
+- **Access:** Server available at `https://www.szboran.cn/mcp` (Streamable HTTP), no authentication required (also listed in the official MCP Registry as `io.github.szboran-consulting/boran-compliance-mcp` and on [Glama](https://glama.ai/mcp/servers/szboran-consulting/boran-compliance-mcp))
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
