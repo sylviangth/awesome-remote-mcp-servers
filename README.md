@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [Scanify](https://scanify.to/developers/agents)
+
+- **Offers:** Safety checks an agent runs before it opens a link, signs in or pays. It follows redirects and answers allow, review or block with the reasons (domain age, look-alike brand names, TLS certificate, and whether a sign-in or payment page is on the brand's own domain). Tools: `check_link`, `check_links_in_text`, `check_before_login`, `check_before_payment`.
+- **Access:** Add `https://mcp.scanify.to/mcp` (Streamable HTTP) to your MCP client. No key or sign-up is needed for 50 link checks and 10 page checks a day; a free API key from scanify.to/developers raises the limits.
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
