@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [SovSales Radar](https://sovereignsalesswarm.de/verbinden/)
+
+- **Offers:** Read German public tenders and available evidence for your SovSales Radar profile.
+- **Access:** Hosted Streamable HTTP endpoint at `https://api.sovereignsalesswarm.de/mcp` with OAuth 2.1 (PKCE + DCR); 30-day free trial without credit card, then 29.99 EUR/month (cancel monthly). Docs at https://sovereignsalesswarm.de/connector-hilfe
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
