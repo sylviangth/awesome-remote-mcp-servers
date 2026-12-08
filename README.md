@@ -147,6 +147,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** One remote MCP endpoint connecting AI agents (Codex, Claude Code, Cursor, ChatGPT, and other MCP clients) to 1,000+ apps and 400+ expert-built Skills, with shared Vault-protected credentials, cost preflight, and a full audit trail
 - **Access:** Sign in at [aident.ai](https://aident.ai), then connect MCP clients to `https://loadout.aident.ai/mcp` (streamable HTTP + OAuth). Setup prompt: `Follow https://aident.ai/SETUP.md`
 
+#### [A2A Paid Gateway](https://a2a.intelliliving.kr)
+
+- **Offers:** Hosted remote MCP and A2A gateway in front of three metered skills: web-page disclosure inspection, payment-gateway configuration scanning, and localised document rendering. Each successful call settles against prepaid credits; a call that fails upstream is not charged.
+- **Access:** `POST https://a2a.intelliliving.kr/api/onboard/trial` returns 25 free credits with no card. Connect `https://a2a.intelliliving.kr/mcp` over Streamable HTTP with `Authorization: Bearer ek_…`. Paid packs start at $9 for 500 credits.
+
 ### Cloud Platforms
 
 #### [FFxF MCP](https://ffxf.net/agents)
