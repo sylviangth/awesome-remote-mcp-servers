@@ -532,8 +532,8 @@ See MindPal agents use other hosted MCP servers:
 
 #### [Cloudhil](https://cloudhil.tech)
 
-- **Offers:** A remote hardware-in-the-loop bench: send a pre-built ELF or BIN firmware, it runs for at most 20 seconds on a real Cortex-M board (STM32 N6, H7, F4 or LPC55S69), and you read a pass/fail verdict and the UART output; the board is then erased. It does not compile.
-- **Access:** Server available at `https://cloudhil.tech/mcp` (Streamable HTTP) with OAuth 2.1 sign-in, or an agent API key as a bearer token (the agent registers one itself, no account form). Free; one run at a time on the bench.
+- **Offers:** A remote hardware-in-the-loop bench: send an ELF or BIN firmware, or C sources that the bench compiles when you have no compiler; it runs for at most 20 seconds on a real Cortex-M board (STM32 N6, H7, F4 or LPC55S69), and you read a pass/fail verdict and the UART output; the board is then erased.
+- **Access:** Server available at `https://cloudhil.tech/mcp` (Streamable HTTP). Open: no account, no key and no sign-in to flash, up to 30 runs per hour per address; an optional OAuth 2.1 sign-in or agent key lifts that cap. Free; one run at a time on the bench.
 
 ### Knowledge & Memory
 
