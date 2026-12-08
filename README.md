@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Kuotia](https://kuotia.com/servidor-mcp/)
+
+- **Offers:** Spanish tax tools from Kuotia, an online gestoría for autónomos in Spain: the tax calendar with filing deadlines and direct-debit cutoffs checked against the AEAT calendar, cuota de autónomos (RETA) and yearly IRPF and net income estimates, and short guides with their official sources. Clients of the gestoría can also read their own tax status, obligations and pending requests.
+- **Access:** Connect to `https://kuotia.com/mcp` via Streamable HTTP. The four public tools are free and need no account; clients sign in with OAuth 2.1. Docs: https://kuotia.com/mcp.md.
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
