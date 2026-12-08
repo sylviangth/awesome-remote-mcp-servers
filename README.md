@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Indaga AI](https://indaga.ai/connect)
+
+- **Offers:** Connect Claude, ChatGPT or another assistant to your Indaga DNA record and ask about your report. Wellness information, not medical advice.
+- **Access:** Remote Streamable HTTP at `https://app.indaga.ai/v1/mcp`; sign in to an Indaga account with OAuth. Connect is included with the full report ($99, one payment) or €7 a month without it. Listed in the official MCP Registry.
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
