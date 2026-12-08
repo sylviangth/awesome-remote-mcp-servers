@@ -1364,6 +1364,16 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [XRechnung Validator](https://checkxrechnung.com/en/docs)
+
+- **Offers:** Validates German XRechnung (UBL/CII) and ZUGFeRD/Factur-X e-invoices with the official KoSIT validator and returns rule IDs, locations and fix hints; extracts the XML from ZUGFeRD PDFs
+- **Access:** Connect to `https://checkxrechnung.com/mcp` via Streamable HTTP. Free without an account or key (50 checks per IP per day); an optional free API key raises the limit
+
+#### [SEPA Validator](https://checksepa.com/docs)
+
+- **Offers:** Validates SEPA pain.001/pain.008 payment files and camt.053/054 bank statements (ISO 20022 XML Schema plus EPC checks) and converts camt statements to JSON or CSV
+- **Access:** Connect to `https://checksepa.com/mcp` via Streamable HTTP. Free without an account or key (200 requests per IP per day); an optional free API key raises the limit
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
