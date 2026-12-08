@@ -188,6 +188,11 @@ See MindPal agents use other hosted MCP servers:
 
 ### Data & Analytics
 
+#### [GWIX](https://gwix.ai/mcp)
+
+- **Offers:** Curated market intelligence for AI with citations: pay, hiring demand, company, occupation, workforce and government economic data for over 240 countries and major territories. Every answer carries its source, data release, sample size and a citation. 28 read-only tools
+- **Access:** Connect to `https://api.gwix.ai/mcp` (Streamable HTTP) and sign in with a GWIX account (OAuth), or send a GWIX API key as `Authorization: Bearer <key>`. Free sample with no account at `https://api.gwix.ai/mcp/sample` (data about six months behind, a few questions a day). [Setup guide](https://gwix.ai/mcp)
+
 #### [fmcg.network](https://fmcg.network)
 
 - **Offers:** EU regulatory screening for consumer goods: allergen labelling, food additives and E numbers, health claims, nutrition declaration, date marking, cosmetics INCI and detergent labelling, plus supplier discovery
