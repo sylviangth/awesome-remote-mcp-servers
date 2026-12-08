@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Green Jobs HQ](https://greenjobshq.com/mcp)
+
+- **Offers:** Search live climate, renewable-energy and sustainability jobs worldwide by sector, job function, country, remote status and salary; read a job, an employer, or market counts. Read-only
+- **Access:** Free Streamable HTTP endpoint at `https://mcp.greenjobshq.com`; no account or API key required. Setup for each client: [greenjobshq.com/mcp](https://greenjobshq.com/mcp)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
