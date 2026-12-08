@@ -1232,6 +1232,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Access to Square's APIs for payments, orders, inventory, and customer management
 - **Access:** OAuth authentication with your Square account required
 
+#### [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp)
+
+- **Offers:** Issue crypto-funded virtual Visa/Mastercard cards (Apple Pay & Google Pay), 150+ country travel eSIMs, and ~20,000 digital gift cards from an isolated prepaid USD balance with zero crypto-withdrawal endpoints
+- **Access:** Connect to `https://imbawallet.com/mcp/docs` via Streamable HTTP (no authentication required for docs) or `https://imbawallet.com/mcp/spend` with Ed25519 request signing
+
 #### [Backlane](https://getbacklane.com/en/)
 
 - **Offers:** Marketplace seller operations for OTTO Market, Kaufland and 50+ Mirakl-based marketplaces (e.g. home24, Decathlon): orders and shipments, stock and prices, listing health and product data errors, returns and buyer messages, and OTTO Sponsored Product Ads
