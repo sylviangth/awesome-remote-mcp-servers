@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [PeptideCompare.co](https://peptidecompare.co/developers)
+
+- **Offers:** Prices from US online clinics for prescribed peptides and NAD+ (sermorelin, NAD+, BPC-157 and 22 more compounds): each compound's lowest monthly price by form, one clinic's current prices and codes, and each compound's FDA status, every price read on the clinic's own page and dated
+- **Access:** Free public endpoint at `https://peptidecompare.co/mcp` (Streamable HTTP); no account or API key required. Docs at https://peptidecompare.co/developers
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
