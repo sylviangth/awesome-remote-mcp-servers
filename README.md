@@ -530,6 +530,12 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [ByeBugs](https://byebugs.io/agents)
+
+- **Offers:** Error tracking compatible with the Sentry SDKs, hosted in France: search issues by text or short id, read the stack trace with the code and variables of each frame, breadcrumbs, request, tags and release, then comment on, resolve, assign or merge issues
+- **Access:** Create an API key in the settings of your organization, under MCP server, and choose its roles (read, comment, or also resolve and assign). Connect to `https://api.byebugs.io/mcp` (Streamable HTTP) with the key in the `X-API-Key` or `Authorization: Bearer` header. Included in every plan, the free one too. [Setup for Claude Code, Cursor, VS Code and OpenCode](https://byebugs.io/agents)
+
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
