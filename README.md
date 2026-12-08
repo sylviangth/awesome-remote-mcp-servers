@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [Dotslug MCP](https://dotslug.com/mcp-server)
+
+- **Offers:** Parallel domain availability across 30 curated TLDs (plus any ICANN TLD), 30 developer/creator/social handles with honest 3-state verdicts, and neutral 6-registrar 3-year total cost quotes (`check_name`, `check_domains`, `check_handles`, `check_batch`) with zero affiliate links
+- **Access:** Hosted Streamable HTTP endpoint at `https://dotslug.com/mcp`. Works with zero auth for anonymous trials (15 Core units/24h) or with an optional Bearer API key (`dsl_live_...`) from `https://dotslug.com/account`
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
