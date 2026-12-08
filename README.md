@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Hermoso](https://hermoso.ai/mcp/)
+
+- **Offers:** Ads on 16 platforms (Meta, Google, TikTok, LinkedIn, ChatGPT Ads and more): build campaigns, audiences and ads, and read reports. Also searches competitor ads in the Meta, Google and LinkedIn ad libraries, makes image and video ads, and posts and schedules to 18 social channels
+- **Access:** Server available at `https://app.hermoso.ai/mcp` (Streamable HTTP) with OAuth sign-in, no API key. Free plan with no card; paid plans for more AI credits. Connect each ad or social account once in the Hermoso app. [Setup guide](https://hermoso.ai/mcp/)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
