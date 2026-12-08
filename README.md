@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Scavenger Security Labs](https://api.leanupjs.org/docs)
+
+- **Offers:** Pay-per-call on-chain security audits for EVM and Solana: `evm_hook_check` (live EVM bytecode disassembly, EIP-1967/1167 proxy, EIP-3009 settlement-hook, and transfer-tax audit; $0.02 USDC) and `solana_rug_check` (live Solana SPL mint/freeze authority, top-10 holder concentration, and DexScreener liquidity risk audit; $0.05 USDC).
+- **Access:** Connect to `https://api.leanupjs.org/mcp` via Streamable HTTP. Free `initialize` and `tools/list` discovery (no API key required); tool calls settle per request on Base Mainnet USDC (`eip155:8453`) via x402 v2. Docs at https://api.leanupjs.org/docs and live example at https://api.leanupjs.org/example.
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
