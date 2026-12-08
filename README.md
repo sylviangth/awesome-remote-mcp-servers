@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [LightRay](https://www.lightray.ai/claude)
+
+- **Offers:** Company reports for 160+ countries in 27 languages: filings, owners, directors, charges, court cases and press, with points to verify and next steps. Tools: `check_company`, `get_report`, `list_reports`
+- **Access:** Connect to `https://app.lightray.ai/mcp` over Streamable HTTP and sign in with OAuth (an email link or a six-digit code). Your first company is free. Then Platinum, for 30 days.
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
