@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [NicheRadar](https://nicheradar.lumorb.com/use-cases/mcp-opportunity-api?utm_source=github&utm_medium=directory&utm_campaign=nr16_mcp_followup&utm_content=sylviangth_awesome_remote_mcp_servers)
+
+- **Offers:** High-margin B2B/SaaS blue-ocean opportunity discovery, incumbent competitor churn gap analysis, and structured ICP briefs via 3 read-only tools (`list_opportunities`, `scan_niche_opportunities`, `get_opportunity_brief`).
+- **Access:** Free public Streamable HTTP endpoint at `https://nicheradar.lumorb.com/mcp`; no account or API key required. Published on the Official MCP Registry (`com.lumorb/nicheradar@1.0.0`). Docs at https://nicheradar.lumorb.com/use-cases/mcp-opportunity-api
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
