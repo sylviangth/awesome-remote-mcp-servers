@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Highseat](https://highseat.com/mcp)
+
+- **Offers:** Web analytics tools for a Highseat site: visitors, pages, sources, devices, locations, campaigns, custom events, goals, funnels and revenue from Stripe and Polar, net of refunds. A write key adds tools to manage notes, goals, funnels, saved reports and site settings. 24 tools in total.
+- **Access:** Connect to `https://mcp.highseat.com/mcp` (Streamable HTTP) and sign in with OAuth, or send `Authorization: Bearer <API key>` created in Workspace settings. Needs a Highseat account: 14-day free trial without a card, then paid plans from $9 a month. Docs at https://highseat.com/docs/api/mcp
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
