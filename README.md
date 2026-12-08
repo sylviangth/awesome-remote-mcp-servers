@@ -147,6 +147,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** One remote MCP endpoint connecting AI agents (Codex, Claude Code, Cursor, ChatGPT, and other MCP clients) to 1,000+ apps and 400+ expert-built Skills, with shared Vault-protected credentials, cost preflight, and a full audit trail
 - **Access:** Sign in at [aident.ai](https://aident.ai), then connect MCP clients to `https://loadout.aident.ai/mcp` (streamable HTTP + OAuth). Setup prompt: `Follow https://aident.ai/SETUP.md`
 
+#### [agentsvc.io](https://agentsvc.io)
+
+- **Offers:** 133 pay-per-call tools for agents behind one endpoint: web scraping and crawling to Markdown, web, news and paper search, PDF, table and OCR extraction, email and phone checks, company, VAT and sanctions checks, crypto prices, token risk and wallet data, weather, geocoding and EU-hosted Mistral chat. Free `find_service` tool search; every tool has a free sample. Prices 0.002 to 0.015 USD per call
+- **Access:** Connect MCP clients to `https://agentsvc.io/mcp` (Streamable HTTP, no sign-in). Pay per call with x402 (USDC on Base, Solana, Polygon or Arbitrum) or send a prepaid credit token as `Authorization: Bearer` (free $0.10 start credit at [agentsvc.io/start](https://agentsvc.io/start)). OAuth variant: `https://agentsvc.io/mcp/credit`
+
 ### Cloud Platforms
 
 #### [FFxF MCP](https://ffxf.net/agents)
