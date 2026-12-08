@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [XRechnung Pro](https://xrechnung-pro.de/ki-agenten)
+
+- **Offers:** Create German e-invoices (XRechnung 3.0.2 and ZUGFeRD PDF) from structured data, validate e-invoices with the official KoSIT validator, check Leitweg-IDs and buy more invoices. 3 invoices a month are free; paid: 10-pack 4.90 EUR or Pro 19 EUR/year (net).
+- **Access:** Connect to `https://xrechnung-pro.de/mcp` via Streamable HTTP. No sign in needed for the free tier; an optional API key from the account goes in `Authorization: Bearer`.
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
