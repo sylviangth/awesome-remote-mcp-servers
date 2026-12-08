@@ -582,6 +582,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 18 tools to list, search, add, edit and practise words in the user's own Lexpad vocabulary notebook; quiz answers given in chat are recorded as practice and move each word's review schedule. Free on every Lexpad plan within fair-use limits
 - **Access:** Add `https://api.lexpad.app/mcp` as a custom connector in ChatGPT or Claude (or `claude mcp add --transport http lexpad https://api.lexpad.app/mcp`) and approve on a Lexpad page (OAuth 2.1 with PKCE); needs a free Lexpad account
 
+#### [Devplan (devplan.com)](https://devplan.com)
+
+- **Offers:** Product memory for AI agents: what customers asked for, what the team decided and what actually shipped, with every answer traced to its source (links to the tickets, calls and PRs behind it). Works with Claude, ChatGPT, Grok or any MCP client. Needs a Devplan account (plans at devplan.com)
+- **Access:** Add `https://app.devplan.com/api/v1/mcp` (Streamable HTTP) as a remote MCP server and sign in with OAuth. Setup: https://docs.devplan.com/mcp-integration/
+
 ### Marketing & CRM
 
 #### [datavessel MCP](https://datavessel.io/mcp)
