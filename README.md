@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [mireforma.net](https://mireforma.net)
+
+- **Offers:** Home renovation data for Spain: which permit each town hall requires (building licence, responsible declaration or prior notice), ICIO tax rate and fees, public renovation subsidies and tax deductions, official manufacturer price lists, room-by-room budget and shopping list estimates, and floor-plan checks against local rules, with official sources and dates for all 8,132 municipalities. 9 read-only tools.
+- **Access:** Free public endpoint at `https://mireforma.net/mcp/public` (Streamable HTTP); no account or API key required. An OAuth 2.1 endpoint for managing a renovation project is at `https://mireforma.net/mcp`. Docs at https://mireforma.net/desarrolladores#mcp
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
