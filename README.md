@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Oriancy Sovereign B2B & Compliance MCP](https://github.com/oriancy/oriancy-mcp-servers)
+
+- **Offers:** Four Pure-HTTP MCP servers for live US SEC EDGAR Form D startup funding signals, deduplicated EU/FR public tenders (TED v3 + BOAMP), EU/FR KYB & VAT verification (INSEE, BODACC, GLEIF LEI, VIES), and 6-list sovereign sanctions screening (OFAC, EU, UN, UK, FR, CH)
+- **Access:** Streamable HTTP at `https://mcp.apify.com/?actors=oriancy/sec-form-d-funding-signals-mcp,oriancy/eu-fr-public-tenders-mcp,oriancy/eu-fr-kyb-compliance-mcp,oriancy/global-eu-sanctions-screening-mcp` with `Authorization: Bearer <APIFY_API_TOKEN>`. Free to try on Apify's $5/mo Free tier; pay-per-event starting at $0.00005/start
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
