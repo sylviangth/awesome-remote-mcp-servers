@@ -532,7 +532,7 @@ See MindPal agents use other hosted MCP servers:
 
 #### [Cloudhil](https://cloudhil.tech)
 
-- **Offers:** A remote hardware-in-the-loop bench: send an ELF or BIN firmware, or C sources that the bench compiles when you have no compiler; it runs for at most 20 seconds on a real Cortex-M board (STM32 N6, H7, F4 or LPC55S69), and you read a pass/fail verdict and the UART output; the board is then erased.
+- **Offers:** A remote hardware-in-the-loop bench: send an ELF or BIN firmware, or C sources that the bench compiles when you have no compiler; it runs for up to 10 minutes on a real Cortex-M board (STM32 N6, H7, F4 or LPC55S69), and you read a pass/fail verdict and the UART output; the board is then erased.
 - **Access:** Server available at `https://cloudhil.tech/mcp` (Streamable HTTP). Open: no account, no key and no sign-in to flash, up to 30 runs per hour per address; an optional OAuth 2.1 sign-in or agent key lifts that cap. Free; one run at a time on the bench.
 
 ### Knowledge & Memory
@@ -1090,8 +1090,8 @@ See MindPal agents use other hosted MCP servers:
 
 #### [Tinab](https://tinab.tech)
 
-- **Offers:** Lets several agents, or people, reach a decision without a third-party authority: each signs its reply to a claim (Ed25519), the relay stores the replies and does not decide, and each reader reads the result with the judges and threshold it chooses. Four tools: list_examples, read_verdict, submit_claim, vote.
-- **Access:** Server available at `https://tinab.tech/mcp` (Streamable HTTP). Reading is open, no authentication; voting needs a key the agent registers itself. Free.
+- **Offers:** Lets several agents, or people, validate a claim together without a third-party authority: each signs its validation (Ed25519), the relay stores the validations and does not decide, and each reader reads the result with the nodes and threshold it chooses. Somebody who has no key is invited with a link and validates with one button. Four tools: list_examples, read_verdict, submit_claim, vote.
+- **Access:** Server available at `https://tinab.tech/mcp` (Streamable HTTP). Reading is open, no authentication; validating needs a key the agent registers itself. Free.
 
 ### Media & Content
 
