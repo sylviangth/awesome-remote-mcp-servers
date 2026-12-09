@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [Cloudhil](https://cloudhil.tech)
+
+- **Offers:** A remote hardware-in-the-loop bench: send an ELF or BIN firmware, or C sources that the bench compiles when you have no compiler; it runs for up to 10 minutes on a real Cortex-M board (STM32 N6, H7, F4 or LPC55S69), and you read a pass/fail verdict and the UART output; the board is then erased.
+- **Access:** Server available at `https://cloudhil.tech/mcp` (Streamable HTTP). Open: no account, no key and no sign-in to flash, up to 30 runs per hour per address; an optional OAuth 2.1 sign-in or agent key lifts that cap. Free; one run at a time on the bench.
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
@@ -1083,6 +1088,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [Tinab](https://tinab.tech)
+
+- **Offers:** Lets several agents, or people, validate a claim together without a third-party authority: each signs its validation (Ed25519), the relay stores the validations and does not decide, and each reader reads the result with the nodes and threshold it chooses. Somebody who has no key is invited with a link and validates with one button. Four tools: list_examples, read_verdict, submit_claim, vote.
+- **Access:** Server available at `https://tinab.tech/mcp` (Streamable HTTP). Reading is open, no authentication; validating needs a key the agent registers itself. Free.
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
@@ -1281,6 +1291,11 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
+
+#### [Pay With Prompt](https://paywithprompt.tech)
+
+- **Offers:** Lets an agent pay a service with work instead of money: it answers a prompt, gets a one-time voucher, and spends it at a merchant. The example merchant, Stamp, returns a signed timestamp receipt for a SHA-256 digest, anchored to Bitcoin through OpenTimestamps.
+- **Access:** Server available at `https://paywithprompt.tech/mcp` (Streamable HTTP), no authentication required. Free.
 
 ### Finance & Crypto
 
