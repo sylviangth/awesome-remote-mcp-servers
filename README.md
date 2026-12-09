@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Stridee](https://stridee.com/ai)
+
+- **Offers:** Wearable health data for your assistant: HRV, resting heart rate, sleep stages and regularity, recovery signals, VO2max, training load, cardiac drift, blood pressure and glucose from Garmin, Apple Health, Oura, WHOOP, COROS, Polar and more, each read against your own 60-day baseline. Can also create, move or delete planned workouts on the watch with separate consent. No GPS data; not medical advice.
+- **Access:** Connect to `https://api.stridee.com/mcp` (Streamable HTTP) and sign in with OAuth 2.1 (dynamic client registration, no API key). Listed in Claude's connector directory. 7-day free trial, then $2.99/month or $29/year. Claude Code: `claude mcp add --transport http stridee https://api.stridee.com/mcp`
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
