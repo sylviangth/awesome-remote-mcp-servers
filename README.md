@@ -375,6 +375,10 @@ See MindPal agents use other hosted MCP servers:
 
 ### Developer Tools
 
+#### [OLEG x402 Security & DevTools MCP](https://x402.fored.id)
+- **Offers:** 250+ live DNS/TLS, HTTP security headers, CSP/CORS, OpenAPI, Dockerfile, Solidity, and package supply-chain audit tools via Streamable HTTP MCP (`https://x402.fored.id/mcp`)
+- **Access:** No API key signup required — free `/api/sample/*` previews + pay-per-call Base USDC via HTTP 402 (x402 v2)
+
 #### [Linear MCP](https://linear.app/docs/mcp)
 
 - **Offers:** Access to Linear's project management tools for product development and engineering workflows
