@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [HyperFrames by HeyGen](https://hyperframes.heygen.com/guides/mcp)
+
+- **Offers:** Make, revise and render MP4 videos from a chat. Describe a video, change it in plain language, and get the MP4 back; videos are built as [HyperFrames](https://github.com/heygen-com/hyperframes) HTML compositions (open source, Apache 2.0) and rendered on HeyGen
+- **Access:** Streamable HTTP endpoint at `https://mcp.heygen.com/mcp/hyperframes/` with OAuth sign-in to a HeyGen account; rendering uses that account's HeyGen plan and credits. Setup for Claude, ChatGPT and Grok at [hyperframes.heygen.com/guides/mcp](https://hyperframes.heygen.com/guides/mcp)
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
