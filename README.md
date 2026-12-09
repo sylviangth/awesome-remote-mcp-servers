@@ -911,6 +911,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** YouTube transcript search and monitoring for your AI: exact quotes, full transcripts and speakers.
 - **Access:** Connect to `https://mcp.arcmira.com/mcp` over Streamable HTTP and sign in with OAuth, or send an Arcmira API key. An account is required; free and paid plans have usage limits. [API and connection docs](https://arcmira.com/docs/mcp-server).
 
+#### [CareerBoom](https://mcp.careerboom.ai)
+
+- **Offers:** AI job search for people and assistants: career profile, job matching, ATS resumes, cover letters, application tracking, and auto-apply.
+- **Access:** Remote Streamable HTTP at `https://mcp.careerboom.ai` with OAuth 2.1 and Dynamic Client Registration.
+
 #### [HireLayer MCP](https://hirelayer.co/mcp)
 
 - **Offers:** Recruiting tools: resume and CV parsing into structured JSON, job criteria extraction, candidate matching and ranking against a job, and skills normalization
