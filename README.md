@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [Hemmingway](https://hemmingway.io/mcp/)
+
+- **Offers:** Draft, rewrite, and audit prose, manuscripts, and scripts using Hemmingway models (`hemmingway-1.5`, `hemmingway-1`, `hemmingway-script`) and `qwen4-35b`
+- **Access:** Streamable HTTP endpoint at `https://hemmingway.io/api/mcp` with OAuth sign-in; also listed in the Official MCP Registry as `io.github.lukeckprobierts/hemmingway`. Free tier includes 3 prompts / `$0.50` starter credit on sign-in, then pay-as-you-go (`$0.30/M` input, `$0.06/M` cached, `$1.00/M` output for `qwen4-35b`)
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
