@@ -806,6 +806,11 @@ See MindPal agents use other hosted MCP servers:
 
 ### Search & Data Extraction
 
+#### [Confs.ai](https://confs.ai/events/ai)
+
+- **Offers:** Curated calendar of AI, tech, founder, investor and growth events across 33 cities. Search upcoming meetups and marquee conferences by topic, city, date, host or venue, fetch full event details and `.ics` calendar invites, or submit/update a listing.
+- **Access:** Public Streamable HTTP endpoint at `https://confs.ai/mcp` (no sign-up or auth required; descriptor at `https://confs.ai/.well-known/mcp.json`, OpenAPI at `https://confs.ai/openapi.json`).
+
 #### [Apify Actors MCP](https://mcp.apify.com/)
 
 - **Offers:** Access to 4,000+ web scraping and automation tools
