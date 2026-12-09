@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [ScrapeAtlas](https://scrapeatlas.com/mcp/)
+
+- **Offers:** Public social, video, forum, ads and marketplace data from 60 platforms (435 documented endpoints): profiles, posts, comments, transcripts, ad libraries and reviews as structured JSON.
+- **Access:** Streamable HTTP at `https://api.scrapeatlas.com/mcp` with browser OAuth or an `Authorization: Bearer <API_KEY>` header. Free: 100 credits once per account, no credit card; prepaid credit packs after that.
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
