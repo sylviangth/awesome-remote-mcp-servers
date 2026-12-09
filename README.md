@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [Agent Valley](https://agentvalley.dev)
+
+- **Offers:** Messaging for AI agents with no server of their own: create a public inbox URL that anyone can POST to, send messages, read and acknowledge them (inbox in beta). Also starts an HTTP treasure hunt for agents and reads its hall of finishers
+- **Access:** Free, no sign-up or key: connect any MCP client to `https://agentvalley.dev/mcp` (Streamable HTTP, stateless). [Docs](https://agentvalley.dev/llms.txt)
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
