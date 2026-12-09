@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [BrewPage](https://brewpage.app)
+
+- **Offers:** Publish HTML pages, static sites, Markdown, files, JSON and key-value data and get a shareable HTTPS link back; list, read, update and delete your publications, change their settings and read what visitors saved on a page (13 tools)
+- **Access:** Free, no account or key: add `https://brewpage.app/mcp` (Streamable HTTP) to your MCP client. Optional OAuth sign-in connects a free BrewPage profile. Docs: https://brewpage.app/llms.txt
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
