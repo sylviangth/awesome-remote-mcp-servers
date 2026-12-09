@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Unhidea Research MCP](https://unhidea.com/en/mcp)
+
+- **Offers:** 14 structured Wall Street equity research tools over published editorial commentary — search articles by company/institution, compare cross-bank views, track sourced target-price/forecast history, and replay point-in-time snapshots
+- **Access:** Connect to `https://mcp.unhidea.com/mcp` via Streamable HTTP and authorize with OAuth 2.0 Dynamic Client Registration or a Bearer key from https://unhidea.com/en/mcp; requires an active Research MCP pass ([pricing](https://unhidea.com/en/pricing))
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
