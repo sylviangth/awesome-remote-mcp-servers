@@ -993,7 +993,7 @@ See MindPal agents use other hosted MCP servers:
 
 #### [Tivrin Public MCP](https://tivrin.com/connector)
 
-- **Offers:** Live direct-employer job search across 600,000+ open roles from 33,000+ company career portals, full job detail lookups, and employer-stated salary benchmarks
+- **Offers:** Live direct-employer job search across 500,000+ open roles from 34,000+ company career portals across 28 global markets, full job detail lookups, and employer-stated salary benchmarks
 - **Access:** Zero-auth hosted Streamable HTTP endpoint at `https://tivrin.com/mcp/public` (full OAuth 2.1 personal & recruiter surface at `https://tivrin.com/mcp`; Official MCP Registry `io.github.Tivrin/tivrin-mcp-server`)
 
 
