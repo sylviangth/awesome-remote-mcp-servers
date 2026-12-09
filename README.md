@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Acquy annuaire](https://annuaire.acquy.fr/mcp)
+
+- **Offers:** French company data from public registers: Sirene, national business register and annual accounts (INPI), BODACC legal notices and insolvency proceedings, court decisions (Judilibre), public contracts, trademarks, and a solvency score with a recommended credit limit; Belgian and UK registers too. 36 tools
+- **Access:** Connect to `https://mcp.acquy.fr/mcp` (Streamable HTTP), sign in via OAuth 2.1 with a free Acquy annuaire account (dynamic client registration). Search is free; other calls use credits, with 100 free credits every month. Pricing: https://annuaire.acquy.fr/tarifs
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
