@@ -1284,6 +1284,11 @@ See MindPal agents use other hosted MCP servers:
 
 ### Finance & Crypto
 
+#### [Bill Check](https://billcheckhelp.com)
+
+- **Offers:** Medical bill help. Looks up a hospital's free or lower cost care program and income limits, checks a bill against the insurance EOB to show what you may owe or get back, and gives your state's official unclaimed money site. Read only, nothing stored.
+- **Access:** Connect to `https://billcheckhelp.com/mcp` over Streamable HTTP. Free, no key or sign in needed.
+
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
 
 - **Offers:** Live India IPO grey market premium (GMP), subscription (overall/QIB/NII/retail), upcoming IPOs / DRHP pipeline, and GMP accuracy vs listing gains for AI clients
@@ -1380,6 +1385,11 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Hosted service for making small personalized browser games from a sender's description of the recipient's habits, interests or inside jokes. Free use is within daily allowances. Optional subscriptions include more games and editing.
 - **Access:** Connect to `https://playablegift.com/mcp` over Streamable HTTP. No sign in is needed. See the [agent guide](https://playablegift.com/agents) for setup and tool details.
+
+#### [Ink & Torch](https://maps.rowhousesoftware.com)
+
+- **Offers:** Tabletop battle maps in the chat: dungeons, caves, taverns and forests, with a room key and a VTT file. The basic maps are free.
+- **Access:** Connect to `https://maps.rowhousesoftware.com/mcp` over Streamable HTTP. No key or sign in needed.
 
 ## Auto Counter
 
