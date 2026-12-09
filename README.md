@@ -169,6 +169,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Runs a containerized GPU job on a rented cloud machine under a hard dollar cap and returns the files it writes, with their SHA-256 hashes. Seven tools: a free estimate (expected price, time limit, whether prepaid credit covers it), submit, status, results, job list, dataset measurement and cancel
 - **Access:** Streamable HTTP endpoint at `https://symbioza.dev/mcp`. OAuth 2.1 sign-in in the browser (dynamic client registration, no API key). Estimates are free; running a job spends prepaid credit, never more than the job's budget. Pricing: https://symbioza.dev/pricing. Docs: https://symbioza.dev/agent
 
+#### [Compute & Zero-Egress Clearinghouse MCP](https://empire.fastmesh.dev/egress)
+
+- **Offers:** Exact-Fraction AWS/GCP/Azure internet egress vs. Cloudflare R2 2027 (+23.3% storage update) and Backblaze B2 cost comparisons, runnable Terraform zero-egress HCL patch generation, and live domain egress/SLA header audits
+- **Access:** Connect via Streamable HTTP at `https://empire.fastmesh.dev/mcp`. Egress calculator and domain audit tools are free and keyless (MIT open-source repo: https://github.com/pjrpjr/compute-token-egress-empire, Official MCP Registry `v2.1.0`); optional metered LLM routing sandbox keys can be minted via `POST https://empire.fastmesh.dev/v1/keys/sandbox`
+
 ### Databases & Storage
 
 #### [Egnyte MCP](https://developers.egnyte.com/docs/Remote_MCP_Server)
