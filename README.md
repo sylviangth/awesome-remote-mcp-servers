@@ -376,7 +376,7 @@ See MindPal agents use other hosted MCP servers:
 #### [Indaga AI](https://indaga.ai/connect)
 
 - **Offers:** Connect Claude, ChatGPT or another assistant to your Indaga DNA record and ask about your report. Wellness information, not medical advice.
-- **Access:** Remote Streamable HTTP at `https://app.indaga.ai/v1/mcp`; sign in to an Indaga account with OAuth. Connect is included with the full report ($99, one payment) or €7 a month without it. Listed in the official MCP Registry.
+- **Access:** Remote Streamable HTTP at `https://app.indaga.ai/v1/mcp`; sign in to an Indaga account with OAuth. Connect is included with the full report ($49, one payment) or €7 a month without it. Listed in the official MCP Registry.
 
 ### Developer Tools
 
