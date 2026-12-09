@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Nyria](https://nyria.io)
+
+- **Offers:** Claude, ChatGPT and Cursor send trade alerts to a Nyria strategy, and its bot places each order in your own broker or exchange account. Free on Nyria Paper.
+- **Access:** Connect to `https://api.nyria.io/mcp` via Streamable HTTP. Each call needs your strategy token as a Bearer header; the tool list reads without one. Docs: https://docs.nyria.io/alerts/mcp
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
