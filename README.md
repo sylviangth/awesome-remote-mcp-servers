@@ -804,6 +804,21 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Hostemi](https://hostemi.com/docs/mcp)
+
+- **Offers:** Short-term rental management for hosts on Airbnb, Booking.com, Vrbo, Expedia, Agoda, Trip.com and Szállás.hu: calendar, prices and stay rules, bookings, guest messages and reviews, listings and platforms, the booking website and reports, through 45 tools. Every change is first a preview that applies according to the host's approval setting
+- **Access:** Server available at `https://mcp.hostemi.com/mcp` (Streamable HTTP) with OAuth sign-in in the browser. Needs a Hostemi workspace on a paid plan; a 7-day free trial is available. [Setup guide](https://hostemi.com/docs/mcp)
+
+#### [Postemi](https://postemi.com/docs/mcp)
+
+- **Offers:** Social media scheduling for 37 platforms and apps, including Facebook, Instagram, X, LinkedIn, TikTok, Threads, Bluesky and Pinterest: view the calendar and channels, read analytics, and create a preview, a draft or a scheduled post, through 31 tools
+- **Access:** Server available at `https://mcp.postemi.com/mcp` (Streamable HTTP) with OAuth sign-in, or an MCP key as a Bearer token. Paid plans with a 7-day free trial. [Setup guide](https://postemi.com/docs/mcp)
+
+#### [Posty](https://posty.hu/en/docs/mcp)
+
+- **Offers:** Hungarian social media scheduler for 20 platforms, including Facebook, Instagram, X, LinkedIn, TikTok, YouTube, Threads and Bluesky: view the calendar and channels, upload photos and videos, preview a post, and create a draft, a scheduled post or one that goes out right away
+- **Access:** Server available at `https://api.posty.hu/mcp-oauth` (Streamable HTTP) with OAuth sign-in, or `https://api.posty.hu/mcp` with an MCP key as a Bearer token. Paid plans with a 7-day free trial. [Setup guide](https://posty.hu/en/docs/mcp)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
