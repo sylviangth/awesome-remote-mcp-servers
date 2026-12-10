@@ -803,6 +803,11 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
+#### [Overhearly](https://overhearly.com/assistants)
+
+- **Offers:** Finds people on X who need your product right now: people describing the problem you solve, asking for a tool like yours, or complaining about a competitor. For each person you get their post, why they fit, and a draft of the message to send (a comment, a thread reply or a DM), written in your own voice. You send every message yourself
+- **Access:** Server available at `https://overhearly.com/mcp` (Streamable HTTP) with OAuth 2.1 sign-in (PKCE, dynamic client registration); sign in with X. Connecting is free, and every X account gets one free sample search; after that a 3-day free trial, then $29/month
+
 
 ### Search & Data Extraction
 
