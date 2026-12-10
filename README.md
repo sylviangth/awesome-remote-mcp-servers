@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [NeurLead AI CRM](https://github.com/Neurlead/neurlead-crm-mcp)
+
+- **Offers:** CRM and AI dispatcher for home-service companies: leads and chats, calls, price list, schedule, technicians, estimates and invoices from your own workspace.
+- **Access:** Needs a NeurLead workspace; add `https://mcp.neurlead.com/connect/mcp` as a custom connector (OAuth).
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
@@ -1281,6 +1286,11 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
+
+#### [Neuro Home](https://github.com/Neurlead/neuro-home-mcp)
+
+- **Offers:** Books home services (handyman, TV mounting, furniture assembly, plumbing and electrical fixtures) in 8 US cities: matches the job, shows the price, offers arrival times and books a technician.
+- **Access:** Sign in with your phone number; add `https://mcp.neurohome.us/neuro-home/mcp` as a custom connector (OAuth).
 
 ### Finance & Crypto
 
