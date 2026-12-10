@@ -582,6 +582,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 18 tools to list, search, add, edit and practise words in the user's own Lexpad vocabulary notebook; quiz answers given in chat are recorded as practice and move each word's review schedule. Free on every Lexpad plan within fair-use limits
 - **Access:** Add `https://api.lexpad.app/mcp` as a custom connector in ChatGPT or Claude (or `claude mcp add --transport http lexpad https://api.lexpad.app/mcp`) and approve on a Lexpad page (OAuth 2.1 with PKCE); needs a free Lexpad account
 
+#### [Ultra](https://www.ultramcp.com)
+
+- **Offers:** Team knowledge base, shared skills and work cards for AI assistants. Search and update team knowledge, find and run shared skills, and create or find work cards within the person's workspace permissions
+- **Access:** Add the remote connector https://www.ultramcp.com/mcp (Streamable HTTP) and sign in with OAuth. Client setup: https://github.com/ultramcp/ultra-plugins. Official MCP Registry: com.ultramcp/ultra
+
 ### Marketing & CRM
 
 #### [datavessel MCP](https://datavessel.io/mcp)
