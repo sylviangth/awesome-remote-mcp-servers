@@ -1381,6 +1381,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Hosted service for making small personalized browser games from a sender's description of the recipient's habits, interests or inside jokes. Free use is within daily allowances. Optional subscriptions include more games and editing.
 - **Access:** Connect to `https://playablegift.com/mcp` over Streamable HTTP. No sign in is needed. See the [agent guide](https://playablegift.com/agents) for setup and tool details.
 
+#### [Blazium Games](https://blazium.games)
+
+- **Offers:** Publish and run games from an agent: store pages, builds, crash reports, analytics, keys, payouts; a separate player server finds, reviews and buys games.
+- **Access:** Connect to `https://mcp.blazium.games/developer` or `https://mcp.blazium.games/player` over Streamable HTTP. No token needed to connect; OAuth 2.1 or a key after account setup. Docs: https://docs.blazium.games/docs/mcp
+
 ## Auto Counter
 
 This repository automatically tracks the number of MCP servers listed. The counter is updated automatically via GitHub Actions whenever the README is modified, or you can run the update scripts manually:
