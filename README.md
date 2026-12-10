@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [traceroot](https://traceroot.ai/docs/mcp/get-started)
+
+- **Offers:** Read-only access to AI agent traces, sessions, findings, detectors, alerts, dashboards, datasets and evaluation runs in one traceroot project, plus read-only SQL
+- **Access:** Add `https://mcp.traceroot.ai/mcp` (Streamable HTTP) to your MCP client and sign in to traceroot with OAuth, then pick the project to share; no API key. Free plan available
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
