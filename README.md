@@ -584,6 +584,11 @@ See MindPal agents use other hosted MCP servers:
 
 ### Marketing & CRM
 
+#### [GetLeads MCP](https://www.getleads.io/mcp/)
+
+- **Offers:** AI agents search 509M+ B2B contacts and 17.8M+ companies, count matches, find decision makers, enrich records, and export CSV or JSON through a hosted MCP server. New accounts include 1,000 free credits
+- **Access:** Connect to `https://app.getleads.io/api/mcp` over Streamable HTTP and sign in with OAuth 2.1, or use a GetLeads API key as a bearer token
+
 #### [datavessel MCP](https://datavessel.io/mcp)
 
 - **Offers:** Read **and write** access to a full marketing & ecommerce stack — Google Analytics, Search Console, Google & Meta Ads, Shopify, WooCommerce, Shopware, Slack and LinkedIn (100+ tools across 10 connectors). BYOK
