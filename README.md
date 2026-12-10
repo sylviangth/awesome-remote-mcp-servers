@@ -87,6 +87,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Turn "Pieces" (single actions) and "Flows" (multi-step workflows) into MCP tools, with configurable inputs and outputs for MCP tools
 - **Access:** Use their cloud service or self-host. Go to AI → MCP in your Activepieces Dashboard, start connecting the tools that you want to give AI access to, use your unique server URL
 
+#### [Universal MCP](https://universalmcp.app)
+
+- **Offers:** Hosted remote Streamable HTTP MCP gateway (by Lancaster Agentic LLC) connecting ChatGPT, Claude, Gemini, Copilot, and Cursor to 100,000+ business software tools (10,000+ live self-serve public APIs across ERP, accounting, CRM, ecommerce, HR, and DevOps) with per-user read-only defaults, optional writes, and zero stored business records ([GitHub](https://github.com/LancasterAgentic/universalmcp), [Security](https://universalmcp.app/security))
+- **Access:** Connect via unified OAuth 2.1 endpoint `https://api.universalmcp.app/mcp` or per-software URLs `https://api.universalmcp.app/mcp/<slug>` (plus login-free directory discovery at `https://universalmcp.app/mcp/directory`)
+
 #### [Pipedream MCP](https://mcp.pipedream.com/)
 
 - **Offers:** Access to 2,500+ APIs and 10,000+ integration tools, with dedicated endpoints for each connected service
