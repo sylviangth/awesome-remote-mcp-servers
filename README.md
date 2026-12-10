@@ -1461,7 +1461,7 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Hosted service for making small personalized browser games from a sender's description of the recipient's habits, interests or inside jokes. Free use is within daily allowances. Optional subscriptions include more games and editing.
 - **Access:** Connect to `https://playablegift.com/mcp` over Streamable HTTP. No sign in is needed. See the [agent guide](https://playablegift.com/agents) for setup and tool details.
 
-#### [Ink & Torch](https://maps.rowhousesoftware.com)
+#### [Ink & Torch](https://inkandtorch.com)
 
 - **Offers:** Makes battle maps for tabletop games, with a room key and a VTT file.
 - **Access:** Connect to `https://maps.rowhousesoftware.com/mcp` over Streamable HTTP. No key or sign in needed. Four map types are free. Pro is $9 one time.
