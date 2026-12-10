@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Linkova](https://linkova.com/mcp)
+
+- **Offers:** Work inside a Linkova link-building account: search 225,000+ publishers with live prices and Ahrefs/Moz/Majestic/DataForSEO metrics, run LinkRadar competitor link-gap analysis, manage the cart, and read orders, articles and invoices. 26 tools (22 read, 4 write; each write asks for confirmation). Free account; placements are paid per order, and checkout stays in the web app
+- **Access:** Add `https://mcp.linkova.com/api/mcp` (Streamable HTTP) as a remote MCP server and sign in with your Linkova account (OAuth 2.1, no API key). Setup for each client: https://linkova.com/mcp
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
