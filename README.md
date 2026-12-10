@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Costory](https://docs.costory.io/features/mcp)
+
+- **Offers:** FinOps harness for platform teams that want to decentralize FinOps. Query allocated cloud, Kubernetes and AI spend across AWS, GCP and Azure, explain cost changes, and create alerts, reports and dashboards from chat. Read only on billing data: Costory recommends changes and never applies them. Open skills at https://github.com/costory-io/finops-skills
+- **Access:** Connect to `https://app-api.costory.io/mcp` (Streamable HTTP) and sign in with OAuth. 30-day free trial at https://app.costory.io/sign-up?utm_source=awesome-remote-mcp-servers&utm_medium=directory&utm_campaign=mcp-listings, then Starter from $300/month
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
