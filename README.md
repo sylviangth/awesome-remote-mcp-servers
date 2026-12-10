@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [FinQuest Korea Stocks & Bonds](https://mcp.finquest.space/)
+
+- **Offers:** Read-only Korean listed-company data built from DART filings for about 2,650 KOSPI/KOSDAQ companies: the company's own stated reasons for earnings changes quoted with sources, segment and regional revenue, financial statements, disclosures, shareholder filings, daily prices and exchange-traded corporate bonds
+- **Access:** Connect to `https://mcp.finquest.space/public/mcp` via Streamable HTTP. Free, no authentication or API key required. Docs and tool list: https://github.com/finquest-kr/finquest-mcp. Official Registry: `space.finquest/finquest`
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
