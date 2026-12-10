@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [G Maps Crawl MCP](https://gmapscrawl.com/google-maps-scraper-mcp)
+
+- **Offers:** Search public Google Maps business listings by keyword and location.
+- **Access:** Connect to `https://gmapscrawl.com/api/mcp` over Streamable HTTP with a G Maps Crawl API workspace key. The free tier includes 20 monthly requests shared with REST. [Setup documentation](https://docs.gmapscrawl.com/mcp/connect) is available.
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
