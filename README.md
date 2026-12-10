@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [reccd](https://app.getreccd.app/developers)
+
+- **Offers:** Check whether ChatGPT, Gemini, Perplexity and Claude recommend an app or website, who they name instead and which pages they cite; with a plan, track the answers weekly and rank, write and publish the fixes you approve
+- **Access:** Server available at `https://app.getreccd.app/mcp` (Streamable HTTP) with OAuth 2.1 dynamic client registration. Free scan and readiness check after email sign-in; plans from $79/month at [getreccd.app](https://getreccd.app)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
