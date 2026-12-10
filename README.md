@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [MuniMCP](https://munimcp.com)
+
+- **Offers:** Normalized US municipal building permit search, statewide multi-city search, and permit detail lookups across 200 US cities (all 50 states/DC) and 7 portal platforms with 6-hour health monitoring
+- **Access:** Connect directly to `https://munimcp.com/v1/mcp/municipal_permits_v1` (Streamable HTTP) with no API key for free discovery and 10 preview searches/day; paid Bearer API keys available for Starter ($29/mo) and Pro ($199/mo) at https://munimcp.com/docs
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
