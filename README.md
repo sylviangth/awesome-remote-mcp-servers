@@ -40,6 +40,7 @@ This repository showcases these plug-and-play MCP endpoints that can instantly e
 - 🎥 [Media & Content](#media--content) - Media processing and content management
 - 💳 [Payments & Commerce](#payments--commerce) - Payment processing and e-commerce solutions
 - 💹 [Finance & Crypto](#finance--crypto) - Financial services and cryptocurrency
+- 💼 [Jobs & Careers](#jobs--careers) - Resume, cover letter and job-search tools
 
 ## Who's Behind This Repo
 
@@ -1380,6 +1381,13 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Hosted service for making small personalized browser games from a sender's description of the recipient's habits, interests or inside jokes. Free use is within daily allowances. Optional subscriptions include more games and editing.
 - **Access:** Connect to `https://playablegift.com/mcp` over Streamable HTTP. No sign in is needed. See the [agent guide](https://playablegift.com/agents) for setup and tool details.
+
+### Jobs & Careers
+
+#### [WebResume](https://webresume.live/?ref=awesome-remote-mcp)
+
+- **Offers:** Tools to write a resume or cover letter from a job ad, change its design, publish it as an online CV, track saved jobs and check how a resume fits a job. Documents are written by AI. Publishing and deletes need the user's own confirmation.
+- **Access:** Connect to `https://mcp.webresume.live/mcp` using Streamable HTTP with OAuth sign-in on WebResume's own login page. A free account is enough to connect; some features need a paid plan. Setup guide: https://webresume.live/connect?ref=awesome-remote-mcp
 
 ## Auto Counter
 
