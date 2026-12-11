@@ -582,6 +582,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 18 tools to list, search, add, edit and practise words in the user's own Lexpad vocabulary notebook; quiz answers given in chat are recorded as practice and move each word's review schedule. Free on every Lexpad plan within fair-use limits
 - **Access:** Add `https://api.lexpad.app/mcp` as a custom connector in ChatGPT or Claude (or `claude mcp add --transport http lexpad https://api.lexpad.app/mcp`) and approve on a Lexpad page (OAuth 2.1 with PKCE); needs a free Lexpad account
 
+#### [Alfred Please](https://alfredplease.app)
+
+- **Offers:** Personal AI memory vault for saved X threads, Instagram Reels, and web articles with audio transcripts, on-demand visual frame analysis, and fast retrieval/triage via 5 MCP tools (`alfred_recent`, `alfred_search`, `alfred_get`, `alfred_analyze_video`, `alfred_update_item`).
+- **Access:** Connect to `https://beaming-stoat-552.convex.site/mcp` via Streamable HTTP with OAuth 2.1 (PKCE + Dynamic Client Registration). Public library open without login at alfredplease.app/#library; personal vault in free early-access waitlist (`https://alfredplease.app/guides/connect-saved-posts-to-claude-and-chatgpt-mcp`).
+
 ### Marketing & CRM
 
 #### [datavessel MCP](https://datavessel.io/mcp)
