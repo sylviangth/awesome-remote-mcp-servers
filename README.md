@@ -806,6 +806,11 @@ See MindPal agents use other hosted MCP servers:
 
 ### Search & Data Extraction
 
+#### [Health Vietnam MCP](https://healthvietnam.com/en/ai-agent)
+
+- **Offers:** Evidence-based multilingual medical search, medical knowledge graph traversal, health topic trees, and 16 validated clinical calculators across 8 languages (`vi`, `en`, `zh`, `th`, `id`, `km`, `lo`, `my`).
+- **Access:** Public Streamable-HTTP MCP server at `https://healthvietnam.com/mcp` with no authentication required ([discovery manifest](https://healthvietnam.com/.well-known/mcp.json), [OpenAPI 3.1](https://healthvietnam.com/openapi.json)).
+
 #### [Apify Actors MCP](https://mcp.apify.com/)
 
 - **Offers:** Access to 4,000+ web scraping and automation tools
