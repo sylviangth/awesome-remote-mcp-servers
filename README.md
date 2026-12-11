@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [RunningCompass](https://www.runningcompass.com/)
+
+- **Offers:** Search running events by name, location, date or distance and look up public race details.
+- **Access:** Connect to `https://mcp.runningcompass.com/mcp` using Streamable HTTP. No account or API key is required. [Connector documentation](https://mcp.runningcompass.com/).
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
