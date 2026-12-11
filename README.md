@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [factindex](https://factindex.org)
+
+- **Offers:** What's open now in South Korea: opening hours for 1M+ restaurants, cafes, bars and shops near any point, at any time, from Kakao Map, Naver and public data. Tools: `places_open_at`, `place_details`, `search_places`
+- **Access:** Streamable HTTP endpoint at `https://mcp.factindex.org`; works with no account (keyless trial, 10 calls a day). A free key (200 calls a day) comes from one `POST https://factindex.org/v1/signup` call. [Guide for agents](https://factindex.org/agents.md)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
