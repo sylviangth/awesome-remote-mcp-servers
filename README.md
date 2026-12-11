@@ -1086,7 +1086,7 @@ See MindPal agents use other hosted MCP servers:
 #### [Telofy MCP](https://telofy.de/integrationen/mcp-server)
 
 - **Offers:** Calls, caller requests, appointments and absences from a Telofy AI phone receptionist account (German-language SMB telephony, EU-hosted). Read-only by default; optional scopes let the assistant maintain the contact list and enter absences. It can never place calls.
-- **Access:** Server at `https://telofy.app/mcp` (Streamable HTTP) with OAuth sign-in and consent, or `https://api.telofy.app/mcp` with an API key as `Authorization: Bearer tlfy_...`. Paid plans from 79 EUR/month. Published in the official MCP registry as `app.telofy/telofy`.
+- **Access:** Server at `https://telofy.app/mcp` (Streamable HTTP) with OAuth sign-in and consent, or `https://api.telofy.app/mcp` with an API key as `Authorization: Bearer tlfy_...`. Paid plans from 39 EUR/month. Published in the official MCP registry as `app.telofy/telofy`.
 
 ### Media & Content
 
