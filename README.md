@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [RouteMarket](https://routemarket.io/en/)
+
+- **Offers:** Trip notebook for AI assistants: save places from a chat to a map, mark them as sure, maybe or rejected, assign days, set a hotel or start point and travel dates, and get a day-by-day walking plan with opening hours. Covers about 100 cities in 14 languages; for other cities the assistant can build a place pool.
+- **Access:** Add `https://routemarket.io/route-builder-api/mcp` (Streamable HTTP) as a custom connector in Claude, ChatGPT or Gemini and sign in with a free RouteMarket account via OAuth. Setup: [routemarket.io/en/polaczenia](https://routemarket.io/en/polaczenia)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
