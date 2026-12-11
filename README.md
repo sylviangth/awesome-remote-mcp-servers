@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [Sundry MCP](https://sundry.to/mcp)
+
+- **Offers:** Zero-login group planning links created and inspected from chat: date polls that export `.ics` on lock (Penciled), itemized dinner receipt splits (Chit — never handles or moves money), no-duplicate gift wishlists (Bunting), host-blind Secret Santa draws (Hat), potlucks (Spread), anonymous group budgets (Brim), mutual-bail rainchecks (Raincheck), and custom multi-block boards. Guest answers prepared by assistants are always staged on the server for one-tap confirmation in the person's own browser.
+- **Access:** Public Streamable HTTP endpoint at `https://sundry.to/api/mcp` (no account or API key required; optional Bearer creator key from `https://sundry.to/mine` for host ownership). Also published in the Official MCP Registry as `to.sundry/sundry`. [Docs & playground](https://sundry.to/mcp) · [llms.txt](https://sundry.to/llms.txt)
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
