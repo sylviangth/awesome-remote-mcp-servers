@@ -1381,6 +1381,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Hosted service for making small personalized browser games from a sender's description of the recipient's habits, interests or inside jokes. Free use is within daily allowances. Optional subscriptions include more games and editing.
 - **Access:** Connect to `https://playablegift.com/mcp` over Streamable HTTP. No sign in is needed. See the [agent guide](https://playablegift.com/agents) for setup and tool details.
 
+#### [AskingFate](https://askingfate.com/mcp-integration)
+
+- **Offers:** Multi-tradition astrology and tarot MCP server covering Western Tropical, Vedic Lahiri, Thai Suriyayat, and Chinese BaZi natal charts, transits, synastry, daily horoscopes, and 78-card Rider-Waite tarot readings.
+- **Access:** Connect via Streamable HTTP at `https://mcp.askingfate.com/mcp` with OAuth 2.1 (supports Claude, ChatGPT, Cursor, and MCP clients). See the [MCP integration guide](https://askingfate.com/mcp-integration) for setup details.
+
 ## Auto Counter
 
 This repository automatically tracks the number of MCP servers listed. The counter is updated automatically via GitHub Actions whenever the README is modified, or you can run the update scripts manually:
