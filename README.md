@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Copia](https://copiacash.com/help/connect-ai-assistant)
+
+- **Offers:** Hosted MCP server for Copia budgets. Ask about your spending and change your budget from Claude, ChatGPT, or Cursor, with a preview before every change
+- **Access:** Connect to `https://api.copiacash.com/api/mcp` via Streamable HTTP and sign in with OAuth 2.1; requires a paid Copia plan ([pricing](https://copiacash.com/pricing))
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
