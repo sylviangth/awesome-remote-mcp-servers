@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [SkyAccess](https://skyaccess.com)
+
+- **Offers:** Search live private jet empty leg flights, get charter price estimates, and submit booking requests
+- **Access:** Free, no account or API key. Server available at `https://mcp.skyaccess.com/mcp` (Streamable HTTP). Docs: https://github.com/sky-access/skyaccess-mcp
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
