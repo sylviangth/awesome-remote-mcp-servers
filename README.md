@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [LinkDigest](https://linkdigest.dev/?ref=awesome-hosted-mcp)
+
+- **Offers:** Read Xiaohongshu (RedNote), Douyin, Bilibili, TikTok, YouTube, Weibo, WeChat article, X and Instagram links as text an agent can use (timed transcript, text in images and frames, caption, top comments), and search Xiaohongshu, Douyin, YouTube and X
+- **Access:** Streamable HTTP endpoint `https://linkdigest.dev/mcp` with an API key from linkdigest.dev sent as `Authorization: Bearer <key>`; paid credits, 5 free on sign-up, and links someone has already read cost 0. Also in the official MCP Registry as `dev.linkdigest/linkdigest`
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
