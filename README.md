@@ -1219,6 +1219,10 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
+#### [Pinin](https://pinin.ai/developers)
+
+- **Offers:** Photo restoration over MCP: repairs dust, scratches, tears and fading, colorizes black-and-white and sepia scans, and upscales or deblurs soft photographs. Eight tools cover submitting a job, reading its status, listing and cancelling jobs, signed download links, and account, usage and mode lookups.
+- **Access:** Streamable HTTP endpoint at `https://pinin.ai/api/mcp`, authenticated with `Authorization: Bearer <PININ_API_KEY>` (or `X-API-Key`). Create a key at [pinin.ai/developers](https://pinin.ai/developers). Pricing: the API requires the Enterprise plan; one credit is charged per restored image and refunded automatically if a job fails. `initialize` and `tools/list` answer without a key, so a client can read the tool list before signing up. A local stdio bridge (`npx -y pinin-mcp`) talks to the same endpoint for clients that prefer no remote transport.
 
 ### Payments & Commerce
 
