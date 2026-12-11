@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Polycool Polymarket MCP](https://polycoolapp.com/polymarket-mcp)
+
+- **Offers:** Free, read-only Polymarket data: top traders in 26 categories, trader profiles, smart money moves, whale trades, PnL leaderboard, market search and arbitrage spreads (11 tools, no orders placed)
+- **Access:** Add `https://polycoolapp.com/mcp` (Streamable HTTP) as a remote MCP server. No account, no API key. Setup for Claude, ChatGPT, Cursor and VS Code: [docs](https://polycoolapp.com/polymarket-mcp)
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
