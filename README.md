@@ -530,6 +530,12 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [x402-audit-api](https://x402-audit-api.mud-decimal-451.workers.dev/skill.md)
+
+- **Offers:** Deterministic static security auditor for AI agents: JSON/ABI and GitHub repo audits, deep ABI/repo security scans (prompt-injection and secret detection), Solana token audit, EVM address risk checks, and market pulse data.
+- **Access:** Add `https://x402-mcp-bridge.mud-decimal-451.workers.dev/mcp` (Streamable HTTP) to your MCP client — no account or API key needed, and `initialize`/`tools/list` are free. `tools/call` never executes without payment: unpaid calls return an HTTP 402 x402 challenge (or, when an `mcp-protocol-version` header is present, an `isError` result carrying the challenge in `_meta`); pay per call in USDC on Base via the paid REST routes at https://x402-audit-api.mud-decimal-451.workers.dev (query $0.01, market-pulse $0.01, address-risk $0.02, solana-token-audit $0.05, security-scan $0.10). Docs: https://x402-audit-api.mud-decimal-451.workers.dev/skill.md
+
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
