@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [TokPortal](https://developers.tokportal.com/mcp)
+
+- **Offers:** Schedule posts and track results on TikTok and Instagram accounts operated by human managers.
+- **Access:** Connect to `https://app.tokportal.com/api/ext/mcp` over Streamable HTTP and sign in to your TokPortal workspace with OAuth. Quotes are free. Ordering managed accounts or additional video slots uses workspace credits.
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
