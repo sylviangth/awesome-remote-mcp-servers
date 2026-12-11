@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [HailBytes Security MCP](https://github.com/HailBytes/security-mcp)
+
+- **Offers:** 21 read-only security tools: CVSS scoring, CVE lookup with CISA KEV and EPSS, SBOM vulnerability scan/diff/quality, security header and CSP grading, SPF/DKIM/DMARC checks, pentest scope checks, password analysis, phishing-template linting, CAIQ-Lite validation and MCP config scanning
+- **Access:** Add `https://hailbytes-security-mcp.hailbytes.workers.dev/mcp` (Streamable HTTP) to your MCP client with the header `X-RapidAPI-Key: <key>`. Subscribe to the HailBytes APIs on RapidAPI at https://rapidapi.com/organization/hailbytes; each has a free Basic plan
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
