@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Black Flag Alert](https://blackflagalert.com/developers)
+
+- **Offers:** Read-only England & Wales company credit-risk intelligence: R-Score (0-100), 5-year filed accounts, charges, County Court Judgments, High Court winding-up petitions, directors and beneficial owners (also listed in the official MCP Registry as `com.blackflagalert/mcp`)
+- **Access:** Streamable HTTP endpoint at `https://blackflagalert.com/api/mcp`; instant free 14-day trial API key (`POST https://blackflagalert.com/api/v2/signup`, no card) or OAuth 2.1 (`https://blackflagalert.com/.well-known/oauth-protected-resource`)
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
