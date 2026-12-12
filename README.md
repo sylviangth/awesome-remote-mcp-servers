@@ -375,8 +375,8 @@ See MindPal agents use other hosted MCP servers:
 
 #### [Enshape](https://enshapeapp.com/integrations)
 
-- **Offers:** Search restaurant menus, compare calories and macros with daily targets, and save meals to a private food diary.
-- **Access:** Connect to `https://enshapeapp.com/mcp` (Streamable HTTP) and authorize with OAuth. Free accounts include 15 tool attempts per UTC day.
+- **Offers:** Search restaurant menus, compare macros with daily targets and log up to eight foods for one meal with updated daily totals in one call.
+- **Access:** Connect to `https://enshapeapp.com/mcp` (Streamable HTTP) and authorize with OAuth. Free accounts include 45 tool attempts per UTC day.
 
 ### Developer Tools
 
