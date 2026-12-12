@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [Teamdock](https://teamdock.ai/mcp)
+
+- **Offers:** Five tools for starting and finding a Teamdock workspace: check whether a shop name is free, start a hosted WooCommerce shop with its back office (answers a Stripe checkout link the person opens themselves; 14 days free, then €49 a month excl. VAT), list the workspaces an e-mail address pays for, and explain how to add one. Each workspace also has its own MCP server for orders, customers, products, tickets and Peppol invoices, where refunds, invoices and messages to customers always wait for a person's approval
+- **Access:** Add `https://teamdock.ai/mcp` (Streamable HTTP) as a remote MCP server and sign in with a code sent by e-mail or with Google (OAuth 2.1 with PKCE, dynamic client registration or client ID metadata documents; no API key). Docs: https://github.com/team-dock/mcp
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
