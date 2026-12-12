@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [Taskade MCP](https://www.taskade.com/docs/mcp)
+
+- **Offers:** Official Taskade MCP server. Connect Claude, ChatGPT, Codex, Grok Build (formerly Cursor) or VS Code to your Taskade workspace: projects, tasks, AI agents, automations and Taskade Genesis apps
+- **Access:** Server available at `https://www.taskade.com/mcp` (Streamable HTTP) with OAuth sign-in with a Taskade account, no API key. Works on every Taskade plan, Free included
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
