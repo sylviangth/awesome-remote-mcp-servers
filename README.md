@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [EVLease.net](https://evlease.net)
+
+- **Offers:** Live electric car finance offers in 14 countries: EV lease, UK salary sacrifice, business lease, EV loan, home charger and EV insurance offers by country, model and monthly budget (`search_ev_offers`), 100 EV models with their lowest monthly price (`list_ev_models`) and each country's EV company-car tax rule (`get_ev_tax_rules`). Free, read-only
+- **Access:** Add `https://evlease.net/api/mcp` (Streamable HTTP) as a remote MCP server. No sign-up or API key. Also listed in the official MCP Registry as `net.evlease/ev-lease-offers`
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
