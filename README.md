@@ -2,11 +2,11 @@
 
 A curated list of remote Model Context Protocol (MCP) Servers accessible via a simple URL endpoint.
 
-🚀 <!-- MCP_COUNT -->**259 MCP servers**<!-- /MCP_COUNT --> 🔥 ready for instant integration!
+🚀 <!-- MCP_COUNT -->**260 MCP servers**<!-- /MCP_COUNT --> 🔥 ready for instant integration!
 
 <div align="center">
 
-![MCP Servers](https://img.shields.io/badge/MCP%20Servers-259-brightgreen?style=for-the-badge&logo=server&logoColor=white)
+![MCP Servers](https://img.shields.io/badge/MCP%20Servers-260-brightgreen?style=for-the-badge&logo=server&logoColor=white)
 ![Categories](https://img.shields.io/badge/Categories-13-blue?style=for-the-badge&logo=folder&logoColor=white)
 ![Zero Setup](https://img.shields.io/badge/Zero%20Setup-✅-success?style=for-the-badge&logo=rocket&logoColor=white)
 ![Instant Integration](https://img.shields.io/badge/Instant%20Integration-⚡-yellow?style=for-the-badge&logo=zap&logoColor=white)
@@ -1082,6 +1082,11 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
+
+#### [MCPMails](https://mcpmails.com)
+
+- **Offers:** Send real physical USPS mail (4x6/6x9 photo postcards from $1.49, First-Class letters from $1.87, USPS Certified Mail with Electronic Return Receipt $12.99, MICR checks, bulk CSV, EDDM street drops) and manage bare-metal custom-domain email fleets across 85+ MCP tools
+- **Access:** Streamable HTTP server at `https://mcpmails.com/mcp`. Zero-auth for read-only physical quotes, USPS carrier routes, and $5 agent vouchers; Bearer key (or 1-click free 24h sandbox at https://mcpmails.com/docs#mcp-sandbox) for full workspace operations, with pay-per-use Stripe Checkout or HTTP x402 Base Mainnet USDC
 
 ### Media & Content
 
