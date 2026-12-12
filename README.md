@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Ertori](https://ertori.com/mcp-server)
+
+- **Offers:** Read-only numbers and reviews for all of a developer's apps and sites in one server: downloads, store page views, conversion, revenue and MRR, site visitors, search clicks, App Store and Google Play reviews and sharp changes, from App Store Connect, Google Play Console, GA4, Search Console, RevenueCat, Stripe, Plausible, Umami, PostHog and more
+- **Access:** Streamable HTTP at `https://ertori.com/mcp` with OAuth sign-in; sources are connected on ertori.com, where keys are stored encrypted. The dashboard is free for 2 projects; the MCP connector is part of Pro ($5/month). [Setup guide](https://ertori.com/mcp-server)
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
