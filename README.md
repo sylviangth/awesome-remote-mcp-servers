@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [A7s.ai (A7s Analytics)](https://a7s.ai)
+
+- **Offers:** Web, AI crawler/GEO, and net revenue analytics for AI agents via 41 native MCP tools — query traffic, funnels, retention, 25+ AI crawlers (including Cloudflare edge logs), Google Search Console SEO radars, and Stripe, Creem, Waffo, and Dodo Payments revenue attribution paired with a 1.95 KB MIT tracker
+- **Access:** Connect to `https://a7s.ai/mcp` (Streamable HTTP) with OAuth 2.1 or a workspace API key (`Authorization: Bearer <api_key>`); also listed in the official MCP Registry as `ai.a7s/a7s` (docs at https://a7s.ai/docs/mcp and https://a7s.ai/llms.txt). Free tier includes 5 sites and 100K human pageviews/month, with paid plans available
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
