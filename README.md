@@ -33,6 +33,7 @@ This repository showcases these plug-and-play MCP endpoints that can instantly e
 - 📊 [Data & Analytics](#data--analytics) - Data processing, analytics, and visualization
 - 🛠️ [Developer Tools](#developer-tools) - Tools for developers and software engineering
 - 🎮 [Gaming & Entertainment](#gaming--entertainment) - Games and entertainment experiences for AI agents
+- 🖥️ [IT & Device Management](#it--device-management) - Device fleets, MDM and remote support for IT teams
 - 🧠 [Knowledge & Memory](#knowledge--memory) - Knowledge bases and vector databases
 - 🎯 [Marketing & CRM](#marketing--crm) - Marketing automation and customer management
 - 🔎 [Search & Data Extraction](#search--data-extraction) - Search engines and information retrieval
@@ -1392,6 +1393,19 @@ This repository automatically tracks the number of MCP servers listed. The count
 # Using Node.js
 node scripts/update-counter.js
 ```
+
+
+### IT & Device Management
+
+#### [AndroidNexus](https://androidnexus.ai)
+
+- **Offers:** Android Enterprise device management: check fit and device support without an account, then fleet overview, device search and detail, and policy changes you review and confirm
+- **Access:** Add `https://api.androidnexus.ai/mcp` as a remote MCP server and sign in with your DeviceNexus account (OAuth 2.1)
+
+#### [DeviceView](https://deviceview.ai)
+
+- **Offers:** Remote view, control and unattended access for Linux (including Wayland), Windows, macOS and Android: fleet search, device status, live screen view and scripted changes you confirm
+- **Access:** Add `https://api.deviceview.ai/mcp` as a remote MCP server and sign in with your DeviceNexus account (OAuth 2.1)
 
 ## Contributing
 
