@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [FormGPT](https://formgpt.co/google-form-mcp)
+
+- **Offers:** Create Google Forms and quizzes, add questions to existing forms and read responses in your own Google account. Free plan; paid plans from $3.99/week.
+- **Access:** Add `https://formgpt.co/mcp` (Streamable HTTP) to your MCP client and sign in with Google (OAuth) when asked. Setup guide: [formgpt.co/google-form-mcp](https://formgpt.co/google-form-mcp)
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
