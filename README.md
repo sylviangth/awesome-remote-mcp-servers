@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [TarifaOficio USA](https://tarifa.listingrail.com/mcp)
+
+- **Offers:** Estimate US home service prices by trade, state and metro, compare state rates and draft English or Spanish quotes.
+- **Access:** Connect to `https://tarifa.listingrail.com/mcp` over Streamable HTTP. Free, read-only, no account or key required.
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
