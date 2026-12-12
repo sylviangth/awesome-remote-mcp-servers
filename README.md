@@ -375,8 +375,8 @@ See MindPal agents use other hosted MCP servers:
 
 #### [bitemporal.dev](https://bitemporal.dev)
 
-- **Offers:** Zero-lookahead Point-in-Time AS OF slices and SQL aggregations across 49 regulatory, SEC filing, EPA emissions, WARN layoff, energy queue, drug shortage, and AI/GPU pricing Parquet datasets (`known_time_utc` + `event_period_end_utc`)
-- **Access:** Connect directly to `https://bitemporal.dev/mcp` (Streamable HTTP) with no API key for free discovery (`list_datasets`, `describe_dataset`) and 10 live preview calls/day (`preview_pit_rows`), or pay per query with x402 USDC on Base ($0.02-$0.08) or a Bearer API key at https://bitemporal.dev/docs
+- **Offers:** Zero-lookahead Point-in-Time AS OF slices and SQL aggregations across 111 Parquet datasets (survivorship-free US SEC XBRL & filings including delisted tickers, 2000-2026 BLS macro revision vintages, Treasury/Fed rates, CFTC COT, EPA emissions, WARN layoffs, power grid queues, drug shortages & GPU spot pricing)
+- **Access:** Connect directly to `https://bitemporal.dev/mcp` (Streamable HTTP) with no API key for free discovery (`list_datasets`, `describe_dataset`) and 10 live preview calls/day (`preview_pit_rows`), or pay per query with x402 USDC on Base ($0.02-$0.08) or a $29 Starter Credit Pack (1,500 non-expiring queries) at https://bitemporal.dev/pricing
 
 ### Developer Tools
 
