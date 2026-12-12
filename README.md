@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [Eddocu](https://eddocu.com)
+
+- **Offers:** Public, read-only document tool finder, free template search, app install links, and product reference across 40 languages for PDF, Word (DOCX), PowerPoint (PPTX), Apple Pages, Keynote, LaTeX, and UYAP UDF tasks.
+- **Access:** Free public Streamable HTTP endpoint at `https://eddocu.com/mcp`; no account or API key required. Server card at https://eddocu.com/.well-known/mcp/server-card.json and docs at https://eddocu.com/llms.txt. Listed in the official MCP Registry as `com.eddocu/site`.
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
