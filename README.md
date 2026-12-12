@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Property How Much](https://www.propertyhowmuch.sg/mcp)
+
+- **Offers:** Sale prices of Singapore private condos and executive condos, from URA's caveat records. Five read-only tools: `search`, `get`, `compare`, `analyze` and `history` (`history` needs Premium)
+- **Access:** Connect to `https://mcp.propertyhowmuch.sg/mcp` (Streamable HTTP) and sign in with OAuth 2.1. A free account gets 12 lookups; Lite and Premium plans have no limit. Docs at https://www.propertyhowmuch.sg/mcp
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
