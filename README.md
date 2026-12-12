@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Apindex](https://getapindex.com)
+
+- **Offers:** Job postings taken from employer career pages, public tenders and contract awards, and an official economic calendar: list datasets, read schemas, count matches, search with filters and page through rows. Free sample rows are included
+- **Access:** Public endpoint at `https://getapindex.com/mcp` (Streamable HTTP). Catalogue, schemas and free samples need no account or token; the full-data tools use your own Apify API token (`Authorization: Bearer`), billed per record by Apify. Docs at https://getapindex.com/agents
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
