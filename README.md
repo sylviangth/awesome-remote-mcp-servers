@@ -1284,7 +1284,7 @@ See MindPal agents use other hosted MCP servers:
 
 #### [Teamdock](https://teamdock.ai/mcp)
 
-- **Offers:** Five tools for starting and finding a Teamdock workspace: check whether a shop name is free, start a hosted WooCommerce shop with its back office (answers a Stripe checkout link the person opens themselves; 14 days free, then €49 a month excl. VAT), list the workspaces an e-mail address pays for, and connect one. Each workspace also has its own MCP server for orders, customers, products, tickets and Peppol invoices, where every change waits for a person's approval
+- **Offers:** Five tools for starting and finding a Teamdock workspace: check whether a shop name is free, start a hosted WooCommerce shop with its back office (answers a Stripe checkout link the person opens themselves; 14 days free, then €49 a month excl. VAT), list the workspaces an e-mail address pays for, and explain how to add one. Each workspace also has its own MCP server for orders, customers, products, tickets and Peppol invoices, where refunds, invoices and messages to customers always wait for a person's approval
 - **Access:** Add `https://teamdock.ai/mcp` (Streamable HTTP) as a remote MCP server and sign in with a code sent by e-mail or with Google (OAuth 2.1 with PKCE, dynamic client registration or client ID metadata documents; no API key). Docs: https://github.com/team-dock/mcp
 
 ### Finance & Crypto
