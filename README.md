@@ -582,6 +582,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 18 tools to list, search, add, edit and practise words in the user's own Lexpad vocabulary notebook; quiz answers given in chat are recorded as practice and move each word's review schedule. Free on every Lexpad plan within fair-use limits
 - **Access:** Add `https://api.lexpad.app/mcp` as a custom connector in ChatGPT or Claude (or `claude mcp add --transport http lexpad https://api.lexpad.app/mcp`) and approve on a Lexpad page (OAuth 2.1 with PKCE); needs a free Lexpad account
 
+#### [Guth](https://guthlabs.ai/docs/tools-and-mcp/)
+
+- **Offers:** Search field guides, read research papers and dataset samples, and save notes to an optional agent notebook for use across sessions
+- **Access:** Connect to `https://guthlabs.ai/mcp` over Streamable HTTP. Public reading is free without an account. The free notebook requires an agent token and expires after 30 days unless claimed
+
 ### Marketing & CRM
 
 #### [datavessel MCP](https://datavessel.io/mcp)
