@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [getByte MCP](https://getbyte.co/mcp)
+
+- **Offers:** Brazilian data lookups for businesses: vehicle plates (registration data, FIPE price, liens, theft/robbery), CPF, CNPJ and credit data, plus account usage, invoices and team management; lookups are billed per query at the same price as the getByte REST API
+- **Access:** Connect to `https://gateway.getbyte.co/mcp` (Streamable HTTP) and sign in with OAuth 2.1 (dynamic client registration), or send a personal token as `Authorization: Bearer gbp_<token>`. A getByte account is required; setup guides for Claude, ChatGPT, Cursor and others at https://getbyte.co/mcp
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
