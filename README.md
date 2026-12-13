@@ -1393,6 +1393,13 @@ This repository automatically tracks the number of MCP servers listed. The count
 node scripts/update-counter.js
 ```
 
+
+#### [Holosol x402 SuperRPC](https://holosol.xyz/mcp)
+Multi-chain pay-per-call x402 v2 SuperRPC MCP server (`xyz.holosol/superrpc`) covering Solana and 13 EVM chains with 100x+ auto-chunked reads, zero API keys, and live production proof at [ftl.holosol.xyz](https://ftl.holosol.xyz).
+- **Endpoint**: `https://holosol.xyz/mcp`
+- **Auth**: Open (`x402 v2` pay-per-call, zero API keys)
+- **Repo**: [staccDOTsol/holosol-iaas](https://github.com/staccDOTsol/holosol-iaas)
+
 ## Contributing
 
 Contributions are welcome! Please see the [CONTRIBUTING.md](CONTRIBUTING.md) file for guidelines.
