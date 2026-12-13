@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Have I Been Ransomed?](https://haveibeenransom.com)
+
+- **Offers:** Read-only exposure checks (`search_exposure`) for one email or domain per search against ransomware and breach data, returning match counts and up to 10 related sources. A second tool, `get_limits`, reports the account's plan and remaining quota. It does not return passwords, cookies or raw files.
+- **Access:** Add `https://haveibeenransom.com/mcp` as a remote MCP server, choose OAuth with automatic client registration, and sign in. Requires a paid plan, Professional or above. Searches start with the account's verified email; other emails and domains need verified access. Docs: https://haveibeenransom.com/howmcp
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
