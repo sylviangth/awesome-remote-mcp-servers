@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [TiHub](https://mcp.tihub.space/)
+
+- **Offers:** Monthly cost estimates for Databricks, Snowflake, Amazon Redshift, AWS Glue and common AWS waste on 245 dated public list prices, with savings levers and read-only SQL or CLI commands to get real inputs; also small-business AI ideas and TiHub services. Read-only except one tool that sends a request to the TiHub team after the user confirms.
+- **Access:** Free public endpoint at `https://mcp.tihub.space/mcp` (Streamable HTTP); no account or API key required. Docs at https://mcp.tihub.space/
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
