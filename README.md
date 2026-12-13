@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Prosto VPN](https://prostoi.net/ai)
+
+- **Offers:** Read-only tools for Prosto VPN (prostoi.net): plans and 7-day free trial, Happ setup guides by device, server countries, payment methods and live Russia internet and service outage status.
+- **Access:** Free Streamable HTTP endpoint at `https://mcp.prostoi.net/mcp`; no account or API key required.
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
