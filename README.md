@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [TeleTraff MCP Server](https://teletraff.com/en/telegram-mcp)
+
+- **Offers:** Remote MCP server connecting Claude, Cursor, ChatGPT, Cline, Codex, and n8n to Telegram account fleets for multi-day warmup, channel & audience parsing, AI commenting, direct outreach, and unified AI inbox with built-in pacing guardrails and FloodWait protection
+- **Access:** Connect via Streamable HTTP at `https://teletraff.com/api/public/mcp` using OAuth 2.1 + PKCE or a Bearer API token (`tg_sk_live_…`). Free 3-day trial ($0, no card, up to 10 accounts, 3 threads per module) and paid plans from $29/mo ([GitHub docs](https://github.com/teletraff-guides/teletraff-mcp))
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
