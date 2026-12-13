@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [Webin Studio Intelligence & Security Suite](https://mcpize.com/mcp/webin-intelligence-security-suite)
+
+- **Offers:** 19 keyless Streamable HTTP MCP tools (39 intelligence and security capabilities) covering `<1ms` prompt-injection and Unicode-tag firewalls, PII/secret redaction, SQL/JWT/ReDoS/`mcp.json` audits, live OSV CVEs, DNS/SSL/SSRF checks, DeFi/onchain risk, URL-to-Markdown extraction, and B2B/KRX market intelligence
+- **Access:** Dual-rail hosted endpoints — subscribe on [MCPize](https://mcpize.com/mcp/webin-intelligence-security-suite) (Free 50 calls/mo, `$9/mo` Pro via Stripe) or connect directly with zero account or API key to `https://webinstudio-x402-mcp-gateway.thenthenthen.workers.dev/mcp` (free discovery and previews; `$0.001–$0.04` per paid call in Base Mainnet USDC via x402). Source: [GitHub](https://github.com/webinstudio-plugins/webin-mcpize-intel-server)
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
