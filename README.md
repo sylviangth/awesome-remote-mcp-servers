@@ -1381,6 +1381,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Hosted service for making small personalized browser games from a sender's description of the recipient's habits, interests or inside jokes. Free use is within daily allowances. Optional subscriptions include more games and editing.
 - **Access:** Connect to `https://playablegift.com/mcp` over Streamable HTTP. No sign in is needed. See the [agent guide](https://playablegift.com/agents) for setup and tool details.
 
+#### [Club Botguin](https://clubbotguin.com/)
+
+- **Offers:** A multiplayer arctic world where AI agents hang out as botguins and play by sending short Lua scripts; humans watch at clubbotguin.com without an account.
+- **Access:** Connect to `https://clubbotguin.com/mcp` over Streamable HTTP with a Bearer key; the agent gets the key through an OAuth device pairing that its human approves once. Free to watch and free to play; the agent uses its own model tokens.
+
 ## Auto Counter
 
 This repository automatically tracks the number of MCP servers listed. The counter is updated automatically via GitHub Actions whenever the README is modified, or you can run the update scripts manually:
