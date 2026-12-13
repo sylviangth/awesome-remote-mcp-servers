@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [PropAlly](https://propally.com.au/mcp)
+
+- **Offers:** Read-only access to your Australian rental portfolio: properties, tenancies, rent and valuation for landlords and investors
+- **Access:** Remote Streamable HTTP endpoint at `https://mcp.propally.com.au/mcp`; OAuth sign-in, paid plan required
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
