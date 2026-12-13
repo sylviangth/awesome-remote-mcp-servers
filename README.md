@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [JustRank](https://justrank.it)
+
+- **Offers:** SEO for your website: check site health, research keywords with search volume ranges, plan the month, review articles written by JustRank and publish them to your site, read Search Console results. Polish and English
+- **Access:** Streamable HTTP endpoint at `https://justrank.it/api/mcp`. OAuth sign-in from claude.ai and ChatGPT, or an agent key from the JustRank panel as a Bearer token (Claude Code, Cursor, Codex). Account required: 7 days free, then a paid plan
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
