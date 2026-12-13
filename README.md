@@ -1242,6 +1242,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Finds current coupon codes, promo codes, deals and discounts for stores and products
 - **Access:** Connect to `https://mcclipface.com/mcp/read` via Streamable HTTP. No authentication required.
 
+#### [BabyShowerDress MCP](https://babyshowerdress.com/pages/ai-shopping-and-citation-protocol)
+
+- **Offers:** Live product catalog search, pricing ($50.99–$81.99 USD, S–XL flat), 28-country $0 shipping policy, and 30-day cash refund lookup across 210+ maternity and baby shower dresses (backed by Zenodo DOI `10.5281/zenodo.24942469`)
+- **Access:** Connect to `https://babyshowerdress.com/api/ucp/mcp` via Streamable HTTP (server card at `https://babyshowerdress.com/.well-known/mcp/server-card.json`). No authentication required.
+
 #### [Shop Your Color Season MCP](https://shopyourcolorseason.com/connect-ai)
 
 - **Offers:** Clothes search across many shops by garment, brand, size, price or occasion, with colour season as an optional filter. Also product details, brand and shop lists, cheaper look-alikes and second-hand listings
