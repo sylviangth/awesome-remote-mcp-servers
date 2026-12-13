@@ -532,6 +532,11 @@ See MindPal agents use other hosted MCP servers:
 
 ### Knowledge & Memory
 
+#### [Golgy](https://golgy.xyz)
+
+- **Offers:** Visual active-recall diagrams and FSRS spaced repetition for concepts you study in Claude, ChatGPT, or Gemini
+- **Access:** Hosted Streamable HTTP endpoint (`https://app.golgy.xyz/mcp`) with OAuth 2.1
+
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
 
 - **Offers:** Personal, universal memory layer that travels with you across different AI platforms. Store and retrieve memories, create a persistent knowledge base
