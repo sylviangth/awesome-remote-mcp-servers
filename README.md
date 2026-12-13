@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [FoxAPIs](https://foxapis.com/mcp)
+
+- **Offers:** 30 tools over public records and data sources: vendor risk, SEC Form D raise lists, WARN layoff notices, nonprofit and federal contractor checks, an AI crawler access check, and lookups for Stack Overflow, PubMed, bioRxiv, ClinicalTrials.gov, FDA approvals, Hugging Face, Bluesky, Mastodon, Substack and more. Every answer cites its record.
+- **Access:** Connect to `https://foxapis.com/mcp/data` (Streamable HTTP). Four tools (SEC CIK lookup, Form D search, WARN search, still-shipping check) work without a key, with a daily limit; the rest take a FoxAPIs key as `Authorization: Bearer <key>` and spend prepaid credits per answer (an answer with no data is free). Trial key at https://foxapis.com/trial
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
@@ -990,6 +995,11 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
+
+#### [MentionFox](https://mentionfox.com/help/mcp)
+
+- **Offers:** Research on people and companies with every claim cited: snapshots, full reports and dossiers, a credential check against public registers, person enrichment, side-by-side comparison of people, mention scans and recent buyers for a product. 11 tools.
+- **Access:** Connect to `https://mentionfox.com/mcp` (Streamable HTTP) and sign in with OAuth. Free accounts get 10 credits a month; paid plans add monthly credits. Each tool's description states its credit cost.
 
 ### Communication & Collaboration
 
