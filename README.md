@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Creditable](https://creditable.vc/agents)
+
+- **Offers:** Search pre-seed and seed pitch routes, check startup credit resources, validate a builder application and submit a project to Creditable with founder approval.
+- **Access:** Free Streamable HTTP at `https://creditable.vc/mcp`. No account or API key required. Any equity partnership requires a separate agreement.
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
