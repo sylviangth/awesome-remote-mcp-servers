@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Calibrate Circadian OS MCP](https://calibrate.day/ai)
+
+- **Offers:** 26 deterministic circadian rhythm and NOAA solar timing tools (sunrise and civil dawn schedules, melanopic EDI light dosing, caffeine pharmacokinetics, two-process energy forecasting, nap timing, and 100-city US Winter Darkness Index data) plus 3 guided prompts.
+- **Access:** Free public endpoint at `https://calibrate.day/mcp` (Streamable HTTP, JSON-RPC 2.0); no account or API key required. Docs at https://calibrate.day/ai and MIT math/stdio repo at https://github.com/SalmaanRauf/circadian-math
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
