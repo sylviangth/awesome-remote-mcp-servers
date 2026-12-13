@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [HighwayCheck](https://highwaycheck.com/ai.html)
+
+- **Offers:** Read-only California highway visibility estimates, mountain pass conditions, camera reporting counts and archive provenance. Check official road restrictions before travel.
+- **Access:** Connect to `https://api.highwaycheck.com/mcp` over Streamable HTTP. No account or API key required.
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
