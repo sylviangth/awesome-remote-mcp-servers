@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Peeve](https://peeve.ai)
+
+- **Offers:** Peeve is an AI customer support agent that replaces your help desk, or syncs with Zendesk, Freshdesk or Intercom. Its MCP server lets your assistant work in Peeve as you, with your role: answer and resolve hand-offs, look up a customer's history, work leads, check connectors and manage your team and settings. 116 tools across hand-offs, conversations, connectors and workspace
+- **Access:** Server available at `https://mcp.peeve.ai/mcp` (Streamable HTTP) with OAuth 2.1 sign-in (PKCE, dynamic client registration), no API keys. On every Peeve plan, trial included. [Setup guide](https://docs.peeve.ai/mcp/overview)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
