@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [CerebrixOS Expert Desk](https://cerebrixos.com)
+
+- **Offers:** Assess business processes, scope research and request reports or financial models with per-job quotes.
+- **Access:** Connect to `https://cerebrixos.com/mcp` or the alternate Forward Deployed address `https://forwardeployed.work/mcp` over Streamable HTTP and sign in with OAuth. Paid jobs require approval of a quote. [Setup](https://github.com/cerebrixos-org/brand-mcp-servers/tree/HEAD/cerebrixos)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
