@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Hearl](https://hearl.org)
+
+- **Offers:** Triage public posts about your product from X, Reddit and Hacker News, assign owners and due dates and record outcomes through MCP tools; never posts publicly.
+- **Access:** Remote MCP endpoint https://hearl.org/mcp (Hearl account/API key required; free plan available). Docs: https://hearl.org/agents
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
