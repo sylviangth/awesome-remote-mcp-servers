@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [TherapyMatched](https://therapymatched.com/ai)
+
+- **Offers:** Search of about 193,000 US therapists and counselling practices matched to the federal NPI registry: find therapists by city and state or ZIP, what the person wants help with, who therapy is for (individual, couples, child, family), insurance or sliding-scale fees, then open full profiles with methods, fees, telehealth states, licence and booking link. Read-only; results link to each profile
+- **Access:** Free Streamable HTTP endpoint at `https://therapymatched.com/mcp`; no account or API key required, 30 requests a minute. [Setup and tools](https://therapymatched.com/ai); [docs repo](https://github.com/williamhsu/therapymatched-mcp)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
