@@ -186,6 +186,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read and write Rowflare bases (open-source Airtable alternative): describe bases, query, create, update and delete records, aggregate values, and manage tables, fields, views, automations and dashboards
 - **Access:** Free plan available. Create a personal access token in Rowflare Settings, then connect to `https://app.rowflare.com/mcp` (Streamable HTTP) with header `Authorization: Bearer <token>`. Self-hosted instances serve the same endpoint at `https://<your-instance>/mcp`.
 
+#### [HyperLake](https://hyperlake.cloud)
+
+- **Offers:** Query lakehouse data with SQL and manage catalogs, access policies and dashboards.
+- **Access:** Connect to `https://mcp.hyperlake.cloud/hyperlake-mcp` over Streamable HTTP and sign in with OAuth. A product account is required. Paid usage may apply. [Setup](https://github.com/cerebrixos-org/brand-mcp-servers/tree/claude/project-thread-i0umu7/hyperlake)
+
 ### Data & Analytics
 
 #### [fmcg.network](https://fmcg.network)
