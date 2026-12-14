@@ -582,6 +582,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 18 tools to list, search, add, edit and practise words in the user's own Lexpad vocabulary notebook; quiz answers given in chat are recorded as practice and move each word's review schedule. Free on every Lexpad plan within fair-use limits
 - **Access:** Add `https://api.lexpad.app/mcp` as a custom connector in ChatGPT or Claude (or `claude mcp add --transport http lexpad https://api.lexpad.app/mcp`) and approve on a Lexpad page (OAuth 2.1 with PKCE); needs a free Lexpad account
 
+#### [Fulcra Context](https://fulcradynamics.com)
+
+- **Offers:** Tools to query your personal health, sleep, workout, location, calendar and annotation data stored in Fulcra
+- **Access:** Add `https://mcp.fulcradynamics.com/mcp` (Streamable HTTP) as a remote MCP server and sign in to Fulcra with OAuth (free account)
+
 ### Marketing & CRM
 
 #### [datavessel MCP](https://datavessel.io/mcp)
