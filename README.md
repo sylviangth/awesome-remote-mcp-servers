@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [IndieCRM](https://indiecrm.app/claude)
+
+- **Offers:** Review sales pipelines, find saved contacts and companies, create and move deals, and record activities in an IndieCRM workspace
+- **Access:** Connect to `https://indiecrm.app/mcp` over Streamable HTTP and sign in with an IndieCRM account through OAuth. 7-day trial, then USD 9/month plus applicable taxes. [Setup](https://indiecrm.app/claude)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
