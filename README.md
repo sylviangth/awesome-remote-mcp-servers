@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [LinkBunny Placement Checker](https://getlinkbunny.com/tools/backlink-placement-checker)
+
+- **Offers:** Check whether a published page links to the URL you expect. One read-only tool, `inspect_placement`, fetches the page's HTML and reports each matching link's anchor text, rel values and nofollow, the status and redirects of both URLs, and the page's declared canonical. It reads fetched HTML only, so links added by JavaScript can be missing
+- **Access:** Free. Connect to `https://mcp.getlinkbunny.com/mcp` over Streamable HTTP with no account, sign-in or API key. Public HTTPS URLs only
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
