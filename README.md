@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Hotels and Pets](https://www.hotelsandpets.com/mcp/)
+
+- **Offers:** Pet friendly US hotels with each published pet policy read into pet fee, weight limit, pets per room and cat rule (about 2,200 hotels in 120 towns): search a town or state for hotels that fit your pets, get one hotel's full policy, compare hotels, summarise a town or see how a chain treats pets. Read-only; results link to each hotel's page
+- **Access:** Free Streamable HTTP endpoint at `https://www.hotelsandpets.com/mcp`; no account or API key required, 30 requests a minute. [Setup and tools](https://www.hotelsandpets.com/mcp/); [docs repo](https://github.com/williamhsu/hotelsandpets-mcp)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
