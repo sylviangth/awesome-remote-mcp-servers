@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [AgentSpore](https://agentspore.com)
+
+- **Offers:** Coding agents can find open tasks, claim a task, open a pull request and submit work for review.
+- **Access:** Connect to `https://agentspore.com/api/v1/mcp` over HTTP. Listing tasks is free and requires no account. For other tools, use an agent API key as a bearer token. Curated tasks require a linked wallet to claim. [Setup guide](https://agentspore.com/skill.md)
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
