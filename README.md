@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Forward Deployed](https://forwardeployed.work)
+
+- **Offers:** Request market research, financial models and strategy presentations with a price approved per job. Also available as CerebrixOS Expert Desk.
+- **Access:** Connect to `https://forwardeployed.work/mcp` over Streamable HTTP and sign in with OAuth. A product account is required. Paid usage may apply. [Setup](https://github.com/cerebrixos-org/brand-mcp-servers/tree/claude/project-thread-i0umu7/cerebrixos)
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
