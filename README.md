@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Bond Clean Brisbane MCP](https://bondcleanbrisbane.com/api/v1/mcp)
+
+- **Offers:** Deterministic 2026 Brisbane end-of-lease bond cleaning AUD cost estimator, cleaner-hour calculator, and Queensland RTA Form 14a inspection scope tool backed by open CC-BY-4.0 benchmark datasets.
+- **Access:** Free public Streamable HTTP JSON-RPC 2.0 endpoint at `https://bondcleanbrisbane.com/api/v1/mcp` (no API key or signup required). OpenAPI 3.1 docs at https://bondcleanbrisbane.com/openapi.json
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
