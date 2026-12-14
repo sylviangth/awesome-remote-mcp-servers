@@ -582,6 +582,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 18 tools to list, search, add, edit and practise words in the user's own Lexpad vocabulary notebook; quiz answers given in chat are recorded as practice and move each word's review schedule. Free on every Lexpad plan within fair-use limits
 - **Access:** Add `https://api.lexpad.app/mcp` as a custom connector in ChatGPT or Claude (or `claude mcp add --transport http lexpad https://api.lexpad.app/mcp`) and approve on a Lexpad page (OAuth 2.1 with PKCE); needs a free Lexpad account
 
+#### [Dommy](https://dommy.io/developers)
+
+- **Offers:** Official hosted MCP server for the Dommy habit tracker (iOS & Android) with 13 tools to list, create, update, and archive habits, read date-range metrics, log daily completions or partial progress, skip/undo days, and manage vacations (read-only keys expose 4 read tools).
+- **Access:** Streamable HTTP endpoint at `https://dommy.io/mcp` with API key authentication (`Authorization: Bearer <token>`). Free plan included (up to 2 active habits). Docs at https://dommy.io/developers
+
 ### Marketing & CRM
 
 #### [datavessel MCP](https://datavessel.io/mcp)
