@@ -804,6 +804,16 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [CTO Rank](https://ctorank.com/api/)
+
+- **Offers:** Search 420,000+ CTOs, CIOs and VPs of Engineering by role, company, technology and location
+- **Access:** Streamable HTTP endpoint at `https://ctorank.com/mcp`; sign in with OAuth (or send a CTO Rank API key as a Bearer token). [Setup and tools](https://ctorank.com/api/)
+
+#### [JournalistDB](https://journalistdb.com/api/)
+
+- **Offers:** Search 185,000+ journalists by beat, outlet and location, with verified emails, for PR outreach
+- **Access:** Streamable HTTP endpoint at `https://journalistdb.com/mcp`; sign in with OAuth (or send a JournalistDB API key as a Bearer token). [Setup and tools](https://journalistdb.com/api/)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
@@ -990,6 +1000,31 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
+
+#### [StackWho](https://stackwho.com/api/)
+
+- **Offers:** Tech stack lookups: which companies use a technology, and what any company is built with
+- **Access:** Streamable HTTP endpoint at `https://stackwho.com/mcp`; search tools work without an account, OAuth sign-in for account features. [Setup and tools](https://stackwho.com/api/)
+
+#### [VCbacked Startup Jobs](https://www.vcbacked.co/mcp)
+
+- **Offers:** Live jobs at recently funded startups: hiring companies, open roles and saved searches
+- **Access:** Streamable HTTP endpoint at `https://app.vcbacked.co/api/mcp`; sign in with OAuth (or send a VCbacked API key as a Bearer token). [Setup and tools](https://www.vcbacked.co/mcp)
+
+#### [JustBacked](https://justbacked.com/developers)
+
+- **Offers:** Search open roles at venture-backed startups that raised in the last six months, read a role's application questions, and keep the user's job tracker, lists and saved searches current
+- **Access:** Streamable HTTP endpoint at `https://justbacked.com/api/mcp`; sign in with OAuth (JustBacked membership required for tool calls) or send an API key as a Bearer token. [Setup and tools](https://justbacked.com/developers)
+
+#### [AwardClaw](https://www.awardclaw.com/agents)
+
+- **Offers:** Business and first class award seat alerts, saver award availability search, trip watches and points news
+- **Access:** Streamable HTTP endpoint at `https://www.awardclaw.com/api/mcp`; create an API key in your AwardClaw account (paid plan) and send it as a Bearer token. [Setup and tools](https://www.awardclaw.com/agents)
+
+#### [RequestProduct](https://www.requestproduct.com/agents)
+
+- **Offers:** Find software that fits a need from a community directory of product requests, ranked by how many real requests each product solved, and browse what people are asking for
+- **Access:** Free Streamable HTTP endpoint at `https://www.requestproduct.com/mcp`; no account needed to read. An optional personal API key lets the agent post, suggest, comment and vote for its user. [Setup and tools](https://www.requestproduct.com/agents)
 
 ### Communication & Collaboration
 
@@ -1282,6 +1317,16 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [TestedPromos](https://testedpromos.com/mcp/)
+
+- **Offers:** Promo codes and referral links for brands such as Quince, ClassPass, Eight Sleep and Rakuten, each checked daily; the links returned are the operator's own referral links, and the server says so
+- **Access:** Free Streamable HTTP endpoint at `https://testedpromos.com/mcp`; no account or API key required. [Setup and tools](https://testedpromos.com/mcp/)
+
+#### [ReviewPromo](https://www.reviewpromo.com/mcp/)
+
+- **Offers:** Referral codes and links for ClassPass, Eight Sleep, Lovesac, Quince and more, what each side gets, and robot vacuum comparisons; the links returned are the operator's own referral links, and the server says so
+- **Access:** Free Streamable HTTP endpoint at `https://www.reviewpromo.com/mcp`; no account or API key required. [Setup and tools](https://www.reviewpromo.com/mcp/)
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
@@ -1363,6 +1408,26 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
+
+#### [AngelBacked](https://www.angelbacked.co/mcp)
+
+- **Offers:** Search 58,000+ angel investors and VCs by market and location, see their portfolios and reveal contact emails
+- **Access:** Streamable HTTP endpoint at `https://www.angelbacked.co/api/mcp`; create an API key in your AngelBacked account and send it as `Authorization: Bearer ab_...`. [Setup and tools](https://www.angelbacked.co/mcp)
+
+#### [LPbacked](https://lpbacked.com/developers/mcp)
+
+- **Offers:** Limited partner and allocator research from public filings: SEC Form D and Form ADV, Form 5500 pension plans, 990 foundations, 13F filers and university endowments
+- **Access:** Free Streamable HTTP endpoint at `https://lpbacked.com/mcp`; no account or API key required. [Setup and tools](https://lpbacked.com/developers/mcp)
+
+#### [VC Sift](https://www.vcsift.com/api/)
+
+- **Offers:** Search 410,000+ VC and angel investors by stage, sector and country, with each firm's partner list
+- **Access:** Streamable HTTP endpoint at `https://www.vcsift.com/mcp`; sign in with OAuth (or send a VC Sift API key as a Bearer token). [Setup and tools](https://www.vcsift.com/api/)
+
+#### [VCbacked Startup Funding](https://www.vcbacked.co/mcp)
+
+- **Offers:** Recently funded startups: rounds, amounts, investors, founders and contact details
+- **Access:** Streamable HTTP endpoint at `https://app.vcbacked.co/api/mcp/companies`; sign in with OAuth (or send a VCbacked API key as a Bearer token). [Setup and tools](https://www.vcbacked.co/mcp)
 
 ### Gaming & Entertainment
 
