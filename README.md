@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [Dial by Behaf](https://www.behaf.co/dial)
+
+- **Offers:** Real phone calls to Indian businesses (clinics, service centres, shops) in 8 Indian languages: Dial places the call, gets through the phone menu, asks what you asked, and returns the outcome and transcript (India, +91 numbers)
+- **Access:** Add `https://dial.behaf.co/mcp` as a remote MCP server (Streamable HTTP + OAuth). Early access via waitlist at behaf.co/dial. Paid per minute of call (₹5/min plus GST); unanswered calls are not charged. [Docs](https://www.behaf.co/dial-docs)
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
