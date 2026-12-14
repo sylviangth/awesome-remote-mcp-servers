@@ -807,7 +807,7 @@ See MindPal agents use other hosted MCP servers:
 #### [Whimbrel: Medtech Research](https://whimbrelresearch.com/)
 
 - **Offers:** Find US medical device clients and Contacts at each company, in ChatGPT, Claude or the web app.
-- **Access:** Add `https://data.whimbrelresearch.com` in Claude, ChatGPT or another MCP client with OAuth 2.1 sign in, or use the web app at https://app.whimbrelresearch.com. First month free
+- **Access:** Add `https://data.whimbrelresearch.com` in Claude, ChatGPT or another MCP client with OAuth 2.1 sign in, or use the web app at https://app.whimbrelresearch.com. Try Whimbrel free for 14 days. No card required.
 
 ### Search & Data Extraction
 
