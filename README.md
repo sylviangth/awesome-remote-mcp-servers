@@ -169,6 +169,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Runs a containerized GPU job on a rented cloud machine under a hard dollar cap and returns the files it writes, with their SHA-256 hashes. Seven tools: a free estimate (expected price, time limit, whether prepaid credit covers it), submit, status, results, job list, dataset measurement and cancel
 - **Access:** Streamable HTTP endpoint at `https://symbioza.dev/mcp`. OAuth 2.1 sign-in in the browser (dynamic client registration, no API key). Estimates are free; running a job spends prepaid credit, never more than the job's budget. Pricing: https://symbioza.dev/pricing. Docs: https://symbioza.dev/agent
 
+#### [Watchtower](https://watchtower.cerebrixos.com)
+
+- **Offers:** Review reliability, security, change risk and cloud spend across connected cloud accounts and repositories.
+- **Access:** Connect to `https://watchtower.cerebrixos.com/mcp` over Streamable HTTP and sign in with OAuth. A product account is required. Paid usage may apply. [Setup](https://github.com/cerebrixos-org/brand-mcp-servers/tree/claude/project-thread-i0umu7/watchtower)
+
 ### Databases & Storage
 
 #### [Egnyte MCP](https://developers.egnyte.com/docs/Remote_MCP_Server)
