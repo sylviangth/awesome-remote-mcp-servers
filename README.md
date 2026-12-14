@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [CaffeineIQ](https://getcaffeineiq.com/mcp/)
+
+- **Offers:** Caffeine per serving for about 10,000 coffees, coffee-shop drinks, energy drinks, sodas, teas, foods, supplements and medicines, each figure from the brand, USDA FoodData Central, DailyMed or the NIH supplement label database: search and compare items, get the latest time to have caffeine before bed, or estimate how much caffeine is still in the body at bedtime from a day's drinks. Read-only; results link to each item's page and source
+- **Access:** Free Streamable HTTP endpoint at `https://getcaffeineiq.com/mcp`; no account or API key required, 30 requests a minute. [Setup and tools](https://getcaffeineiq.com/mcp/); [docs repo](https://github.com/williamhsu/caffeineiq-mcp)
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
