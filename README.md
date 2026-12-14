@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Real Data Tech Stack](https://realdatahq.com/docs/tech-stack-api)
+
+- **Offers:** Tools to look up the technologies any website runs from its home page and DNS records, list the domains that use a given technology, and find sites that recently added or dropped one. Paid: lookups need a Real Data API key
+- **Access:** Add `https://realdatahq.com/mcp` (Streamable HTTP) to your MCP client with your Real Data API key in the `x-api-key` header. Keys come with a lookup pack at https://realdatahq.com/tech-stack-api
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
