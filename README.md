@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [KiteTasks MCP](https://kitetasks.com/mcp)
+
+- **Offers:** Google Tasks and read-only Google Calendar: plan a day around your events, and list, search, create, update, complete, move and delete tasks and task lists. 13 tools, free.
+- **Access:** Server at `https://mcp.kitetasks.com/mcp` (Streamable HTTP) with OAuth: sign in with your Google account and allow Google Tasks, plus Google Calendar for day plans. No API key. Published in the official MCP registry as `com.kitetasks/google-tasks-calendar`.
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
