@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [GameKit Game Assets](https://apps.xfeixie.com/gamekit/)
+
+- **Offers:** Generate game covers, music loops, sound effects and video backgrounds. Quote and track rigged GLB character jobs from reference images.
+- **Access:** Connect to `https://apps.xfeixie.com/gamekit/mcp` over Streamable HTTP. Limited anonymous trials cover images and audio. Paid tools require a bearer API key and prepaid credits. 3D jobs require WeChat-funded credits.
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
