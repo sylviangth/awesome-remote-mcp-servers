@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [Mirvio Cloud Video & Audio Tools MCP](https://mirvio.ai/mcp)
+
+- **Offers:** Cloud video and audio processing for direct-response ad teams across 8 hosted MCP tools and 9 operations (aspect-ratio reframe, bitrate compression, metadata replacement, Creative Mesh hook/body/CTA batching, Audio Mesh, thumbnail extraction, audio split, video/audio join, and 12-network safe-zone remake plans backed by `/ad-specs.json`). Free tier includes 5 cloud outputs (no card required); paid plans start at $20/mo
+- **Access:** Stateless Streamable HTTP endpoint at `https://mirvio.ai/api/mcp` with personal revocable Bearer tokens from `https://mirvio.ai/account`. Listed in the official MCP Registry as `ai.mirvio/cloud-video-tools` ([docs & manifests](https://github.com/Media-Atlas-Team/mirvio-mcp))
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
