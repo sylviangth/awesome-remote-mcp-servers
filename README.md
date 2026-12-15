@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Grades.com Reviews MCP](https://www.grades.com/product/reviews-mcp)
+
+- **Offers:** Review management for businesses, multi-location brands and agencies: read and search reviews from Google, Facebook, Trustpilot and other review sites, draft replies in the business's voice that are saved or posted only after you confirm them, send review requests, see rating trends and review themes, and check AI Reputation (what ChatGPT, Gemini, Perplexity and Claude say about the business and which sites they cite)
+- **Access:** Server available at `https://mcp.grades.com/mcp` (Streamable HTTP) with OAuth 2.1, PKCE and dynamic client registration; sign in with a Grades.com account (paid plans, with a free trial). Setup for each client: [github.com/smart-sites/grades-reviews-mcp](https://github.com/smart-sites/grades-reviews-mcp)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
