@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Fenn.sh MCP](https://fenn.sh/mcp)
+
+- **Offers:** AI-search readiness checks for a website: list a site's issues by impact, suggest fixes, and return a self-contained prompt for each fix to hand to a developer or AI coding tool. Visibility measurement across ChatGPT, Claude, Gemini, Perplexity and Grok runs in the Fenn.sh dashboard. Fix and publish requests are queued for a person, never executed
+- **Access:** Streamable HTTP endpoint at `https://api.fenn.sh/mcp` with an API key as a Bearer token (Settings → MCP & API in the Fenn.sh dashboard). Paid plans from $29/month, set up after a demo: https://fenn.sh/pricing
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
