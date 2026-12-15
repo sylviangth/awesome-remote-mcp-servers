@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [OpeningsFirst](https://openingsfirst.com/ai)
+
+- **Offers:** Job search for AI assistants: new jobs read from 150,000+ employers' own career pages in the US and India (no recruiter reposts), company and role lookups, résumé tailoring, finding who to email, and application tracking
+- **Access:** Streamable HTTP at `https://openingsfirst.com/mcp`; sign in with OAuth (no key to paste), or use a personal key as `Authorization: Bearer <KEY>`. 10 free questions, then a one-time pass ($20 for 30 days or $60 for 6 months). Setup for each app: [openingsfirst.com/ai](https://openingsfirst.com/ai)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
