@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [BlazePhoenix](https://blazephoenix.xyz)
+
+- **Offers:** On-chain DEX aggregator tools for AI agents: the deployment registry, contract ABIs and a quote codec. The endpoint prepares the exact eth_call for a quote, which the agent runs on its own RPC node, then decodes the result and verifies the calldata. It performs no RPC call itself.
+- **Access:** Connect to `https://blazephoenix.xyz/mcp` using Streamable HTTP. Free, no account or API key. Source for the local server: https://github.com/blazephoenixxyz-crypto/blazephoenix-mcp
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
