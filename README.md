@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [ZeroLog Infrastructure Reference MCP](https://infrastructure-reference.zerolog.ch/api-docs)
+
+- **Offers:** Read-only SNMP OID lookups, MIB search, hardware error-code decoding, vendor hardware event search, and batch lookups across 5 MCP tools
+- **Access:** Free, no-account Streamable HTTP endpoint at `https://infrastructure-reference.zerolog.ch/mcp` (no auth required)
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
