@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [Automata](https://www.getautomata.app)
+
+- **Offers:** Scoped, revocable access to WhatsApp, Telegram, PostgreSQL and email (IMAP), limited per chat, table, folder and tool
+- **Access:** Sign up at https://mcp.getautomata.app/signup, create a connection and a connector token, then add `https://mcp.getautomata.app/mcp` to any MCP client (Streamable HTTP, Bearer token). **Pricing:** free hosted tier (5 connections, 10,000 tool calls/week), Pro $19/month, self-hosting free. [Docs](https://www.getautomata.app/docs)
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
