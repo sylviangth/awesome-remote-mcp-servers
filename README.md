@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [OneFeedAPI](https://onefeedapi.com/mcp/)
+
+- **Offers:** Search public posts and comments on Xiaohongshu, Douyin, WeChat and X, with price estimates before each query.
+- **Access:** Connect via Streamable HTTP at `https://onefeedapi.com/mcp`. Browse the catalog without credentials. Live queries require a OneFeedAPI key and are billed per request.
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
