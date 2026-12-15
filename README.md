@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [wa2agent](https://wa2agent.link)
+
+- **Offers:** Hosted, read-only WhatsApp MCP server that lets Instinct and Muse find decisions in selected team chats for a daily brief. Your agent holds the key to stored messages.
+- **Access:** Link WhatsApp, choose the chats to share, then follow the [agent setup guide](https://wa2agent.link/docs).
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
