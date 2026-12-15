@@ -1232,6 +1232,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Access to Square's APIs for payments, orders, inventory, and customer management
 - **Access:** OAuth authentication with your Square account required
 
+#### [ForthClear Wholesale Liquidation MCP](https://forthclear.io/)
+
+- **Offers:** Search manifested US B2B wholesale overstock and liquidation lots, inspect resale spreads, and negotiate closeout quotes
+- **Access:** Streamable HTTP at `https://app.forthclear.io/mcp` (public catalog tools require no account; OAuth 2.1 for quotes and listings)
+
 #### [Backlane](https://getbacklane.com/en/)
 
 - **Offers:** Marketplace seller operations for OTTO Market, Kaufland and 50+ Mirakl-based marketplaces (e.g. home24, Decathlon): orders and shipments, stock and prices, listing health and product data errors, returns and buyer messages, and OTTO Sponsored Product Ads
