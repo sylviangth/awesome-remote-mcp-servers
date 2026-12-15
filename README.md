@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Tucope](https://www.tucope.com/claude)
+
+- **Offers:** Personal finance with friends and family: log expenses and income, split bills, track debts between friends, spending summaries, budgets, accounts and card statement import. Free plan with a daily allowance of AI actions; Pro is unlimited
+- **Access:** Add `https://mcp.tucope.com/mcp` (Streamable HTTP) as a remote MCP server and sign in with Google or Apple (OAuth 2.1). Also in Claude's connector directory. Setup: [tucope.com/claude](https://www.tucope.com/claude)
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
