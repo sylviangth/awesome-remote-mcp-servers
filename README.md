@@ -1232,6 +1232,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Access to Square's APIs for payments, orders, inventory, and customer management
 - **Access:** OAuth authentication with your Square account required
 
+#### [TouchDrop Postcards MCP](https://touchdrop.co/)
+
+- **Offers:** Automated direct-mail postcard win-back ROI modeling and retention campaign previews for Shopify and Klaviyo brands across the US, UK, Australia, and Europe
+- **Access:** Connect via Streamable HTTP at `https://touchdrop-studio-v3-829732776334.us-central1.run.app/mcp/b2b` (free public tools; no API key required)
+
 #### [Backlane](https://getbacklane.com/en/)
 
 - **Offers:** Marketplace seller operations for OTTO Market, Kaufland and 50+ Mirakl-based marketplaces (e.g. home24, Decathlon): orders and shipments, stock and prices, listing health and product data errors, returns and buyer messages, and OTTO Sponsored Product Ads
