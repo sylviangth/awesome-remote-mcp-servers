@@ -1232,6 +1232,26 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Access to Square's APIs for payments, orders, inventory, and customer management
 - **Access:** OAuth authentication with your Square account required
 
+#### [Forthcast Inventory MCP](https://www.forthcast.io/)
+
+- **Offers:** Shopify SKU demand forecasting, reorder points, safety stock, and purchase-order planning
+- **Access:** Streamable HTTP at `https://app.forthcast.io/mcp` (public calculator tools + OAuth 2.1 for live Shopify store data)
+
+#### [ForthRoute Returns MCP](https://forthroute.io/)
+
+- **Offers:** Shopify returns triage, exchange/store-credit retention rules, and multi-carrier return label diagnostics
+- **Access:** Streamable HTTP at `https://app.forthroute.io/mcp` (public policy tools + OAuth 2.1 for store returns)
+
+#### [ForthMatch 3PL Directory MCP](https://forthmatch.io/)
+
+- **Offers:** Search vetted 3PL fulfillment centers across the US, UK, EU, and Australia and request fulfillment quotes
+- **Access:** Streamable HTTP at `https://forthmatch.io/mcp` (no account required)
+
+#### [ForthSource Supplier Intel MCP](https://forthsource.io/)
+
+- **Offers:** Factory sourcing, supplier risk verification, and landed-cost margin calculations
+- **Access:** Streamable HTTP at `https://app.forthsource.io/mcp` (read-only public tools; no account required)
+
 #### [Backlane](https://getbacklane.com/en/)
 
 - **Offers:** Marketplace seller operations for OTTO Market, Kaufland and 50+ Mirakl-based marketplaces (e.g. home24, Decathlon): orders and shipments, stock and prices, listing health and product data errors, returns and buyer messages, and OTTO Sponsored Product Ads
