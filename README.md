@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [CompsAPI](https://compsapi.com/docs#mcp)
+
+- **Offers:** Real sold prices from eBay (accepted Best Offer prices included) and 13 more resale marketplaces such as StockX, GOAT, TCGplayer and PSA, plus live listings, via two read-only tools: `search_sold_listings` and `search_live_listings`
+- **Access:** Streamable HTTP at `https://api.compsapi.com/mcp`; sign in with OAuth, or send a free API key from https://compsapi.com as a Bearer token (100 requests a month free, paid plans above that)
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
