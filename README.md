@@ -40,6 +40,7 @@ This repository showcases these plug-and-play MCP endpoints that can instantly e
 - 🎥 [Media & Content](#media--content) - Media processing and content management
 - 💳 [Payments & Commerce](#payments--commerce) - Payment processing and e-commerce solutions
 - 💹 [Finance & Crypto](#finance--crypto) - Financial services and cryptocurrency
+- 🔒 [Security & Compliance](#security--compliance) - Security awareness, phishing defense and compliance tooling
 
 ## Who's Behind This Repo
 
@@ -1380,6 +1381,13 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Hosted service for making small personalized browser games from a sender's description of the recipient's habits, interests or inside jokes. Free use is within daily allowances. Optional subscriptions include more games and editing.
 - **Access:** Connect to `https://playablegift.com/mcp` over Streamable HTTP. No sign in is needed. See the [agent guide](https://playablegift.com/agents) for setup and tool details.
+
+### Security & Compliance
+
+#### [Phishnoo Sandbox](https://api.phishnoo.nl/docs/awesome-hosted-mcp-servers/)
+
+- **Offers:** Read-only tools returning synthetic Human Firewall Score, Deep Reporting, example phishing exercise and training progress data from a fictional demo company
+- **Access:** Connect to `https://api.phishnoo.nl/mcp/chatgpt` using Streamable HTTP. Free, no account or API key required. Docs at https://api.phishnoo.nl/docs/awesome-hosted-mcp-servers/
 
 ## Auto Counter
 
