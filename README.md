@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [CalcBasis](https://calcbasis.com/agents/)
+
+- **Offers:** Engineering calculations for AI agents: about 345 bolt, weld and piping calculations to named standards (VDI 2230, EN 1993-1-8, AISC 360, ASME B31.3). Each result comes with units, the formulas used, sources and verification cases
+- **Access:** Free public endpoint at `https://mcp.calcbasis.com/mcp` (Streamable HTTP); no account or API key required (100 calculations a day per address during the public beta). Docs at https://calcbasis.com/agents/
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
