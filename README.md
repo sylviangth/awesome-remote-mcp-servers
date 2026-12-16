@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Stax Labs](https://stax-mcp.staxvest.workers.dev/guide/)
+
+- **Offers:** Screen stocks on a selected date and backtest portfolio rules with trading costs, drawdowns and simulated trades.
+- **Access:** Connect via Streamable HTTP at `https://stax-mcp.staxvest.workers.dev/research`. Tool discovery is public. Running either tool requires a Stax API key in the bearer header and is subject to [plan limits](https://staxlabs.org/docs/).
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
