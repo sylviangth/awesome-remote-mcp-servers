@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [XFeedAPI](https://xfeedapi.com/docs/hosted-mcp)
+
+- **Offers:** Read-only public X (Twitter) data via 8 tools: user profiles, timelines, advanced search, batch tweet lookup, replies, followers, trends, and list timelines
+- **Access:** Streamable HTTP at `https://mcp.xfeedapi.com/mcp` with `X-API-Key` or `Authorization: Bearer` header. Sign up at [xfeedapi.com/sign-up](https://xfeedapi.com/sign-up) for 5,000 free trial credits (no credit card); PAYG packs start at $1 = 100,000 non-expiring credits
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
