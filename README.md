@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [StadIQ](https://stadiq.app/developers/mcp)
+
+- **Offers:** Check road works, De Lijn disruptions and air quality in Flanders.
+- **Access:** Connect to `https://stadiq.app/api/mcp` over Streamable HTTP. Free, no API key required.
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
@@ -990,6 +995,11 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
+
+#### [Transita](https://transita.app/mcp)
+
+- **Offers:** Find and compare visa routes across 16 countries and check recent rule changes.
+- **Access:** Connect to `https://transita.app/api/mcp` over Streamable HTTP. Free, no API key required.
 
 ### Communication & Collaboration
 
