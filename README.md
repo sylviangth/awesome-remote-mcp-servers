@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Fair Value Calculator](https://www.fairvalue-calculator.com/mcp)
+
+- **Offers:** Fair value estimates from up to 26 valuation models (DCF, dividend discount, PEG and others) and a 0 to 100 quality score for 40,000+ listed stocks worldwide. Tools look up one stock, compare stocks, screen by distance to fair value and quality, check a whole portfolio, and read or change the signed-in account's watchlist.
+- **Access:** Connect to `https://www.fairvalue-calculator.com/mcp` via Streamable HTTP and sign in with OAuth 2.1 (dynamic client registration). A free account is enough; free accounts have monthly limits, exact fair values for all stocks are part of the paid Pro plan.
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
