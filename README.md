@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Crewvine](https://crewvineai.com/en/ai)
+
+- **Offers:** Global job search across hundreds of thousands of jobs collected from company career sites and public ATS boards, with filters for country, city, work mode, remote region, working language, salary and posting date; full postings, similar roles and company profiles
+- **Access:** Free Streamable HTTP endpoint at `https://crewvineai.com/mcp`; job search needs no account or API key. Account features (résumé drafts, job matching, application prep) use OAuth. Setup for each client: [crewvineai.com/en/ai](https://crewvineai.com/en/ai)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
