@@ -582,6 +582,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 18 tools to list, search, add, edit and practise words in the user's own Lexpad vocabulary notebook; quiz answers given in chat are recorded as practice and move each word's review schedule. Free on every Lexpad plan within fair-use limits
 - **Access:** Add `https://api.lexpad.app/mcp` as a custom connector in ChatGPT or Claude (or `claude mcp add --transport http lexpad https://api.lexpad.app/mcp`) and approve on a Lexpad page (OAuth 2.1 with PKCE); needs a free Lexpad account
 
+#### [Lumina Tasks](https://lumina-app.me/en/ai)
+
+- **Offers:** Tools to add tasks, habits, notes and Google Calendar events to a Lumina account, read the day, search and check off tasks, and read and link notes as an assistant's memory
+- **Access:** Add `https://lumina-app.me/mcp` as a custom connector and sign in with OAuth. Free plan: one assistant, 30 additions a month; Student and Pro remove the limits
+
 ### Marketing & CRM
 
 #### [datavessel MCP](https://datavessel.io/mcp)
