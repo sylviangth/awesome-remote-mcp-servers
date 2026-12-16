@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Nordtally](https://nordtally.com/docs/mcp)
+
+- **Offers:** Read-only cookieless web analytics: list sites and read totals, time series and breakdowns (sources, pages, countries, devices and more)
+- **Access:** Connect to `https://app.nordtally.com/api/mcp` (Streamable HTTP) with OAuth sign-in to your Nordtally account, or a Nordtally API key as a Bearer token. Available on all plans
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
@@ -1082,6 +1087,11 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
+
+#### [Sendaro](https://sendaro.email/agents)
+
+- **Offers:** Send transactional email and read message status and delivery events; a person approves every send in the MCP client before it goes out
+- **Access:** Connect to `https://sendaro.email/api/mcp` (Streamable HTTP) with OAuth sign-in or a Bearer API key. Requires a Sendaro Pro plan or above (Pro plan required) and a verified sender domain
 
 ### Media & Content
 
