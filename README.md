@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [Estera](https://www.tryestera.com)
+
+- **Offers:** Create and manage AI agents that answer a business's customers on WhatsApp and by phone: list agents, create WhatsApp and voice agents, update an agent's instructions or greeting
+- **Access:** Streamable HTTP endpoint at `https://mcp.tryestera.com/mcp`; OAuth 2.1 sign-in with an Estera account (can be created when connecting). Paid plans from €49/month
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
