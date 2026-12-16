@@ -233,6 +233,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only materials data for metals, polymers, ceramics, composites and space materials, with units, test conditions, method and source for each value. 11 tools: find_materials, search_materials, get_material, compare, list_properties, list_claims, prove_claim, what_is_missing, resolve_designation, search_sources, get_term
 - **Access:** Free, no authentication. Streamable HTTP endpoint at `https://spacemushroom.com/mcp`. See [GitHub](https://github.com/simulsarker007/space-mushroom-mcp) for more details
 
+#### [OffMedian](https://offmedian.com/agent)
+
+- **Offers:** Read-only bilingual (EN/ZH) X (Twitter) outlier post radar, 30d/60d/90d creator reach benchmarks, rising topic clusters, daily signal digests, AI works showcase, perks, and X-sourced opportunities via 10 MCP tools
+- **Access:** Free sandbox tier and Pro plans available. Create a personal `om_live_...` API key at [offmedian.com/agent](https://offmedian.com/agent) and connect to `https://offmedian.com/mcp` (Streamable HTTP) with `Authorization: Bearer om_live_...`
+
 #### [Contract10 MCP](https://www.contract10.com)
 
 - **Offers:** Extracts the dates and contingency periods from a signed US real estate purchase contract (PDF), each with its page and quoted line, and computes the closing deadlines from them. A closing-timeline tool computes deadlines from dates alone
