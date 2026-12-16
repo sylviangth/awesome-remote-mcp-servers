@@ -582,6 +582,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 18 tools to list, search, add, edit and practise words in the user's own Lexpad vocabulary notebook; quiz answers given in chat are recorded as practice and move each word's review schedule. Free on every Lexpad plan within fair-use limits
 - **Access:** Add `https://api.lexpad.app/mcp` as a custom connector in ChatGPT or Claude (or `claude mcp add --transport http lexpad https://api.lexpad.app/mcp`) and approve on a Lexpad page (OAuth 2.1 with PKCE); needs a free Lexpad account
 
+#### [Relay MCP](https://relay.md/mcp)
+
+- **Offers:** Obsidian MCP server for Claude and ChatGPT. Read and edit notes in selected Relay Cloud folders.
+- **Access:** Add `https://mcp.relay.md/mcp` (Streamable HTTP), sign in with a free Relay account via OAuth, and choose read-only or edit access to existing Markdown notes.
+
 ### Marketing & CRM
 
 #### [datavessel MCP](https://datavessel.io/mcp)
