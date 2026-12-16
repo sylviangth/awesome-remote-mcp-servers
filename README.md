@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [Wapliss](https://wapliss.com)
+
+- **Offers:** Access to the user's own WhatsApp account (linked as a device by QR code): list, search and read chats and groups, read the latest messages, transcribe voice notes, describe photos, and send text, files, locations, contacts and polls. Send tools are marked destructive so clients ask for confirmation
+- **Access:** Server available at `https://wapliss.com/mcp/v1` (Streamable HTTP) with OAuth 2.1 (dynamic client registration, PKCE), or a personal API key as `Authorization: Bearer wp_live_...`. Free plan (1 number, 3 chats, 7 days of history); Pro US$7/month. Published in the official MCP registry as `io.github.proteuscrypto/wapliss`
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
