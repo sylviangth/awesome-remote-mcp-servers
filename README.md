@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Brandmity](https://www.brandmity.com)
+
+- **Offers:** Trademark clearance for AI agents: search live USPTO trademark records for a business, product or brand name, with ranked conflicting marks, a plain-English risk read, suggested Nice classes and a name availability check
+- **Access:** Free Streamable HTTP endpoint at `https://www.brandmity.com/api/mcp`; no account or API key needed for light, rate-limited use. Higher limits take a Bearer API key (Settings → API keys). Paid plans: Pro $19/mo, Agency $59/mo. Docs at [brandmity.com/developers/mcp](https://www.brandmity.com/developers/mcp)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
