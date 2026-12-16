@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [USPS Physical Mail & Handwritten Letters MCP](https://mcpmails.com/physical)
+
+- **Offers:** 17 physical USPS mail tools for real First-Class letters ($2.49), Handwritten Letters in windowless envelopes with real Forever stamps ($5.99), USPS Certified Mail + Electronic Return Receipt ($12.99), 4x6/6x9/6x11 photo postcards ($1.99), self-mailers, and EDDM carrier-route drops with instant 300 DPI proofs
+- **Access:** Zero-API-key hosted Streamable HTTP endpoint at `https://mcpmails.com/mcp/physical` (no signup required; also listed in the Official MCP Registry as `com.mcpmails/usps-certified-handwritten-postcards`, MIT source at https://github.com/FlicLabs/usps-mail-mcp). Read-only quotes, address checks, and proof previews are free; live mailpieces settle per piece via 1-click Stripe Checkout or HTTP x402 Base Mainnet USDC
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
