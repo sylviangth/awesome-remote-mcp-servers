@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Live LLM API & Cloud GPU Pricing](https://github.com/h-autolab-aiventures/live-llm-gpu-pricing)
+
+- **Offers:** Live LLM token pricing (OpenRouter, LiteLLM across 100+ providers) and cloud GPU hourly rates (RunPod, Vast.ai) normalized for AI FinOps and model routing.
+- **Access:** Connect to `https://mcp.apify.com/?actors=h-autolab-aiventures/llm-api-cloud-gpu-pricing-mcp` (Streamable HTTP) with Apify OAuth 2.1 or `Authorization: Bearer <APIFY_TOKEN>`. Pay-per-event pricing ($0.0005/pricing-record on Apify's free $5/mo tier); also published in the official MCP Registry (`io.github.h-autolab-aiventures/live-llm-gpu-pricing`).
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
@@ -990,6 +995,11 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
+
+#### [ATS Jobs & Hiring Signals](https://github.com/h-autolab-aiventures/ai-startups-hiring-index)
+
+- **Offers:** Structured job postings, salary bands, tech stack signals, AI-role flags, and `NEW_JOB`/`CLOSED_JOB` hiring velocity deltas across Greenhouse, Lever, Ashby, and Workable.
+- **Access:** Connect to `https://mcp.apify.com/?actors=h-autolab-aiventures/ats-jobs-hiring-signals-scraper` (Streamable HTTP) with Apify OAuth 2.1 or `Authorization: Bearer <APIFY_TOKEN>`. Pay-per-event pricing ($0.002/job-extracted on Apify's free $5/mo tier); also published in the official MCP Registry (`io.github.h-autolab-aiventures/ai-startups-hiring-index`).
 
 ### Communication & Collaboration
 
