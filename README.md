@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [TestMu Embody](https://www.testmuai.com/embody/)
+
+- **Offers:** Machines for AI agents, leased by the minute: real iPhones, real Android phones, Android emulators, iOS Simulators, macOS VMs and Linux desktops, plus a cloud Chrome browser over CDP. Agents see the screen, tap, type and click, run shell commands, install builds and read device logs; each machine is wiped when its lease ends (26 tools). Billed per minute in credits; the free plan includes 500 credits with no card
+- **Access:** Add `https://embody-mcp.lambdatest.com/mcp` (Streamable HTTP) to your MCP client and sign in with TestMu AI OAuth in the browser. Docs: https://www.testmuai.com/support/docs/embody-overview/
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
