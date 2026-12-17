@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Oriane MCP](https://github.com/oriane-xyz/agent-kit)
+
+- **Offers:** Search indexed Instagram, TikTok and YouTube posts, reels, shorts, carousels and creators by visuals, speech transcript, on-screen text and caption, or fetch named accounts and posts live on demand
+- **Access:** Streamable HTTP server at `https://connect.oriane.xyz/mcp` with `Authorization: Bearer <ORIANE_APIKEY>` header. Create an API key at [app.oriane.xyz](https://app.oriane.xyz/signup?utm_source=awesome-remote-mcp&utm_medium=distribution)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
