@@ -1364,6 +1364,16 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Edge Signals](https://signals.edge.report)
+
+- **Offers:** Remote MCP server for AI agents: live gas fees, token risk and graded token verdicts, wallet balances, token prices, crypto news brief, Polymarket odds and DeFi funding signals
+- **Access:** Streamable HTTP endpoint at `https://signals.edge.report/mcp`; no account or API key. Pay per call with x402 USDC on Base, from $0.001. Docs: https://signals.edge.report/install.md
+
+#### [Pathmint](https://pathmint.edge.report)
+
+- **Offers:** Remote MCP server that checks an x402 seller before an agent pays: live vs ghost ping, listing-check against the live price, the seller's outside payment history, and a Messari gate
+- **Access:** Streamable HTTP endpoint at `https://pathmint.edge.report/mcp`; no account or API key. Pay per call with x402 USDC on Base: ping $0.01, listing-check, seller-payments and Messari gate $0.02 each. Docs: https://pathmint.edge.report/install.md
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
