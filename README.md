@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [FetchX](https://fetchx.ai/docs/mcp)
+
+- **Offers:** Fetches public web pages as HTML, markdown, text, links or screenshots, reads pages into JSON, and fetches up to 100 URLs as one batch; moves from plain HTTP to proxies and a browser when a site needs it
+- **Access:** Server available at `https://mcp.fetchx.ai/mcp` (Streamable HTTP). Sign in with OAuth, or send a FetchX API key as an `Authorization: Bearer <key>` header. Page reads spend FetchX credits and are charged only when the page is fetched
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
