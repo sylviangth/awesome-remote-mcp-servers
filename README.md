@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [GiftAnalyzer MCP](https://giftanalyzer.com/mcp-server)
+
+- **Offers:** AI gift finder and multi-shop curation tools that analyze public social profiles (Instagram, Pinterest, LinkedIn, X, TikTok) and curate real shoppable gifts across eBay, Etsy, Amazon, and Open Library within budget and 2026 shipping deadlines (5 free discovery/browse/deadline/checkout tools + 3 paid AI tools for profile analysis, gift curation, and gift notes)
+- **Access:** Hosted Streamable HTTP endpoint at `https://giftanalyzer.com/mcp` (official MCP Registry: `com.giftanalyzer/giftanalyzer`). Free tools require no authentication; paid AI tools accept a Bearer key from Stripe Checkout passes ($9+) or pay-per-call HTTP x402 Base Mainnet USDC ($0.15-$0.50/call)
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
