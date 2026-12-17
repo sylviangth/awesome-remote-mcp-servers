@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [GitShine](https://gitshine.com/docs/mcp-server)
+
+- **Offers:** Public GitHub data for any username or organization: contribution stats and streaks, a year in review, two profiles side by side, and the Markdown line for README stats, repository (star history, contributors) and organization cards (7 tools)
+- **Access:** Free, no authentication. Streamable HTTP endpoint at `https://gitshine.com/mcp`. [Setup for Claude, Cursor and VS Code](https://gitshine.com/docs/mcp-server)
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
