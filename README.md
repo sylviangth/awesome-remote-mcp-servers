@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [okdata MCP](https://okdata.online/mcp/?src=gh-list-remote-mcp)
+
+- **Offers:** Public posts, comments, profiles, search results and trending lists from TikTok, YouTube, X, Instagram, Reddit, RedNote, Douyin, WeChat and other platforms. `find` and `describe` pick the endpoint and show its price, `call` fetches one page, `collect_items` pages a list into CSV. Paid per call; a new key comes with $0.20 of trial credit
+- **Access:** Streamable HTTP endpoint at `https://api.okdata.online/mcp`. Auth: API key from the [okdata console](https://okdata.online/console/?src=gh-list-remote-mcp) sent as `Authorization: Bearer okd_...`, or OAuth sign-in in clients that support it; `find` and `describe` work without auth. Setup for each client: [okdata.online/mcp](https://okdata.online/mcp/?src=gh-list-remote-mcp)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
