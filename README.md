@@ -584,6 +584,11 @@ See MindPal agents use other hosted MCP servers:
 
 ### Marketing & CRM
 
+#### [ASOClimb](https://asoclimb.com/docs/mcp)
+
+- **Offers:** App Store and Google Play ASO data: keyword research with store autocomplete, daily keyword rank tracking by country, competitor keyword gaps, listing metadata checks, review themes and download and revenue estimates for your apps. Free plan includes MCP access
+- **Access:** Server available at `https://asoclimb.com/mcp` (Streamable HTTP) with OAuth 2.1. Sign up at [asoclimb.com](https://asoclimb.com)
+
 #### [datavessel MCP](https://datavessel.io/mcp)
 
 - **Offers:** Read **and write** access to a full marketing & ecommerce stack — Google Analytics, Search Console, Google & Meta Ads, Shopify, WooCommerce, Shopware, Slack and LinkedIn (100+ tools across 10 connectors). BYOK
