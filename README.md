@@ -1284,6 +1284,11 @@ See MindPal agents use other hosted MCP servers:
 
 ### Finance & Crypto
 
+#### [AI K-Stock Data (aikstockdata)](https://aikstockdata.com/en)
+
+- **Offers:** Free public data for 2,773 Korean listed companies (KOSPI, KOSDAQ, KONEX) across 12 tools: Financial Services Commission settled closing prices, DART regulatory filings with receipt timestamps, periodic earnings, and daily price history. Non-commercial use with attribution; commercial redistribution is not permitted.
+- **Access:** Hosted Streamable HTTP endpoint at `https://mcp.aikstockdata.com/mcp` (no sign-up, zero API key). Docs: [aikstockdata.com/en/api](https://aikstockdata.com/en/api) · Repo: [na77tech-creator/aikstockdata](https://github.com/na77tech-creator/aikstockdata).
+
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
 
 - **Offers:** Live India IPO grey market premium (GMP), subscription (overall/QIB/NII/retail), upcoming IPOs / DRHP pipeline, and GMP accuracy vs listing gains for AI clients
