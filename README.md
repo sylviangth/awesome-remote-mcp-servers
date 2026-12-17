@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [Korean Romanize](https://korean-romanize.pages.dev)
+
+- **Offers:** A read-only `romanize` tool that converts Korean (Hangul) names, addresses and place names to Latin script using the Revised Romanization of Korean rules.
+- **Access:** No authentication required. Use the server URL directly: `https://korean-romanize.pages.dev/mcp`
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
