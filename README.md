@@ -376,7 +376,7 @@ See MindPal agents use other hosted MCP servers:
 #### [Ertori](https://ertori.com/mcp-server)
 
 - **Offers:** Read-only numbers and reviews for all of a developer's apps and sites in one server: downloads, store page views, conversion, revenue and MRR, site visitors, search clicks, App Store and Google Play reviews and sharp changes, from App Store Connect, Google Play Console, GA4, Search Console, RevenueCat, Stripe, Plausible, Umami, PostHog and more
-- **Access:** Streamable HTTP at `https://ertori.com/mcp` with OAuth sign-in; sources are connected on ertori.com, where keys are stored encrypted. The dashboard is free for 2 projects; the MCP connector is part of Pro ($5/month). [Setup guide](https://ertori.com/mcp-server)
+- **Access:** Streamable HTTP at `https://ertori.com/mcp` with OAuth sign-in; sources are connected on ertori.com, where keys are stored encrypted. Free for 20 projects, MCP connector included; $12 a year adds 50 more. [Setup guide](https://ertori.com/mcp-server)
 
 ### Developer Tools
 
