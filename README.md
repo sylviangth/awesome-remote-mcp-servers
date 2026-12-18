@@ -806,6 +806,11 @@ See MindPal agents use other hosted MCP servers:
 
 ### Search & Data Extraction
 
+#### [ApiRufy MCP](https://apirufy.ru/mcp/configurator)
+
+- **Offers:** Hosted Streamable HTTP MCP gateway for 72 Russian/CIS web services and 174 JSON methods (Wildberries, Ozon, Avito, EGRUL business registry, hh.ru, CBR, MOEX, Yandex Wordstat, VK, Telegram) exposed via 6 compact discovery/execution tools (~743 tokens), with automatic PII sanitization
+- **Access:** Endpoint available at `https://api.apirufy.ru/mcp` (Streamable HTTP) with `Authorization: Bearer <API_KEY>` header. Sign up at [apirufy.ru](https://apirufy.ru) (100 RUB free credit on signup; pay-as-you-go in RUB, 0 RUB on upstream errors; 5 unauthenticated demo calls/day via REST). [Setup guide](https://apirufy.ru/mcp/configurator)
+
 #### [Apify Actors MCP](https://mcp.apify.com/)
 
 - **Offers:** Access to 4,000+ web scraping and automation tools
