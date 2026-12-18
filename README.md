@@ -806,7 +806,7 @@ See MindPal agents use other hosted MCP servers:
 
 #### [ViralSystem](https://viralsystem.ai/docs/mcp)
 
-- **Offers:** Research on about 1,800 businesses that sell software, online services, coaching and info products through Meta (Facebook and Instagram) ads: search businesses, ads and landing pages, then read one in full (estimated ad spend, scaling score, ad breakdown, funnel steps, emails after sign-up). Also finds a site's direct competitors and follows any advertiser or niche daily. 22 tools
+- **Offers:** Research on more than 750 businesses that sell software, online services, coaching and info products through Meta (Facebook and Instagram) ads: search businesses, ads and landing pages, then read one in full (estimated ad spend, scaling score, ad breakdown, funnel steps, emails after sign-up). Also finds a site's direct competitors and follows any advertiser or niche daily. 22 tools
 - **Access:** Add `https://mcp.viralsystem.ai/mcp` (Streamable HTTP) to your MCP client and sign in with your ViralSystem account (OAuth 2.1, dynamic client registration, no API key). Paid plan, calls cost credits from its monthly allowance; a preview of the library is open without an account at https://viralsystem.ai
 
 ### Search & Data Extraction
