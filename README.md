@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [ViralSystem](https://viralsystem.ai/docs/mcp)
+
+- **Offers:** Research on about 1,800 businesses that sell software, online services, coaching and info products through Meta (Facebook and Instagram) ads: search businesses, ads and landing pages, then read one in full (estimated ad spend, scaling score, ad breakdown, funnel steps, emails after sign-up). Also finds a site's direct competitors and follows any advertiser or niche daily. 22 tools
+- **Access:** Add `https://mcp.viralsystem.ai/mcp` (Streamable HTTP) to your MCP client and sign in with your ViralSystem account (OAuth 2.1, dynamic client registration, no API key). Paid plan, calls cost credits from its monthly allowance; a preview of the library is open without an account at https://viralsystem.ai
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
