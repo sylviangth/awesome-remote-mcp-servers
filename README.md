@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [Tweenlo](https://tweenlo.com)
+
+- **Offers:** Turns a story, article or transcript into a narrated cartoon explainer with characters, maps, labels and subtitles. Claude writes the script and draws every shot in code; you add voice-over on the website and export an MP4 (16:9 or 9:16). Pay per credit, no subscription; everything except AI voice-over is free, and free exports carry a small watermark.
+- **Access:** Add `https://tweenlo.com/api/mcp` (Streamable HTTP) as a remote MCP server and sign in to your Tweenlo account when prompted.
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
