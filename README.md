@@ -169,6 +169,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Runs a containerized GPU job on a rented cloud machine under a hard dollar cap and returns the files it writes, with their SHA-256 hashes. Seven tools: a free estimate (expected price, time limit, whether prepaid credit covers it), submit, status, results, job list, dataset measurement and cancel
 - **Access:** Streamable HTTP endpoint at `https://symbioza.dev/mcp`. OAuth 2.1 sign-in in the browser (dynamic client registration, no API key). Estimates are free; running a job spends prepaid credit, never more than the job's budget. Pricing: https://symbioza.dev/pricing. Docs: https://symbioza.dev/agent
 
+#### [zopdev](https://zop.dev/developer-docs/integrations/mcp-server/overview)
+
+- **Offers:** Cloud operations on AWS, GCP, Azure and Kubernetes: cloud cost and savings recommendations, start and stop schedules, budgets, service deploys and AI spend tracking. Read-only unless an organization admin allows changes; every call is in the zopdev audit log.
+- **Access:** Streamable HTTP endpoint at `https://api.zop.dev/mcp-server`. OAuth 2.1 sign-in in the browser (dynamic client registration, no API key), or a personal access token as an `Authorization: Bearer` header. Needs a zopdev account with MCP turned on by an organization admin. Setup for each client: [github.com/zopdev/mcp](https://github.com/zopdev/mcp)
+
 ### Databases & Storage
 
 #### [Egnyte MCP](https://developers.egnyte.com/docs/Remote_MCP_Server)
