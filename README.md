@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Mimon](https://getmimon.com/agents)
+
+- **Offers:** Coordinated Creator launches for software on X. Brands follow their launches, the Creators who posted and what the posts brought, and set up a new launch; Creators see their offers, posts and earnings and hand in their post link. Never writes a Creator's post, moves money or posts to X. Requires a Mimon account; Brands pay for a launch on getmimon.com
+- **Access:** Server available at `https://getmimon.com/api/mcp` (Streamable HTTP) with OAuth 2.1 sign-in (dynamic client registration, no API key); sign in with a Mimon account on first use. Plugin and skill: https://github.com/Codehagen/mimon-agent
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
