@@ -149,7 +149,7 @@ See MindPal agents use other hosted MCP servers:
 
 #### [Lodol](https://www.lodol.com/mcp)
 
-- **Offers:** Build, run and fix workflows that keep running on a schedule or when something happens in another app, across 3,600+ apps and 55,000+ actions. Follow runs step by step, keep values and tables for workflows, turn workflows on and off, and bring workflows over from n8n, Zapier and Make
+- **Offers:** Build, run and fix workflows that keep running on a schedule or when something happens in another app, across 4,000+ apps and 61,000+ actions. Follow runs step by step, keep values and tables for workflows, turn workflows on and off, and bring workflows over from n8n, Zapier and Make
 - **Access:** Server available at `https://mcp.lodol.com/mcp` (Streamable HTTP) with OAuth sign-in to a Lodol account; a workspace API key also works as a Bearer token. The Free plan includes 100 runs a month, then it's priced per run. Official MCP Registry: `com.lodol/mcp`. [Setup guide](https://docs.lodol.com/docs/build-with-ai)
 
 ### Cloud Platforms
