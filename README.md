@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [OLKOT](https://olkot.com/api)
+
+- **Offers:** Find APIs and MCP tools by task. Filter for public calls tested without a key in the past 31 days and inspect dated results or documentation.
+- **Access:** Connect to `https://olkot.com/mcp` over Streamable HTTP. OLKOT is free and requires no account or key. Provider terms vary.
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
