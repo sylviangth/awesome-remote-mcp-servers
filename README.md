@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [ReplyNodes](https://replynodes.com)
+
+- **Offers:** Web to Markdown extraction, web search, same-origin crawling and URL maps, plus brand intelligence and public Reddit, YouTube, App Store, Google Play and Hacker News research
+- **Access:** Remote Streamable HTTP endpoint at `https://mcp.replynodes.com/mcp` with OAuth or a ReplyNodes API key. Free plan includes 500 one-time credits, no card; paid plans from $19/mo. Docs: [docs.replynodes.com](https://docs.replynodes.com); MIT stdio bridge: [GitHub](https://github.com/replynodes/replynodes-mcp)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
