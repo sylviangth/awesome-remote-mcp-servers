@@ -1381,6 +1381,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Hosted service for making small personalized browser games from a sender's description of the recipient's habits, interests or inside jokes. Free use is within daily allowances. Optional subscriptions include more games and editing.
 - **Access:** Connect to `https://playablegift.com/mcp` over Streamable HTTP. No sign in is needed. See the [agent guide](https://playablegift.com/agents) for setup and tool details.
 
+#### [Viralio](https://viralio.ro/en/)
+
+- **Offers:** AI image, video, voice and music generation with 100+ models (Veo 3.1, Kling, Seedance, Nano Banana and others) on one credit balance: batch jobs, vertical shorts cut from a long video, reference uploads, job status, model and preset lists, remaining credits and ZIP download. The cost is shown before each generation
+- **Access:** Connect to `https://mcp.viralio.ro/mcp` (Streamable HTTP) and sign in with OAuth using a Viralio account, no API key. Free account with 10 credits, paid plans from €10/month. Setup for Claude and other clients at [viralio.ro/en/claude](https://viralio.ro/en/claude)
+
 ## Auto Counter
 
 This repository automatically tracks the number of MCP servers listed. The counter is updated automatically via GitHub Actions whenever the README is modified, or you can run the update scripts manually:
