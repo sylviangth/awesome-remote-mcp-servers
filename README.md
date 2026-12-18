@@ -991,6 +991,10 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [FineData MCP](https://finedata.ai/mcp/)
+- **Offers:** Web scraping with JS rendering, anti-bot bypass, async/batch scraping, and Google SERP search (10 tools).
+- **Access:** Streamable HTTP at `https://mcp.finedata.ai/mcp` with Bearer API key or OAuth 2.1.
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
