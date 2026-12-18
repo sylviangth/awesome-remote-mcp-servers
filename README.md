@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [Chroma Audio](https://haidood.github.io/chroma-release/)
+
+- **Offers:** Search 24 native 64-bit Windows VST3/VST2 audio plugins (2 free forever), recommend DAW signal chains, calculate bundle quotes, and verify SHA-256 checksums across 6 read-only tools
+- **Access:** Public Streamable HTTP endpoint at `https://chroma-cdn.chromaaudio.workers.dev/mcp` with no authentication or API key required. Also available as an MIT stdio bridge at [haidood/chroma-audio-mcp](https://github.com/haidood/chroma-audio-mcp) and listed in the official MCP Registry as `io.github.haidood/chroma-audio-mcp`
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
