@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [VOYGR: Local Business Leads](https://voygr.tech/prospecting/)
+
+- **Offers:** Finds US local businesses by type and city and returns the owner's name, business email and phone number, plus open/closed status and hours. Searches 16M+ US places. Builds lead lists and fills in a CSV you bring
+- **Access:** Add `https://api.voygr.tech/places/mcp` (Streamable HTTP) as a remote MCP server and sign in with OAuth in the browser; no API key. Setup: https://github.com/voygr-tech/local-business-leads
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
@@ -1082,6 +1087,11 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
+
+#### [VOYGR PlaceCall](https://voygr.tech/placecall/)
+
+- **Offers:** Lets your AI agent call US businesses to book or cancel reservations and appointments, ask about hours, prices and availability, and get quotes. Gets through phone menus and hold, and returns the verified outcome and full transcript. First calls free
+- **Access:** Add `https://api.voygr.tech/mcp` (Streamable HTTP) as a remote MCP server and sign in with OAuth in the browser, or use a VOYGR API key. Setup: https://github.com/voygr-tech/placecall
 
 ### Media & Content
 
