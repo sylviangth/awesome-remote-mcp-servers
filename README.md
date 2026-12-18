@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [Screenery UI](https://screeneryui.com/)
+
+- **Offers:** Search page templates, UI components and animations, then retrieve the HTML, CSS and JavaScript for a selected design.
+- **Access:** Add `https://screeneryui.com/mcp` to a client that supports Streamable HTTP. All six read-only tools on this endpoint are free and require no account or API key. [Setup guide](https://screeneryui.com/docs#agents)
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
