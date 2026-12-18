@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [badseller MCP](https://badseller.net/mcp)
+
+- **Offers:** Verified promo codes, deals without a code and price history for Ukrainian online shops. Tells whether a code applies to a given cart total and lets the assistant report back whether a code worked
+- **Access:** Server available at `https://badseller.net/api/mcp` (Streamable HTTP). Free, no account, key or sign-in. [Setup guide](https://badseller.net/mcp)
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
