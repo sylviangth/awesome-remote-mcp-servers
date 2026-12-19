@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [Clinko](https://clinko.ai/)
+
+- **Offers:** Find people open to specific 1-on-1 conversations — co-founders, indie builders, early customers, peers, investors — from the AI assistant you already use, and message them once both sides agree
+- **Access:** Add the remote server `https://clinko.ai/mcp` (Streamable HTTP, OAuth 2.1 with PKCE and dynamic client registration) to any MCP client and sign in at clinko.ai; setup steps for 11 clients are in the public repo `billxfan/clinko-plugin`. Free for now, with a daily search limit. Published in the official MCP registry as `ai.clinko/mcp`.
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
