@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [BaroWatch](https://barowatch.com)
+
+- **Offers:** Read-only 96-hour barometric pressure volatility forecasts, drop-velocity tracking, and city-level pressure trend summaries for weather-sensitive planning
+- **Access:** Free public endpoint at `https://barowatch.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://barowatch.com/docs
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
