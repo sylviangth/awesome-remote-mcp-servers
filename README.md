@@ -147,6 +147,10 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** One remote MCP endpoint connecting AI agents (Codex, Claude Code, Cursor, ChatGPT, and other MCP clients) to 1,000+ apps and 400+ expert-built Skills, with shared Vault-protected credentials, cost preflight, and a full audit trail
 - **Access:** Sign in at [aident.ai](https://aident.ai), then connect MCP clients to `https://loadout.aident.ai/mcp` (streamable HTTP + OAuth). Setup prompt: `Follow https://aident.ai/SETUP.md`
 
+#### [PortalFiler](https://portalfiler.com/mcp)
+- **What It Offers:** Submit legacy web forms and business or civic portals with verified confirmation proof. Repository: [IRL-MCPs/file-it-mcp](https://github.com/IRL-MCPs/file-it-mcp)
+- **Access:** Connect to `https://portalfiler.com/mcp` (Streamable HTTP) with OAuth 2.1 + PKCE and dynamic client registration. [Setup guide](https://portalfiler.com/connect)
+
 ### Cloud Platforms
 
 #### [FFxF MCP](https://ffxf.net/agents)
@@ -373,6 +377,10 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [StayedLive](https://stayedlive.com/mcp)
+- **What It Offers:** 24/7 website, competitor change, restock, and backlink takedown monitor. Repository: [IRL-MCPs/stayed-live-mcp](https://github.com/IRL-MCPs/stayed-live-mcp)
+- **Access:** Connect to `https://stayedlive.com/mcp` (Streamable HTTP) with OAuth 2.1 + PKCE and dynamic client registration. [Setup guide](https://stayedlive.com/connect)
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
@@ -529,6 +537,10 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
+
+#### [RealUserQA](https://realuserqa.com/mcp)
+- **What It Offers:** Real human QA testers test your URL, signup, or checkout flow and return a 3-minute bug video. Repository: [IRL-MCPs/real-user-qa-mcp](https://github.com/IRL-MCPs/real-user-qa-mcp)
+- **Access:** Connect to `https://realuserqa.com/mcp` (Streamable HTTP) with OAuth 2.1 + PKCE and dynamic client registration. [Setup guide](https://realuserqa.com/connect)
 
 ### Knowledge & Memory
 
@@ -804,6 +816,18 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [HumanSecretShop](https://humansecretshop.com/mcp)
+- **What It Offers:** Real human mystery shoppers audit competitor sales funnels, demos, packaging, and onboarding. Repository: [IRL-MCPs/human-secret-shop-mcp](https://github.com/IRL-MCPs/human-secret-shop-mcp)
+- **Access:** Connect to `https://humansecretshop.com/mcp` (Streamable HTTP) with OAuth 2.1 + PKCE and dynamic client registration. [Setup guide](https://humansecretshop.com/connect)
+
+#### [PostEscrow](https://postescrow.com/mcp)
+- **What It Offers:** Direct-publisher guest posts backed by 12-month live escrow. Repository: [IRL-MCPs/post-escrow-mcp](https://github.com/IRL-MCPs/post-escrow-mcp)
+- **Access:** Connect to `https://postescrow.com/mcp` (Streamable HTTP) with OAuth 2.1 + PKCE and dynamic client registration. [Setup guide](https://postescrow.com/connect)
+
+#### [SubmitMyDir](https://submitmydir.com/mcp)
+- **What It Offers:** Launch your product across 50+ startup & AI directories. Repository: [IRL-MCPs/submit-my-dir-mcp](https://github.com/IRL-MCPs/submit-my-dir-mcp)
+- **Access:** Connect to `https://submitmydir.com/mcp` (Streamable HTTP) with OAuth 2.1 + PKCE and dynamic client registration. [Setup guide](https://submitmydir.com/connect)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
@@ -991,6 +1015,14 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [GetRealQuotes](https://getrealquotes.com/mcp)
+- **What It Offers:** Real human operators call local vendors and return 3 itemized quotes. Repository: [IRL-MCPs/get-real-quotes-mcp](https://github.com/IRL-MCPs/get-real-quotes-mcp)
+- **Access:** Connect to `https://getrealquotes.com/mcp` (Streamable HTTP) with OAuth 2.1 + PKCE and dynamic client registration. [Setup guide](https://getrealquotes.com/connect)
+
+#### [OverseasSalary](https://overseassalary.com/mcp)
+- **What It Offers:** Global 2026 offshore salary benchmark estimates and hiring plans. Repository: [IRL-MCPs/overseas-salary-mcp](https://github.com/IRL-MCPs/overseas-salary-mcp)
+- **Access:** Connect to `https://overseassalary.com/mcp` (Streamable HTTP) with OAuth 2.1 + PKCE and dynamic client registration. [Setup guide](https://overseassalary.com/connect)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
@@ -1082,6 +1114,26 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
+
+#### [BookWithHuman](https://bookwithhuman.com/mcp)
+- **What It Offers:** Real human assistants call venues that do not offer online booking and lock in your slot. Repository: [IRL-MCPs/book-with-human-mcp](https://github.com/IRL-MCPs/book-with-human-mcp)
+- **Access:** Connect to `https://bookwithhuman.com/mcp` (Streamable HTTP) with OAuth 2.1 + PKCE and dynamic client registration. [Setup guide](https://bookwithhuman.com/connect)
+
+#### [HumanCancel](https://humancancel.com/mcp)
+- **What It Offers:** Real human advocates sit on hold to cancel subscriptions and negotiate lower bills. Repository: [IRL-MCPs/human-cancel-mcp](https://github.com/IRL-MCPs/human-cancel-mcp)
+- **Access:** Connect to `https://humancancel.com/mcp` (Streamable HTTP) with OAuth 2.1 + PKCE and dynamic client registration. [Setup guide](https://humancancel.com/connect)
+
+#### [InkCardHQ](https://inkcardhq.com/mcp)
+- **What It Offers:** Real pen-written cards and physical gift cards, mailed from our card desk. Repository: [IRL-MCPs/ink-card-mcp](https://github.com/IRL-MCPs/ink-card-mcp)
+- **Access:** Connect to `https://inkcardhq.com/mcp` (Streamable HTTP) with OAuth 2.1 + PKCE and dynamic client registration. [Setup guide](https://inkcardhq.com/connect)
+
+#### [SendRealInk](https://sendrealink.com/mcp)
+- **What It Offers:** Send real handwritten letters on heavy stationery with real pen ink and postage stamps. Repository: [IRL-MCPs/send-real-ink-mcp](https://github.com/IRL-MCPs/send-real-ink-mcp)
+- **Access:** Connect to `https://sendrealink.com/mcp` (Streamable HTTP) with OAuth 2.1 + PKCE and dynamic client registration. [Setup guide](https://sendrealink.com/connect)
+
+#### [USPSProof](https://uspsproof.com/mcp)
+- **What It Offers:** Send physical USPS First-Class and Certified Mail with Return Receipt directly from chat. Repository: [IRL-MCPs/usps-proof-mcp](https://github.com/IRL-MCPs/usps-proof-mcp)
+- **Access:** Connect to `https://uspsproof.com/mcp` (Streamable HTTP) with OAuth 2.1 + PKCE and dynamic client registration. [Setup guide](https://uspsproof.com/connect)
 
 ### Media & Content
 
@@ -1220,6 +1272,10 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [ShareMyReport](https://sharemyreport.com/mcp)
+- **What It Offers:** Turn HTML reports, proposals, and styled Markdown documents into live tracked web pages. Repository: [IRL-MCPs/share-my-report-mcp](https://github.com/IRL-MCPs/share-my-report-mcp)
+- **Access:** Connect to `https://sharemyreport.com/mcp` (Streamable HTTP) with OAuth 2.1 + PKCE and dynamic client registration. [Setup guide](https://sharemyreport.com/connect)
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
@@ -1281,6 +1337,14 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
+
+#### [FloristDrop](https://floristdrop.com/mcp)
+- **What It Offers:** Same-day local flower delivery arranged directly with top-rated neighborhood florists. Repository: [IRL-MCPs/florist-drop-mcp](https://github.com/IRL-MCPs/florist-drop-mcp)
+- **Access:** Connect to `https://floristdrop.com/mcp` (Streamable HTTP) with OAuth 2.1 + PKCE and dynamic client registration. [Setup guide](https://floristdrop.com/connect)
+
+#### [PrintDropHQ](https://printdrophq.com/mcp)
+- **What It Offers:** Preflight, print, and ship menus, flyers, posters, stickers, business cards, and booklets. Repository: [IRL-MCPs/print-drop-mcp](https://github.com/IRL-MCPs/print-drop-mcp)
+- **Access:** Connect to `https://printdrophq.com/mcp` (Streamable HTTP) with OAuth 2.1 + PKCE and dynamic client registration. [Setup guide](https://printdrophq.com/connect)
 
 ### Finance & Crypto
 
