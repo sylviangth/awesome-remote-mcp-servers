@@ -533,7 +533,7 @@ See MindPal agents use other hosted MCP servers:
 #### [Resync](https://resyncsecrets.com)
 
 - **Offers:** Team secrets manager built on OpenBao: list organisations, projects, environments and key names, set or delete keys after a preview and confirmation, and read the values of keys you name (1 to 50 at a time), each read recorded in the audit log
-- **Access:** Add `https://app.resyncsecrets.com/api/mcp` (Streamable HTTP) to your MCP client and sign in with OAuth 2.1 (dynamic client registration). Free plan for up to 3 people; Team plan $39/month with a 7-day trial. Docs: https://app.resyncsecrets.com/help/mcp
+- **Access:** Add `https://app.resyncsecrets.com/api/mcp` (Streamable HTTP) to your MCP client and sign in with OAuth 2.1 (dynamic client registration). Free plan for up to 3 people; Team plan $39/month with a 7-day trial. Docs: https://resyncsecrets.com/mcp
 
 ### Knowledge & Memory
 
