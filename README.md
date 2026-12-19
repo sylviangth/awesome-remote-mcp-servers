@@ -991,6 +991,31 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Pasal.id](https://pasal.id/en/hubungkan)
+
+- **Offers:** Search, citation resolution, legal-force status, amendment history, verbatim article reads, and Constitutional Court decisions across 200,000+ Indonesian national and regional regulations with official source links
+- **Access:** Hosted Streamable HTTP endpoint at `https://mcp.pasal.id/mcp` with free OAuth 2.1 sign-in (or personal access token); listed in Official MCP Registry (`io.github.Aturio/pasal-id-mcp`) and Claude Directory
+
+#### [Laws.sg](https://laws.sg/legal-ai)
+
+- **Offers:** Search, citation lookup, statutory definitions, amendment history, and section/paragraph reads across Singapore legislation (Constitution, Acts, subsidiary legislation) and court judgments with official source links
+- **Access:** Hosted Streamable HTTP endpoint at `https://laws.sg/mcp` with free OAuth 2.1 sign-in; listed in Official MCP Registry (`io.github.Aturio/laws-sg`)
+
+#### [MyLaw.my](https://mylaw.my/legal-ai)
+
+- **Offers:** Search, citation lookup, statutory definitions, amendment history, and section reads across Malaysian federal and state legislation (English and Malay) and available judgments with official source links
+- **Access:** Hosted Streamable HTTP endpoint at `https://mylaw.my/mcp` with free OAuth 2.1 sign-in; listed in Official MCP Registry (`io.github.Aturio/mylaw-my`)
+
+#### [BruneiLaws](https://bruneilaws.com/legal-ai)
+
+- **Offers:** Search, citation lookup, statutory definitions, and section/paragraph reads across Brunei Darussalam legislation (Constitution, Acts, Orders, subsidiary legislation) and Judiciary judgments with official source links
+- **Access:** Hosted Streamable HTTP endpoint at `https://bruneilaws.com/mcp` with free OAuth 2.1 sign-in; listed in Official MCP Registry (`io.github.Aturio/bruneilaws`)
+
+#### [SriLaws](https://srilaws.com/legal-ai)
+
+- **Offers:** Search, citation lookup, statutory definitions, and section reads across Sri Lanka Acts of Parliament and the Constitution in official English translation with official source links
+- **Access:** Hosted Streamable HTTP endpoint at `https://srilaws.com/mcp` with free OAuth 2.1 sign-in; listed in Official MCP Registry (`io.github.Aturio/srilaws`)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
