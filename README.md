@@ -991,6 +991,10 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Hire Overseas](https://api.hireoverseas.com/mcp)
+- **What It Offers:** Search 78,000+ vetted remote professionals across the Philippines, Latin America, and Africa, scope roles, benchmark salaries, estimate US hiring savings, review anonymized resumes, create shortlists, and request introductions. Repository: [Hire-Overseas/hire-overseas-mcp](https://github.com/Hire-Overseas/hire-overseas-mcp)
+- **Access:** Connect to `https://api.hireoverseas.com/mcp` (keyless Streamable HTTP, no API key required for search; OAuth at `https://api.hireoverseas.com/mcp/app`). [Website](https://www.hireoverseas.com)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
