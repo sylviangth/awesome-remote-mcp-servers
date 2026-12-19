@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [Fax for Agents](https://faxforagents.com/mcp/)
+
+- **Offers:** Send and receive faxes from Claude, ChatGPT, Cursor or any MCP client. The agent prepares the document, gets an exact quote, asks a person to approve the fax in the dashboard and reads the delivery evidence. It can also list received faxes and pull data out of them
+- **Access:** Server available at `https://mcp.faxforagents.com/mcp/` (Streamable HTTP) with OAuth sign-in, or a Fax for Agents API key as a Bearer token. Use `https://mcp.faxforagents.com/mcp/?auth=required` for clients that need the OAuth challenge on the first call. Test mode is free and sends nothing. Live faxes are $0.039 per page sent in the US and Canada, paid from a prepaid wallet. [Setup guide](https://faxforagents.com/mcp/)
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
