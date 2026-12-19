@@ -1381,6 +1381,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Hosted service for making small personalized browser games from a sender's description of the recipient's habits, interests or inside jokes. Free use is within daily allowances. Optional subscriptions include more games and editing.
 - **Access:** Connect to `https://playablegift.com/mcp` over Streamable HTTP. No sign in is needed. See the [agent guide](https://playablegift.com/agents) for setup and tool details.
 
+#### [Bingofy](https://www.bingofy.co/blog/music-bingo-in-chatgpt)
+
+- **Offers:** Create and style printable Spotify music bingo cards (1 to 10 cards, 3x3 default plus 4x4 and 5x5) from curated party playlists or any public personal Spotify link, customize colors, fonts, cell shapes, stickers, and upload logos or photos with a live Card 1 SVG preview.
+- **Access:** Connect to `https://www.bingofy.co/api/mcp` over Streamable HTTP with no authentication required. See the [ChatGPT & MCP setup guide](https://www.bingofy.co/blog/music-bingo-in-chatgpt) and [support page](https://www.bingofy.co/support).
+
 ## Auto Counter
 
 This repository automatically tracks the number of MCP servers listed. The counter is updated automatically via GitHub Actions whenever the README is modified, or you can run the update scripts manually:
