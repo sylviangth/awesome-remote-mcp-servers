@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [Selvia AI MCP](https://github.com/selvia-ai/selvia-ai-mcp-examples)
+
+- **Offers:** Build live, realistic 3D talking avatars by chatting: pick a face and voice, teach it a website, add tools, preview it and get the embed code
+- **Access:** Server available at `https://talk.selviaai.com/mcp` (Streamable HTTP) with OAuth sign-in to a Selvia AI account, or an API key as a Bearer token. 60 free minutes a month, then usage-based. [Setup examples](https://github.com/selvia-ai/selvia-ai-mcp-examples)
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
