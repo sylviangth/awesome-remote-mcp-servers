@@ -530,10 +530,10 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
-#### [Rush](https://getrush.ai/docs/concepts/mcp-server/)
+#### [Rush](https://getrush.ai/docs/concepts/mcp-server/?utm_source=sylviangth-remote-mcp)
 
 - **Offers:** Hand a task to an agent that runs in Rush's cloud and get the result back: fix a bug or a failing CI run, review a pull request, write tests, investigate an incident. Code work returns a pull request with checks; other work returns a review, a report or files. Tools start a run, wait for it, reply to it, stop it and read its result
-- **Access:** Add `https://api.phoenix.so/mcp` (Streamable HTTP) to your MCP client and sign in with OAuth in the browser, or send a Rush API key as a Bearer token. Paid plans from $40 per member a month ([pricing](https://getrush.ai/pricing/)). Listed in the official MCP registry as `so.phoenix/rush`
+- **Access:** Add `https://api.phoenix.so/mcp` (Streamable HTTP) to your MCP client and sign in with OAuth in the browser, or send a Rush API key as a Bearer token. Paid plans from $40 per member a month ([pricing](https://getrush.ai/pricing/?utm_source=sylviangth-remote-mcp)). Listed in the official MCP registry as `so.phoenix/rush`
 
 ### Knowledge & Memory
 
