@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [ChargebackDesk](https://thechargebackdesk.com/assistants/mcp?ref=awesome-remote-sy)
+
+- **Offers:** Finds the disputes (chargebacks) on a seller's Stripe account with each deadline, asks the questions a response needs, and shows the response and evidence written from Stripe's records and the seller's. Sending happens on the ChargebackDesk website.
+- **Access:** Connect to `https://app.thechargebackdesk.com/mcp` (Streamable HTTP) and sign in with OAuth when your client first connects; no API key. Connecting costs nothing; pricing at https://thechargebackdesk.com/pricing. Official Registry: `com.thechargebackdesk/chargebackdesk`
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
