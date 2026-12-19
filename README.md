@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Autotouch AI](https://www.autotouch.ai)
+
+- **Offers:** AI-first B2B sales engagement from any MCP client: find accounts and contacts, build Research Tables, run 5-provider verified email and mobile waterfall enrichment, review multichannel sequences (email, LinkedIn, 6-line parallel dialer), manage tasks, and approve Actions.
+- **Access:** Hosted Streamable HTTP endpoint at `https://app.autotouch.ai/api/connected-apps/mcp` with OAuth 2.1 sign-in (no API key required). Try free with 50 credits; docs at https://www.autotouch.ai/docs/api/connect-chatgpt-claude and public registry repo at https://github.com/Autotouch-AI/autotouch-mcp.
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
