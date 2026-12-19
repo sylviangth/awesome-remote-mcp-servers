@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [Resync](https://resyncsecrets.com)
+
+- **Offers:** Team secrets manager built on OpenBao: list organisations, projects, environments and key names, set or delete keys after a preview and confirmation, and read the values of keys you name (1 to 50 at a time), each read recorded in the audit log
+- **Access:** Add `https://app.resyncsecrets.com/api/mcp` (Streamable HTTP) to your MCP client and sign in with OAuth 2.1 (dynamic client registration). Free plan for up to 3 people; Team plan $39/month with a 7-day trial. Docs: https://resyncsecrets.com/mcp
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
