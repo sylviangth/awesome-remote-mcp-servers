@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Gradually AI Benchmarks](https://www.gradually.ai/)
+
+- **Offers:** Look up the Gradually Meta-Score for language models and the GraduallyBench tests for image generation, decisions, speech to text and text to speech.
+- **Access:** Connect to `https://mcp.gradually.ai/mcp` using Streamable HTTP. No account or API key is required. [Connector documentation](https://mcp.gradually.ai/).
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
