@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [FeedMCP](https://feedmcp.com/mcp/?utm_source=awesome-remote-mcp-servers)
+
+- **Offers:** Normalized public social media, creator marketing, ad library, and search trend data across 21 global and Chinese platforms (194 read-only endpoints: TikTok, YouTube, Instagram, X, Reddit, LinkedIn, Facebook, Pinterest, Meta/Google/TikTok/LinkedIn Ad Libraries, Xiaohongshu/RedNote, Douyin, WeChat Official Accounts & Channels, Bilibili, Weibo, Zhihu, Kuaishou). Four compact tools (`find`, `describe`, `call`, `account`) with per-request `X-Max-Price` spend caps and idempotent retries. Pay-per-call from $0.0005 with $0.10 free trial credit (no card) and zero charge on failed calls.
+- **Access:** Connect via Streamable HTTP at `https://api.feedmcp.com/mcp` using OAuth 2.1 (one-click in Claude/ChatGPT) or `Authorization: Bearer <FEEDMCP_API_KEY>`. `find` and `describe` work free without an account. [Setup guide & docs](https://feedmcp.com/mcp/?utm_source=awesome-remote-mcp-servers) · [GitHub](https://github.com/FeedMCP/social-media-mcp)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
