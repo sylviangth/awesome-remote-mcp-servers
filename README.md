@@ -147,6 +147,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** One remote MCP endpoint connecting AI agents (Codex, Claude Code, Cursor, ChatGPT, and other MCP clients) to 1,000+ apps and 400+ expert-built Skills, with shared Vault-protected credentials, cost preflight, and a full audit trail
 - **Access:** Sign in at [aident.ai](https://aident.ai), then connect MCP clients to `https://loadout.aident.ai/mcp` (streamable HTTP + OAuth). Setup prompt: `Follow https://aident.ai/SETUP.md`
 
+#### [Cosvexa](https://cosvexa.ai/integrations/mcp)
+
+- **Offers:** Tools to ask any Cosvexa model (GPT, Claude, Gemini, DeepSeek, Qwen, Cosvexa-1), run a multi-model Council, compare 2 to 4 models side by side, and generate images and videos. Free plan: `ask` with Cosvexa-1, 50 questions a day; the other tools use paid Cosvexa credits.
+- **Access:** Add `https://cosvexa.ai/mcp` as a custom connector (Streamable HTTP, OAuth), sign in to Cosvexa and pick the workspace whose credits it should use. Clients that support custom headers can send a Cosvexa API key as a Bearer token instead.
+
 ### Cloud Platforms
 
 #### [FFxF MCP](https://ffxf.net/agents)
