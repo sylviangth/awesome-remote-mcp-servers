@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Diplomatica Factbook](https://diplomatica.io/mcp-server/)
+
+- **Offers:** Cited country facts for 261 countries and territories (population, GDP, current leaders), travel advisories from eight governments on one scale, public holidays and business-day math, local time and food trade. Each answer carries its source, license and period.
+- **Access:** Free public endpoint at `https://diplomatica.io/mcp` (Streamable HTTP); no account or API key required. Docs at https://diplomatica.io/mcp-server/
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
