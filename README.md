@@ -1381,6 +1381,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Hosted service for making small personalized browser games from a sender's description of the recipient's habits, interests or inside jokes. Free use is within daily allowances. Optional subscriptions include more games and editing.
 - **Access:** Connect to `https://playablegift.com/mcp` over Streamable HTTP. No sign in is needed. See the [agent guide](https://playablegift.com/agents) for setup and tool details.
 
+#### [Tianji Ziwei MCP](https://tianji-ziwei-a26.pages.dev/en/)
+
+- **Offers:** Zero-LLM deterministic Zi Wei Dou Shu (Purple Star Astrology) 3-layer natal/decadal/annual chart calculation (Lunar New Year day-1 divide, Quanshu star brightness calibration, China 1986–1991 DST warnings), Tianji 64-hexagram Yangzhai Feng Shui lookup, and 2027 Ding-Wei annual guidance.
+- **Access:** Connect directly to `https://tianji-ziwei-a26.pages.dev/mcp` via Streamable HTTP (HTTPS port 443). Free to use with no API key or authentication required; also listed in the Official MCP Registry as `io.github.xuejinwei97/tianji-ziwei-skill`.
+
 ## Auto Counter
 
 This repository automatically tracks the number of MCP servers listed. The counter is updated automatically via GitHub Actions whenever the README is modified, or you can run the update scripts manually:
