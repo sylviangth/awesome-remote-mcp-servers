@@ -188,6 +188,11 @@ See MindPal agents use other hosted MCP servers:
 
 ### Data & Analytics
 
+#### [Inventory Management - ILP (I Love Purchasing)](https://ilovepurchasing.com)
+
+- **Offers:** Inventory management and demand forecasting for SMBs — deterministic buy lists, stockout risk analysis, durable purchasing rules, open/overdue PO tracking, and native purchase order creation across 79 verified ERP and inventory systems (10 tools; [GitHub Docs & Manifests](https://github.com/LancasterAgentic/ilovepurchasing-mcp))
+- **Access:** Connect to `https://api.ilovepurchasing.com/mcp` over Streamable HTTP with OAuth 2.0 + PKCE + Dynamic Client Registration
+
 #### [fmcg.network](https://fmcg.network)
 
 - **Offers:** EU regulatory screening for consumer goods: allergen labelling, food additives and E numbers, health claims, nutrition declaration, date marking, cosmetics INCI and detergent labelling, plus supplier discovery
