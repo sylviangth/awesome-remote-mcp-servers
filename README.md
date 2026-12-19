@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Acquill Canadian Tax](https://acquill.com/canadian-tax-connector)
+
+- **Offers:** Canadian tax research and calculations: searches selected CRA guidance, reads Income Tax Act, Excise Tax Act and Income Tax Regulations sections (current or as worded on a past date), finds court decisions from A2AJ, gives dated corporate, CCA, dividend and payroll rates, and runs 12 calculators such as corporate tax, salary vs dividend, CCA and T2 deadlines (19 read-only tools)
+- **Access:** Free public endpoint at `https://tax.acquill.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tax.acquill.com/docs
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
