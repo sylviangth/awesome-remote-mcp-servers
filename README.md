@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [QRSteward](https://qrsteward.com)
+
+- **Offers:** Create QR codes for printed signs, change their destinations after printing and check scans by code or campaign.
+- **Access:** Connect `https://mcp.qrsteward.com/mcp` over Streamable HTTP and sign in with OAuth 2.1. Eligible accounts can keep three editable web codes free. Batches, PDF hosting and campaign reports require a US $19/month subscription. [Setup guide](https://qrsteward.com/docs)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
