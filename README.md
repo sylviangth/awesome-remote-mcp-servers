@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [County X-Dates](https://countyxdates.com)
+
+- **Offers:** Lists of US businesses with the day each insurance policy ends, the current insurer and a call plan on every row, for commercial insurance agents. Paid lists from $19 a county or $79 a month for a state
+- **Access:** Connect to `https://countyxdates.com/mcp/sample` with no sign-in for a free 25-row sample of each list; buyers connect to their own purchase link
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
