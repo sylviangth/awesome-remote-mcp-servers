@@ -186,6 +186,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read and write Rowflare bases (open-source Airtable alternative): describe bases, query, create, update and delete records, aggregate values, and manage tables, fields, views, automations and dashboards
 - **Access:** Free plan available. Create a personal access token in Rowflare Settings, then connect to `https://app.rowflare.com/mcp` (Streamable HTTP) with header `Authorization: Bearer <token>`. Self-hosted instances serve the same endpoint at `https://<your-instance>/mcp`.
 
+#### [Downloadlink](https://downloadlink.uk/koppelen?src=github-hosted-mcp)
+
+- **Offers:** File transfer from a Dutch service with storage in the EU: create and manage download links, see per recipient who downloaded, file request links, shared folders, and reading the text of PDF, Word, Excel and mail files in the account
+- **Access:** Connect to `https://downloadlink.nl/mcp` (Streamable HTTP) and sign in with OAuth; no API key needed. A free account can connect; shared folders and file request links need a paid plan. Setup guide: [downloadlink.uk/koppelen](https://downloadlink.uk/koppelen?src=github-hosted-mcp)
+
 ### Data & Analytics
 
 #### [fmcg.network](https://fmcg.network)
