@@ -807,7 +807,7 @@ See MindPal agents use other hosted MCP servers:
 #### [VreauEstimare pentru firme](https://mcp.vreauestimare.ro/)
 
 - **Offers:** For a person at a Romanian business: find the business's page on VreauEstimare.ro (a Romanian directory of local tradespeople and service businesses) and start its claim, or sign up a business that has no page yet. The last step, accepting the Terms, is done by the person in a browser. Free
-- **Access:** Connect to `https://mcp.vreauestimare.ro/mcp` over Streamable HTTP. No account and no key. [Docs](https://github.com/Gaiafeel/vreauestimare-mcp#readme)
+- **Access:** Connect to `https://mcp.vreauestimare.ro/mcp` over Streamable HTTP. No account and no key. [Docs](https://github.com/vreauestimare/vreauestimare-mcp#readme)
 
 ### Search & Data Extraction
 
