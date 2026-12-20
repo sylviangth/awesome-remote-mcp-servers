@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Longevity World Cup](https://longevityworldcup.com)
+
+- **Offers:** Compare athletes and flag teams, look up live standings and past season finishes, and preview a hypothetical rank in an open longevity competition.
+- **Access:** Connect over Streamable HTTP at `https://longevityworldcup.com/mcp`. Free and read-only, with no account or API key required. [Setup](https://longevityworldcup.com/plugin/support#mcp)
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
