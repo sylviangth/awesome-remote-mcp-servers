@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [CPA Brain](https://cpabrain.ai)
+
+- **Offers:** The living company brain for CPA firms: firm SOPs, per-client rules, tasks, month-end close with human approval and accounting schedules for Claude, which works client books through official QuickBooks, Stripe, Ramp and Gusto MCP servers. Software by DeepLedger Inc., not a CPA firm
+- **Access:** Add `https://cpabrain.ai/api/mcp` to an MCP client and sign in with OAuth, or use a CPA Brain portal API key as a bearer token; needs a CPA Brain firm account (listed price $20 per company per month, billing not yet enabled). Plugin: https://github.com/nagax-k/accounting-harness-plugin
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
