@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Ignav Flights](https://ignav.com/flight-mcp-server)
+
+- **Offers:** Search live one-way, round-trip, multi-city, and open-jaw flight prices, compare cheapest departure dates across up to 31 days, resolve IATA airport codes, and retrieve direct airline and booking-site checkout links (`search_airports`, `search_flights`, `search_cheapest_dates`, `get_booking_links`).
+- **Access:** Hosted Streamable HTTP endpoint at `https://ignav.com/mcp` supporting OAuth sign-in and `X-Api-Key` or Bearer authentication. Includes 1,000 one-time free requests (no credit card required), then graduated pay-as-you-go pricing starting at $2.00 per 1,000 successful requests. [Setup guide](https://ignav.com/docs/mcp)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
