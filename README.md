@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [Spronta](https://www.spronta.com/)
+
+- **Offers:** Build websites from a coding agent, edit site files and CMS entries together, review private previews and check traffic after publishing.
+- **Access:** Connect to `https://app.spronta.com/mcp` over Streamable HTTP and sign in with OAuth. [Setup guide](https://www.spronta.com/docs/connect-mcp/). Free to start, with [paid hosting plans](https://www.spronta.com/pricing/).
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
