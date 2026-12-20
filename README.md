@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [ScreenWeaver](https://www.screenweaver.ai/mcp)
+
+- **Offers:** Read, write, and import Final Draft, WriterDuet, or Fountain screenplays, run OCR on PDFs/scans, edit scenes, create and update storyboard shots linked to the script, cut comic or storyboard pages into panels, and attach reference images (22 tools; no image/video generation tool yet)
+- **Access:** Hosted Streamable HTTP endpoint at `https://app.screenweaver.ai/api/mcp` with OAuth 2.1 (PKCE S256, dynamic client registration). Included in paid Auteur and Studio plans; reading, writing, and importing scripts spend no credits, while OCR and panel cutting use credits. Setup docs at [screenweaver.ai/mcp](https://www.screenweaver.ai/mcp) and [GitHub](https://github.com/OUTERFRAME-STUDIO/screenweaver-mcp)
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
