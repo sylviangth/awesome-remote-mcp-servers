@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [VreauEstimare pentru firme](https://vreauestimare.ro/mcp/)
+
+- **Offers:** For a person at a Romanian business: find the business's page on VreauEstimare.ro (a Romanian directory of local tradespeople and service businesses) and start its claim, or sign up a business that has no page yet. The last step, accepting the Terms, is done by the person in a browser. Free
+- **Access:** Connect to `https://mcp.vreauestimare.ro/mcp` over Streamable HTTP. No account and no key. [Docs](https://github.com/vreauestimare/vreauestimare-mcp#readme)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
