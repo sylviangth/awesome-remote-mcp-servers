@@ -1364,6 +1364,14 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Extractivio](https://www.extractivio.com)
+
+- **Offers:** Converts text-based PDF bank and credit card statements into structured transactions (ISO date, description, signed amount, running balance) with a per-row running-balance check, through a hosted MCP server with four tools: convert_statement, validate_ofx, list_conversions, get_usage
+- **Access:** Connect to `https://www.extractivio.com/api/mcp` via Streamable HTTP. initialize and tools/list need no key; tool calls need an Extractivio API key sent as Authorization: Bearer. Free plan: 30 API/MCP pages per month (JSON and CSV). Docs: https://www.extractivio.com/docs/mcp
+
+
+
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
