@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Nuluvium](https://nuluvium.com/docs/agents)
+
+- **Offers:** Read-only tools for private stock token trading on Robinhood Chain: listed tokens, order quotes split into pieces, deposit size advice, pool crowd size and verified contracts
+- **Access:** No sign-up or key, add `https://mcp.nuluvium.com/mcp` as a connector
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
