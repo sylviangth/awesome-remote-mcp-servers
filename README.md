@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [StaticBox](https://staticbox.co)
+
+- **Offers:** Persistent cloud Chrome browser on a fixed US residential IP for AI agents, keeping logins and cookies across runs for web automation, staging checks, and live human handoff
+- **Access:** Streamable HTTP endpoint at `https://staticbox.co/mcp` (docs at [staticbox.co/docs](https://staticbox.co/docs)). Instant 5-minute no-signup guest browser, 7-day free trial without a card, then $5/month
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
