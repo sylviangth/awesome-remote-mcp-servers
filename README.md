@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Backlinks List](https://backlinks-list.com/connect)
+
+- **Offers:** Read-only search over a curated list of 267 sites where founders can get backlinks (launch sites, directories, communities, open source and link pages), each with Domain Rating, link type, price, effort and the steps to get the link. Three tools: `search_sites`, `get_site`, `my_access`. It cannot submit, write or pay for anything
+- **Access:** Server available at `https://backlinks-list.com/mcp` (Streamable HTTP) with OAuth 2.1 sign-in (dynamic client registration + PKCE), or a bearer token from the account page. Paid with free samples: a free account reads 13 sample sites; the full list is a 99 USD one-time purchase at [backlinks-list.com](https://backlinks-list.com)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
