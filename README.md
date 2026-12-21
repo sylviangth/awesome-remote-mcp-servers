@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [NEXUS](https://www.nexusagent.link)
+
+- **Offers:** Remove exact duplicate CSV rows, check missing values and totals, deduplicate text lines and break tasks into steps.
+- **Access:** Connect to `https://www.nexusagent.link/mcp` using Streamable HTTP. All three MCP tools are free without a key. CSV input is limited to 8,192 UTF-8 bytes per report. The separate batch REST API requires a subscription. [Documentation](https://www.nexusagent.link/developers)
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
