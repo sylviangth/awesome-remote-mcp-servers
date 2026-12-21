@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Pactman Nonprofit Check Plus MCP](https://pactman.org/mcp)
+
+- **Offers:** Compliance Verification for U.S. nonprofits. Look up your U.S Nonprofit by EIN and access BMF, PUB78, AROE (IRS) and OFAC verification data.
+- **Access:** Hosted endpoint: `https://mcp.pactman.org/mcp` (Streamable HTTP). Requires authorization and advertises OAuth with an authorization-code flow. Free with API subscriptions. [Setup documentation](https://pactman.org/mcp).
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
@@ -1400,3 +1405,5 @@ Contributions are welcome! Please see the [CONTRIBUTING.md](CONTRIBUTING.md) fil
 ## License
 
 Distributed under the MIT License. See [LICENSE](LICENSE) for more information.
+
+
