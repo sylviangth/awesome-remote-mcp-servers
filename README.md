@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [DataToll](https://datatoll.app/developers)
+
+- **Offers:** Structured JSON extraction across 8 live public commercial sources: Google Patents, Shopify storefronts, Google Ads Transparency, ATS job boards (Ashby, Greenhouse, Lever, SmartRecruiters), App Store and Google Play reviews, YouTube transcripts, public Telegram channels, and UK Companies House
+- **Access:** Free zero-auth Streamable HTTP endpoint at `https://datatoll.app/mcp` (20 calls per IP per 24h, up to 20 records per call; no signup or API key). Local stdio wrapper available via `npx -y datatoll-mcp`, with optional pay-per-event Apify Actors for bulk runs
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
