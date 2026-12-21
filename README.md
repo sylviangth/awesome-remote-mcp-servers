@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [SpeedyHub Residential Proxy](https://speedyhub.io)
+
+- **Offers:** Fetches web pages through a residential IP in a chosen country (about 30 available), rotates the exit IP, and reports data usage. Tools: `residential_fetch`, `list_locations`, `rotate_session`, `get_usage`
+- **Access:** Streamable HTTP endpoint at `https://speedyhub.io/api/mcp` with header `x-api-key: <key>`. The key is in the SpeedyHub dashboard under MCP. Paid plans only; usage comes out of the prepaid per-GB balance. [Setup guide](https://speedyhub.io/guides/mcp-residential-proxy-claude-cursor)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
