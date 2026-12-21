@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [PrognosX MCP](https://prognosx.com/en/mcp)
+
+- **Offers:** Real-time Polymarket sports market prices, large-bet tracking, wallet records, and a daily 5-AI sports forecast league (Grok, Claude, ChatGPT, DeepSeek, Gemini) across football, NBA, NFL, tennis, UFC, and esports (11 tools).
+- **Access:** No authentication required. Connect directly via Streamable HTTP at `https://prognosx.com/mcp` from Claude, Cursor, ChatGPT, or VS Code. [Setup guide](https://prognosx.com/en/mcp)
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
