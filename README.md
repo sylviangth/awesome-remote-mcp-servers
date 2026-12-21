@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [Skinify](https://skinify.ai/tn/en/order-with-chatgpt/)
+
+- **Offers:** Skincare shopping in Tunisia only: search products with prices in Tunisian dinars, get the total with delivery, and send an order request with a phone number (the shop calls to confirm, cash on delivery)
+- **Access:** Hosted Streamable HTTP endpoint at `https://mcp.skinify.ai/mcp`. No authentication required, free (official MCP Registry: `ai.skinify/shop`)
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
