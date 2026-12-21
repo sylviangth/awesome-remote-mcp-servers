@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [Dryvn Pro](https://dryvn.ca/)
+
+- **Offers:** AI business management software for trades, contractors and small businesses.
+- **Access:** Connect `https://api.dryvn.ca/mcp` over Streamable HTTP and sign in with OAuth. Requires a Dryvn Pro workspace (free trial, then paid).
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
