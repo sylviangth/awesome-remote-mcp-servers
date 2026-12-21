@@ -584,6 +584,11 @@ See MindPal agents use other hosted MCP servers:
 
 ### Marketing & CRM
 
+#### [AI Search Visibility (GEO), PageSpeed & Accessibility Auditor MCP](https://apify.com/sihai-tools/ai-geo-pagespeed-a11y-mcp)
+
+- **Offers:** Audit any public website in one call across AI search visibility (GEO/AEO, GPTBot/ClaudeBot/PerplexityBot `robots.txt` rules, `llms.txt`, JSON-LD Schema), live Google PageSpeed Core Web Vitals, and EU EAA/WCAG 2.1 AA accessibility (`audit_website`, `check_ai_crawlers`, `compare_websites_geo_a11y`).
+- **Access:** Server available at `https://sihai-tools--ai-geo-pagespeed-a11y-mcp.apify.actor/mcp` (Streamable HTTP) with API token authentication (`Authorization: Bearer <YOUR_APIFY_API_TOKEN>`). Published in the Official MCP Registry (`io.github.sihai222520-star/ai-geo-pagespeed-a11y-mcp`). Pay-per-event `$0.004/page`, failures free.
+
 #### [datavessel MCP](https://datavessel.io/mcp)
 
 - **Offers:** Read **and write** access to a full marketing & ecommerce stack — Google Analytics, Search Console, Google & Meta Ads, Shopify, WooCommerce, Shopware, Slack and LinkedIn (100+ tools across 10 connectors). BYOK
