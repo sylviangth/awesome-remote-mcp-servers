@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [BlockWerk](https://blockwerk.tech/connect-ai)
+
+- **Offers:** Block-diagram simulation of dynamic systems and control loops: build a model, run it, and read back PID step responses, Bode and FFT data, parameter optimisation and C++/Rust code export
+- **Access:** Free. Connect to `https://blockwerk-mcp-worker.blockwerk.workers.dev/` (Streamable HTTP), no account or API key; setup per client at https://blockwerk.tech/connect-ai
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
