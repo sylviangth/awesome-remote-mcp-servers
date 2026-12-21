@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Comando1 MCP](https://comando.one/conectar-ia)
+
+- **Offers:** Work with the Comando1 Brazilian ERP from an AI assistant: look up customers, invoices, contracts, bills and cash flow, issue NFS-e, create Pix and boleto charges and record expenses, within the permissions granted at authorization
+- **Access:** Connect to `https://api.comando.one/mcp` (Streamable HTTP) and sign in with OAuth 2.1 in the browser (dynamic client registration, no API key), choosing the company and access profile; local stdio use is also available via `npx -y @comando.one/mcp-server` with an API key. Requires a Comando1 account. Docs: https://comando.one/conectar-ia
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
