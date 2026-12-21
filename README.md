@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Crypto Papi](https://cryptopapi.dev/en/mcp)
+
+- **Offers:** 18 read-only tools for live and historical crypto prices (Bitcoin back to 2011) in 170+ fiat currencies at central-bank reference rates: OHLCV, conversion, portfolio value and capital gains (not tax advice)
+- **Access:** Connect to `https://cryptopapi.dev/mcp` using Streamable HTTP; no account or API key required (small daily allowance per address). A free account gives 30,000 calls a month; paid plans exist for more.
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
