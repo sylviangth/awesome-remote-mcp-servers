@@ -1085,7 +1085,7 @@ See MindPal agents use other hosted MCP servers:
 
 #### [Dryvn Pro](https://dryvn.ca/)
 
-- **Offers:** Check jobs, crew tasks, estimates and invoices for a trades business.
+- **Offers:** AI business management software for trades, contractors and small businesses.
 - **Access:** Connect `https://api.dryvn.ca/mcp` over Streamable HTTP and sign in with OAuth. Requires a Dryvn Pro workspace (free trial, then paid).
 
 ### Media & Content
