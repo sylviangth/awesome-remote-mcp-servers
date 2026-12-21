@@ -169,6 +169,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Runs a containerized GPU job on a rented cloud machine under a hard dollar cap and returns the files it writes, with their SHA-256 hashes. Seven tools: a free estimate (expected price, time limit, whether prepaid credit covers it), submit, status, results, job list, dataset measurement and cancel
 - **Access:** Streamable HTTP endpoint at `https://symbioza.dev/mcp`. OAuth 2.1 sign-in in the browser (dynamic client registration, no API key). Estimates are free; running a job spends prepaid credit, never more than the job's budget. Pricing: https://symbioza.dev/pricing. Docs: https://symbioza.dev/agent
 
+#### [Badsky MCP](https://badsky.net/mcp)
+
+- **Offers:** Hosting price comparison data: VPS plans by CPU, RAM, storage, country and price across many providers, VPS benchmarks and performance per dollar, recent price drops, live domain availability, registrar prices by TLD with multi-year totals, promo codes, plus object storage, LLM API, VPN and proxy prices. Ten read-only tools
+- **Access:** Server available at `https://badsky.net/api/mcp` (Streamable HTTP). Free, no account, key or sign-in. Listed in the Official MCP Registry as `net.badsky/hosting-prices`. [Setup guide](https://badsky.net/mcp)
+
 ### Databases & Storage
 
 #### [Egnyte MCP](https://developers.egnyte.com/docs/Remote_MCP_Server)
