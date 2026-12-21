@@ -186,6 +186,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read and write Rowflare bases (open-source Airtable alternative): describe bases, query, create, update and delete records, aggregate values, and manage tables, fields, views, automations and dashboards
 - **Access:** Free plan available. Create a personal access token in Rowflare Settings, then connect to `https://app.rowflare.com/mcp` (Streamable HTTP) with header `Authorization: Bearer <token>`. Self-hosted instances serve the same endpoint at `https://<your-instance>/mcp`.
 
+#### [Backify MCP](https://backify.app/docs/mcp)
+
+- **Offers:** Monitor and manage Backify backups for databases, apps, files, email and cloud storage: backup status, executions and logs, versions and restore tests; with higher access levels, run, pause or resume backups, and create, edit, restore or delete backups (destructive actions require explicit confirmation)
+- **Access:** Connect to `https://srv.backify.app/mcp` (Streamable HTTP) and sign in with OAuth 2.1 in the browser, choosing the workspace and access level (read-only, operate or full); clients without browser login can send an API key as `Authorization: Bearer <key>`. Requires a Backify account. Docs: https://backify.app/docs/mcp
+
 ### Data & Analytics
 
 #### [fmcg.network](https://fmcg.network)
