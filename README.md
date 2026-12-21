@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [Plauz](https://plauz.app/en/help/claude-chatgpt)
+
+- **Offers:** Prepares live polls, quizzes, word clouds and Q&A for classes and talks. Creates and duplicates rooms, edits activities, searches previous questions and reads aggregated results. It does not launch, close or moderate live activities.
+- **Access:** Connect to `https://plauz.app/api/mcp` with OAuth sign-in. A Plauz account is required; connecting does not ask for a payment method.
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
