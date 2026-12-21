@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [SODAX MCP](https://docs.sodax.com/sodax-mcp)
+
+- **Offers:** SODAX data and docs for agents building with SODAX: supported networks, tradable tokens, money market assets, intent and volume lookups, SDK docs search and a solver quote tool. With an API key it also quotes and tracks cross-network swaps that the user's own wallet signs.
+- **Access:** Connect to `https://mcp.sodax.com/mcp` via Streamable HTTP; no authentication for the data and docs tools. A free API key from https://portal.sodax.com, sent as an `x-api-key` header, adds the swap tools.
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
