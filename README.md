@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Moon Catcher Wire](https://www.mooncatcherwire.com/agents/)
+
+- **Offers:** Free, read-only remote MCP server for crypto news: current board with top stories ranked by AI market-impact score, stories filtered by ticker or topic, search, topic list, AI market digest and Bitcoin signals
+- **Access:** Connect to `https://mooncatcherwire.com/mcp` via Streamable HTTP. No authentication, API key or account required. Docs: https://www.mooncatcherwire.com/agents/
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
