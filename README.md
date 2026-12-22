@@ -582,6 +582,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 18 tools to list, search, add, edit and practise words in the user's own Lexpad vocabulary notebook; quiz answers given in chat are recorded as practice and move each word's review schedule. Free on every Lexpad plan within fair-use limits
 - **Access:** Add `https://api.lexpad.app/mcp` as a custom connector in ChatGPT or Claude (or `claude mcp add --transport http lexpad https://api.lexpad.app/mcp`) and approve on a Lexpad page (OAuth 2.1 with PKCE); needs a free Lexpad account
 
+#### [Family Trees](https://familytreesapp.com/ai-genealogy/)
+
+- **Offers:** Research your own family tree: read it, find ancestors with missing parents, and propose people, facts, transcribed and translated records, and family history chapters, each with its source. Nothing changes the tree until the user accepts it. Living people are limited to name, gender and relationships
+- **Access:** Add `https://familytreesapp.com/mcp` to your MCP client and sign in (OAuth 2.1 with PKCE and dynamic registration), then pick one tree; needs a free Family Trees account. [Setup by app](https://familytreesapp.com/ai-genealogy/); [docs repo](https://github.com/williamhsu/familytrees-mcp)
+
 ### Marketing & CRM
 
 #### [datavessel MCP](https://datavessel.io/mcp)
