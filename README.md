@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [BirchSeek](https://birchseek.com)
+
+- **Offers:** SEO articles from the queries where a site ranks 11 to 30 in Search Console. It reads the pages that rank today, checks each factual claim against a page it fetched, and waits for approval at the topic, brief, draft and publish gates. It publishes to your own site: a GitHub pull request, WordPress, Ghost, Webflow, Shopify and other CMSs
+- **Access:** Server available at `https://api.birchseek.com/v1/mcp` (Streamable HTTP, or `/v1/mcp/sse` for HTTP with SSE) with OAuth sign-in, or a scoped API token in the `Authorization` header. Paid plans from $79 a month, no trial. [Setup guide](https://birchseek.com/docs/mcp/)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
