@@ -1311,8 +1311,8 @@ See MindPal agents use other hosted MCP servers:
 
 #### [Tapetide Indian Stock Market MCP](https://tapetide.com/mcp)
 
-- **Offers:** Research data on about 8,000 NSE and BSE listed Indian stocks: quotes, quarterly and annual financials, a 326-ratio screener, technical indicators, FII/DII flows, end-of-day index option chains with IV, filings and IPOs (48 tools, 55 including aliases)
-- **Access:** Remote MCP server at `https://mcp.tapetide.com/mcp` (Streamable HTTP). Sign in with Google (OAuth) or send a personal token from https://tapetide.com/settings/tokens as a Bearer header. Free plan: 50 tool calls a day; paid plans raise the limit (https://tapetide.com/pricing)
+- **Offers:** Research data on about 8,000 NSE and BSE listed Indian stocks: quotes, quarterly and annual financials, a 346-ratio screener, technical indicators, FII/DII flows, end-of-day index option chains with IV, mutual funds, filings and IPOs
+- **Access:** Remote MCP server at `https://mcp.tapetide.com/mcp` (Streamable HTTP). Sign in with Google (OAuth) or send a personal token from https://tapetide.com/settings/tokens as a Bearer header. Free for the first 7 days: 100 tool calls a day; after that, a paid plan (https://tapetide.com/pricing)
 
 #### [Pitbi](https://pitbi.app)
 
@@ -1363,6 +1363,11 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
+
+#### [Tapetide Backtesting](https://tapetide.com/backtest#mcp)
+
+- **Offers:** Backtests of Indian options, futures and stock strategies on past NSE and BSE data: straddles, strangles, iron condors, futures and stock rules on daily or 1-minute bars, with net profit or loss, drawdown and every trade after fees
+- **Access:** Remote MCP server at `https://backtest-mcp.tapetide.com/mcp` (Streamable HTTP). Sign in with Google (OAuth). Listing the tools is free; running a backtest needs a paid plan (https://tapetide.com/pricing)
 
 ### Gaming & Entertainment
 
