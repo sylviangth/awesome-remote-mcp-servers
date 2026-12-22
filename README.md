@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [SkipCalls](https://skipcalls.com/for-agents)
+
+- **Offers:** Manage an AI phone receptionist for a small business: read calls and transcripts, look up contacts, edit greetings and business facts, send texts, and schedule one-time outbound calls
+- **Access:** Connect any MCP client to `https://be.skipcalls.com/mcp` (Streamable HTTP) and sign in with OAuth 2.1. A SkipCalls account is required; running a receptionist needs a paid plan or trial.
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
