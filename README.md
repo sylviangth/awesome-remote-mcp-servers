@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [QuickAds](https://www.quickads.ai/mcp)
+
+- **Offers:** Ad research on ads that already ran on Meta, TikTok, YouTube, Google, LinkedIn, Instagram and Pinterest: search by brand or keyword, a brand's ad mix, its competitors, similar ads, and any ad's breakdown and video transcript. The full server can also make image and video ads
+- **Access:** Streamable HTTP at `https://api.brandbooster.ai/mcp-quickads` (research only: `https://api.brandbooster.ai/mcp-discover`) with OAuth 2.1 sign-in, no API key. Research is free with a QuickAds account; creating ads uses paid plan credits. Setup per client: https://github.com/quickads-ai/quickads-mcp
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
