@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Firmowid](https://firmowid.pl)
+
+- **Offers:** Back office for small companies in Poland: issue and read invoices in KSeF (the Polish national e-invoicing system), match bank transfers to invoices, log work time and request leave
+- **Access:** Connect to `https://firmowid.pl/mcp` (Streamable HTTP) and sign in with OAuth. Requires a Firmowid account; works on the free plan. Docs (in Polish): https://firmowid.pl/pomoc/narzedzia-mcp
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
