@@ -375,6 +375,11 @@ See MindPal agents use other hosted MCP servers:
 
 ### Developer Tools
 
+#### [Clayton Cybersecurity MCP](https://claytoncyber.com/agents.md)
+
+- **Offers:** 64 free, zero-auth, stateless security, DevSecOps, SecOps, OSINT, privacy, compliance, and FinOps tools (Terraform HCL, Kubernetes, Dockerfile, GitHub Actions, IAM, OpenAPI 3.1, JSON Schema diff, SBOM/dependencies, DNS zone takeover, prompt-injection & MCP tool-poisoning scanners, secrets/PII detection, SQL safety linter, BEC/DMARC triage, RIPEstat BGP/RPKI & Shodan InternetDB passive OSINT, and Cloud/AI FinOps TCO) plus focused vertical endpoints (`/mcp/devsecops`, `/mcp/secops`, `/mcp/osint`, `/mcp/privacy`)
+- **Access:** Free, remote, zero-authentication Streamable HTTP service. Server URL: `https://claytoncyber.com/mcp` (or focused vertical URLs like `https://claytoncyber.com/mcp/devsecops`). Official MCP Registry: `io.github.claytoncybersecurity/claytoncyber-mcp`. [Connection guide](https://claytoncyber.com/agents.md)
+
 #### [Linear MCP](https://linear.app/docs/mcp)
 
 - **Offers:** Access to Linear's project management tools for product development and engineering workflows
