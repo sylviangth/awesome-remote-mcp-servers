@@ -1222,7 +1222,7 @@ See MindPal agents use other hosted MCP servers:
 
 #### [Panawe](https://panawe.com/en/mcp)
 
-- **Offers:** Search, read and summarize your Panawe transcripts and meeting notes (speakers and timestamps), get key points and action items, translate, export TXT/SRT/VTT/Markdown/JSON, and start transcriptions from public links
+- **Offers:** Search, read and summarize your Panawe transcripts and meeting notes (speakers and timestamps), get key points and action items, translate, export TXT/SRT/VTT/Markdown/JSON, and start transcriptions from direct links to audio or video files
 - **Access:** Add `https://api.panawe.com/mcp` as a remote MCP server (Streamable HTTP, OAuth 2.1 with PKCE and dynamic client registration; no API key). Free plan available; Pro US$5/month. Also in the official MCP Registry as `com.panawe/panawe`
 
 ### Payments & Commerce
