@@ -1363,6 +1363,12 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
+#### [Giddh](https://giddh.com/)
+
+- **Offers:** Cloud-based accounting and financial management for invoicing, GST compliance, inventory, banking, expenses and financial reporting; the MCP server provides documentation search and authenticated Giddh API calls for accounting, invoicing, GST, inventory and reports
+- **Access:** Add `https://mcp.giddh.com/mcp` (Streamable HTTP) to your MCP client and sign in with your Giddh account (OAuth 2.1 with PKCE)
+
+
 
 ### Gaming & Entertainment
 
