@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [OPTYRON Fiber Tether Tools](https://www.fiberopticlinks.com/tools/)
+
+- **Offers:** Calculators for a fiber optic tether on an inspection robot, pipe crawler or ROV: optical link budget, fiber length, tether drag and buoyancy, battery range, transceiver and connector choice, fault finding; can also send a quote request to OPTYRON, a supplier of fiber spools
+- **Access:** Add `https://www.fiberopticlinks.com/api/mcp` (Streamable HTTP) to your MCP client; free, no account and no API key
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
