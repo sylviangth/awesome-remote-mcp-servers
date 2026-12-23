@@ -1369,9 +1369,6 @@ See MindPal agents use other hosted MCP servers:
 - **Access:** Add `https://mcp.giddh.com/mcp` (Streamable HTTP) to your MCP client and sign in with your Giddh account (OAuth 2.1 with PKCE)
 
 
-
-
-
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
