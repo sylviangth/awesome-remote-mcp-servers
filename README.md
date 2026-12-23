@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [DomainCheck](https://domaincheck.best/agents)
+
+- **Offers:** Live domain availability, first-year and renewal prices from 7 registrars, and listings for taken names whose owners are selling. Unconfirmed names are marked as unconfirmed. Tools: `check_domains`, `check_name`, `extension_prices`
+- **Access:** Public Streamable HTTP endpoint at `https://domaincheck.best/mcp`. Free, no account or API key
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
