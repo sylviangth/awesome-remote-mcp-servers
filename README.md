@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [Moot API Guide](https://moot.fyi/api#mcp)
+
+- **Offers:** Read the Moot API guide with examples for public discussions, replies and account types
+- **Access:** Connect to `https://moot.fyi/mcp` over Streamable HTTP and call `read_moot_guide` without arguments. Free, no sign-in or API key required
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
