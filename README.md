@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [RedCopilot](https://redcopilot.certifiedkarma.com/reddit-mcp/)
+
+- **Offers:** Read-only live Reddit data for marketing research: trending posts in any subreddit, keyword search of recent posts and comments, subreddit activity and busiest hours, subreddit discovery by topic, and public user history. Seven tools (`trending_posts`, `search_threads`, `subreddit_activity`, `find_subreddits`, `user_history`, `subreddit_rules`, `account_status`); nothing is posted to Reddit
+- **Access:** Server available at `https://api.certifiedkarma.com/mcp` (Streamable HTTP) with OAuth 2.1. Sign up at [redcopilot.certifiedkarma.com](https://redcopilot.certifiedkarma.com/). Free web chat plan; MCP tool calls need a paid plan
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
