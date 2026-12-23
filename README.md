@@ -532,7 +532,7 @@ See MindPal agents use other hosted MCP servers:
 
 #### [ZeroLog Infrastructure Reference MCP](https://infrastructure-reference.zerolog.ch/api-docs)
 
-- **Offers:** Read-only SNMP OID lookups, MIB search, hardware error-code decoding, vendor hardware event search, and batch lookups across 5 MCP tools
+- **Offers:** Read-only SNMP OID lookups, MIB search, Dell iDRAC event code lookup, and batch lookups across 5 MCP tools
 - **Access:** Free, no-account Streamable HTTP endpoint at `https://infrastructure-reference.zerolog.ch/mcp` (no auth required)
 
 ### Knowledge & Memory
