@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Plainprobe URL to Markdown](https://apify.com/plainprobe/url-to-markdown)
+
+- **Offers:** Converts lists of public web pages and online PDF, Word, PowerPoint and Excel files to Markdown, with title, author, date and token count. Pages behind a login or bot check are not read
+- **Access:** Connect to `https://mcp.apify.com/?tools=plainprobe/url-to-markdown` over Streamable HTTP and sign in with an Apify account (OAuth), or send an Apify API token as a Bearer header. Paid: about $1 per 1,000 pages, failed pages are not charged
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
