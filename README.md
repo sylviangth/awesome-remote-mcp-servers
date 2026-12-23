@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [3Dstudio.co AI Render](https://3dstudio.co/tools/ai-render/)
+
+- **Offers:** Turn a 3D model screenshot, sketch or floor plan into a photoreal architectural render, then change materials, relight, restage rooms, extend or upscale finished renders and list past renders. 11 free renders with no card, then paid plans.
+- **Access:** Streamable HTTP endpoint `https://app.3dstudio.co/api/mcp/auth` with OAuth 2.1 sign-in to a 3Dstudio.co account (dynamic client registration, no API key). Setup guide: https://3dstudio.co/tools/ai-render/build-with-ai/ . Also in the official MCP Registry as `co.3dstudio.app/ai-render`
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
