@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [Fable](https://thefableapp.com)
+
+- **Offers:** Quote the token cost of an illustrated, narrated story, create the book and check its progress until a private reading link is ready.
+- **Access:** Connect to `https://engine-api.thefableapp.com/mcp` over Streamable HTTP with a [Fable agent token](https://thefableapp.com/blog/connect-your-ai-agent-to-fable-mcp). A Fable account is required. Quotes are free and story creation spends Fable tokens.
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
