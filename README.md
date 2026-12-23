@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [xswap.to](https://xswap.to/developers/)
+
+- **Offers:** Cross-chain crypto swaps. Search coins and networks, get a floating-rate quote, create a swap with a one-time deposit address, track the order, and make payment links.
+- **Access:** Connect to `https://xswap.to/mcp` via Streamable HTTP. No KYC, account or API key needed to connect. Docs: https://xswap.to/developers/. Repo: https://github.com/sagteam-dev/xswap
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
