@@ -1370,6 +1370,8 @@ See MindPal agents use other hosted MCP servers:
 
 
 
+
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
