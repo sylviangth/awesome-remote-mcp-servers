@@ -1090,6 +1090,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Publish HTML built in chat as a private, view-tracked link, update it, list pages, read view stats, and read and answer comments
 - **Access:** Server available at `https://app.pagelive.io/api/mcp` with OAuth authentication; a free account works, paid plans from $15/mo
 
+#### [Tagshop AI MCP](https://tagshop.ai/ai-mcp)
+
+- **Offers:** Generate and edit images, create text-to-video and image-to-video clips, voiceovers, voice clones and talking avatar videos (360+ avatars) from chat, using 27+ image and video models, with a credit estimate before each generation
+- **Access:** Server available at `https://tagshop.ai/mcp` with OAuth authentication; free credits on signup, paid plans for more
+
 #### [AppScreen](https://appscreen.pro)
 
 - **Offers:** Designs App Store and Google Play screenshots in the AppScreen browser editor: slides, iPhone/iPad/Android frames, captions, backgrounds, the app's own screenshots, PNG export at store sizes, saved projects and share links
