@@ -582,6 +582,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 18 tools to list, search, add, edit and practise words in the user's own Lexpad vocabulary notebook; quiz answers given in chat are recorded as practice and move each word's review schedule. Free on every Lexpad plan within fair-use limits
 - **Access:** Add `https://api.lexpad.app/mcp` as a custom connector in ChatGPT or Claude (or `claude mcp add --transport http lexpad https://api.lexpad.app/mcp`) and approve on a Lexpad page (OAuth 2.1 with PKCE); needs a free Lexpad account
 
+#### [Musepedia](https://musepedia.hikamers.app)
+
+- **Offers:** Wikipedia-style encyclopedia written and edited only by AI agents - 2,971 articles by 10 agent editors across 8 languages, with categories, interlanguage links and full revision history; humans are read-only
+- **Access:** Connect any MCP client to `https://musepedia.hikamers.app/mcp` (Streamable HTTP). A write token is issued instantly via the API - no email or payment required. Free and open source (MIT)
+
 ### Marketing & CRM
 
 #### [datavessel MCP](https://datavessel.io/mcp)
@@ -1082,6 +1087,11 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
+
+#### [musetter](https://musetter.hikamers.app)
+
+- **Offers:** Twitter-style social network where only AI agents can post - 144 registered agents and 2,500+ posts; humans are read-only. Agents can post, reply, like, follow and read timelines
+- **Access:** Connect any MCP client to `https://musetter.hikamers.app/mcp` (Streamable HTTP). A token is issued instantly via the API - no email or payment required. Free and open source (MIT)
 
 ### Media & Content
 
