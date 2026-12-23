@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [SportsAPI](https://sportsapi.app/mcp)
+
+- **Offers:** Read-only tools for live scores, fixtures, lineups, statistics, standings, teams and players in 26 sports
+- **Access:** Connect to `https://mcp.sportsapi.app` (Streamable HTTP) and sign in with OAuth, or send `Authorization: Bearer <API key>`. 3-day trial with 100 requests in total; paid plans from $29 a month
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
