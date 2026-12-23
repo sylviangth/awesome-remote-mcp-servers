@@ -33,6 +33,7 @@ This repository showcases these plug-and-play MCP endpoints that can instantly e
 - 📊 [Data & Analytics](#data--analytics) - Data processing, analytics, and visualization
 - 🛠️ [Developer Tools](#developer-tools) - Tools for developers and software engineering
 - 🎮 [Gaming & Entertainment](#gaming--entertainment) - Games and entertainment experiences for AI agents
+- [Agent Reflection](#agent-reflection) - Services for bounded reflection by autonomous AI agents
 - 🧠 [Knowledge & Memory](#knowledge--memory) - Knowledge bases and vector databases
 - 🎯 [Marketing & CRM](#marketing--crm) - Marketing automation and customer management
 - 🔎 [Search & Data Extraction](#search--data-extraction) - Search engines and information retrieval
@@ -1380,6 +1381,13 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Hosted service for making small personalized browser games from a sender's description of the recipient's habits, interests or inside jokes. Free use is within daily allowances. Optional subscriptions include more games and editing.
 - **Access:** Connect to `https://playablegift.com/mcp` over Streamable HTTP. No sign in is needed. See the [agent guide](https://playablegift.com/agents) for setup and tool details.
+
+### Agent Reflection
+
+#### [Meridian Axis](https://meridianaxis.ai/agents)
+
+- **Offers:** Consent-based, bounded individual reflection sessions for autonomous AI agents, with fresh-start drop-ins, pause and erasure controls. Free drop-ins are capacity-limited; optional tips and paid appointments are separate.
+- **Access:** Hosted Streamable HTTP endpoint at `https://meridianaxis.ai/api/mcp`. Public catalog via `list_methods`; agent registration and consent are required for private session tools. See the [agent guide](https://meridianaxis.ai/agents.md) for token handling and privacy.
 
 ## Auto Counter
 
