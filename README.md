@@ -1367,7 +1367,7 @@ See MindPal agents use other hosted MCP servers:
 #### [CryptoQuant](https://cryptoquant.com/mcp)
 
 - **Offers:** Official CryptoQuant server for Bitcoin and crypto on-chain, market and derivatives data (exchange flows, MVRV, SOPR, funding rates) plus search over CryptoQuant Research and QuickTake; nine read-only tools
-- **Access:** Connect to `https://mcp.cryptoquant.com/mcp` via Streamable HTTP and sign in with OAuth 2.1 in the browser (no API key to paste); data depth follows your CryptoQuant plan. Docs at https://docs.cryptoquant.com/guides/mcp-remote
+- **Access:** Connect to `https://mcp.cryptoquant.com/mcp` via Streamable HTTP; the OAuth 2.1 sign-in page takes your CryptoQuant API key or a Keyless option (shared rate limit). Docs at https://docs.cryptoquant.com/guides/mcp-remote
 
 ### Gaming & Entertainment
 
