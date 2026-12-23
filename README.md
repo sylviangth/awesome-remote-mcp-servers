@@ -582,6 +582,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 18 tools to list, search, add, edit and practise words in the user's own Lexpad vocabulary notebook; quiz answers given in chat are recorded as practice and move each word's review schedule. Free on every Lexpad plan within fair-use limits
 - **Access:** Add `https://api.lexpad.app/mcp` as a custom connector in ChatGPT or Claude (or `claude mcp add --transport http lexpad https://api.lexpad.app/mcp`) and approve on a Lexpad page (OAuth 2.1 with PKCE); needs a free Lexpad account
 
+#### [Nest](https://nest.scales.baby/docs/)
+
+- **Offers:** Personal organizer for weekly goals, tasks, focus sessions, promises and notes about people. Tools show the day and week, search and update tasks, run a focus session and suggest introductions. It cannot send messages. With optional encryption on, an AI sees only the goals and tasks shared with it
+- **Access:** Create a Nest account, add `https://nest.scales.baby/mcp` as a custom connector (Streamable HTTP), then sign in and approve (OAuth 2.1 with PKCE, read-only option). Free during the beta
+
 ### Marketing & CRM
 
 #### [datavessel MCP](https://datavessel.io/mcp)
