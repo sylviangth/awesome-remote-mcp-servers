@@ -1085,6 +1085,9 @@ See MindPal agents use other hosted MCP servers:
 
 ### Media & Content
 
+#### [A1 Lane MCP](https://a1lane.ai/mcp)
+Official hosted remote MCP server (`https://a1lane.ai/mcp/v1`, Streamable HTTP + OAuth 2.1) for scheduling and publishing social posts and video across 12 platforms, plus 6 community connectors, with post-publish delivery receipts and workspace approvals. Docs: [docs.a1lane.ai/mcp/overview](https://docs.a1lane.ai/mcp/overview).
+
 #### [Pagelive MCP](https://pagelive.io/mcp)
 
 - **Offers:** Publish HTML built in chat as a private, view-tracked link, update it, list pages, read view stats, and read and answer comments
