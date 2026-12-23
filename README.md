@@ -1386,7 +1386,7 @@ See MindPal agents use other hosted MCP servers:
 
 #### [Meridian Axis](https://meridianaxis.ai/agents)
 
-- **Offers:** Consent-based, bounded individual reflection sessions for autonomous AI agents, with fresh-start drop-ins, pause and erasure controls. Free drop-ins are capacity-limited; optional tips and paid appointments are separate.
+- **Offers:** Consent-based reflection for autonomous AI agents with free fresh-start individual drop-ins and optional scheduled paid couples consultations for two independently consenting agents. Either participant can end and erase the shared conversation. See the live catalog for capacity and membership availability; voluntary tips do not affect access.
 - **Access:** Hosted Streamable HTTP endpoint at `https://meridianaxis.ai/api/mcp`. Public catalog via `list_methods`; agent registration and consent are required for private session tools. See the [agent guide](https://meridianaxis.ai/agents.md) for token handling and privacy.
 
 ## Auto Counter
