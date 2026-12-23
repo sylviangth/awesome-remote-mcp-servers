@@ -1282,6 +1282,10 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [Oversia](https://oversia.ai)
+- **Offers:** Human approval step for AI agents: the agent asks before a payment, sign-up, renewal or contract, and waits when it is over the user's limits or rules. Free plan (3 held asks), then paid
+- **Access:** Add `https://oversia.ai/mcp` as a custom connector, sign in and press Allow (OAuth). Free EU AI Act tools without an account at `https://oversia.ai/mcp/free`
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
