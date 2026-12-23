@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [PatientPrices NYC Healthcare MCP](https://patientprices.com/mcp-docs)
+
+- **Offers:** Live 2026 New York City healthcare price transparency and medical bill auditing across 138,621 verified NYC providers, 8 major insurers, and all 48 NYC hospitals (12.86M+ federal CMS MRF & TiC negotiated rates; 4 tools: `estimate_nyc_care_cost`, `check_nyc_medical_bill_cpt`, `list_nyc_insurance_plans`, `search_nyc_providers`)
+- **Access:** Public Streamable HTTP endpoint at `https://patientprices.com/mcp`, free and no authentication required (also listed in the official MCP Registry as `com.patientprices/nyc-healthcare-hospital-medical-bill-prices` and open dataset + Rust CLI at https://github.com/apenugon/nyc-healthcare-prices-2026)
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
