@@ -376,7 +376,7 @@ See MindPal agents use other hosted MCP servers:
 #### [The Jobs API](https://thejobsapi.com/docs/mcp)
 
 - **Offers:** Search employer job postings in the US, Canada, the UK, Australia and Germany, get a posting by ID and check job counts.
-- **Access:** Connect to `https://api.thejobsapi.com/mcp` over HTTP with your API key as a bearer token. [Paid plans](https://thejobsapi.com/pricing) with a 14-day free trial.
+- **Access:** Connect to `https://api.thejobsapi.com/mcp` over HTTP with your API key as a bearer token. Free 14-day trial, then a [subscription](https://thejobsapi.com/pricing).
 
 ### Developer Tools
 
