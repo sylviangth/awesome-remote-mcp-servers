@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [2dto3D](https://2dto3d.app/docs/mcp)
+
+- **Offers:** Create a 3D model (GLB) from 1 to 4 photos of a real product, host GLB files with a web viewer, AR link and embed code, show a model in the chat, and export to GLTF, FBX, OBJ, USDZ, STL and 3MF
+- **Access:** Streamable HTTP endpoint at `https://mcp.2dto3d.app/mcp` with OAuth sign-in. Hosting is free for up to 10 models; creating a model from photos costs 10 credits (about $2)
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
