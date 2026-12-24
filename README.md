@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [The Jobs API](https://thejobsapi.com/docs/mcp)
+
+- **Offers:** Search employer job postings in the US, Canada, the UK, Australia and Germany, get a posting by ID and check job counts.
+- **Access:** Connect to `https://api.thejobsapi.com/mcp` over HTTP with your API key as a bearer token. [Paid plans](https://thejobsapi.com/pricing) with a 14-day free trial.
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
