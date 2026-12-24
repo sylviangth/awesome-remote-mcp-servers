@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [ExhibitView Legaltech Intelligence](https://mcp.exhibitview.net/)
+
+- **Offers:** Read-only search of 2026 legaltech funding rounds and acquisitions (223 records) and upcoming legal and legaltech conferences (113 events through 2027), with a source link on every record
+- **Access:** Free public endpoint at `https://mcp.exhibitview.net/public/mcp` (Streamable HTTP); no account or API key required. Setup guides at https://mcp.exhibitview.net/
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
