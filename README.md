@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [ScreenshotRex](https://screenshotrex.com/)
+
+- **Offers:** Capture website screenshots and scrolling video, list captured files and retrieve capture results.
+- **Access:** Connect to `https://screenshotrex.com/mcp` via Streamable HTTP and OAuth. See the [MCP setup guide](https://screenshotrex.com/product/mcp-guide). Public signup includes 100 free trial requests; paid plans thereafter. Listed in the official MCP Registry as `com.screenshotrex/screenshotrex`.
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
