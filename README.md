@@ -188,6 +188,11 @@ See MindPal agents use other hosted MCP servers:
 
 ### Data & Analytics
 
+#### [Magent](https://magentlab.com/docs/mcp)
+
+- **Offers:** 844 clinical tools for AI agents: 842 cited clinical calculators plus ICD-10-CM, RxNorm, and LOINC code lookup. Not a medical device. Not a diagnosis or dosing recommendation.
+- **Access:** Connect via Streamable HTTP at `https://api.magentlab.com/mcp` or stdio client `npx -y @magentlab/mcp`, paid per call ($0.005 USDC on Base via x402)
+
 #### [fmcg.network](https://fmcg.network)
 
 - **Offers:** EU regulatory screening for consumer goods: allergen labelling, food additives and E numbers, health claims, nutrition declaration, date marking, cosmetics INCI and detergent labelling, plus supplier discovery
