@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [CodeTrendy](https://codetrendy.com/mcp)
+
+- **Offers:** Read-only search over a directory of startups, SaaS, AI and developer tools: listing search, full listing profiles, alternatives, category browsing, trending and Site of the Day (seven tools). Paid listings rank first in results
+- **Access:** Free Streamable HTTP endpoint at `https://codetrendy.com/api/mcp`; no account or API key required. Setup at [codetrendy.com/mcp](https://codetrendy.com/mcp)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
