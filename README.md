@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Research Agent by Nova (CIVAI)](https://nova.civai.co/agent/research-agent)
+
+- **Offers:** Multi-step web research on a question, turned into a written report with sources
+- **Access:** Connect to `https://nova.civai.co/mcp/agents/research-agent` (Streamable HTTP). Listing the tools needs no account; running them needs a paid Nova account, through OAuth sign-in or an API key from [nova.civai.co/api-keys](https://nova.civai.co/api-keys)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
