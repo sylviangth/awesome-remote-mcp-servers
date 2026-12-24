@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [RefinKit](https://www.refinkit.com/en)
+
+- **Offers:** 59 deterministic refining and petrochemical engineering calculations across 7 disciplines, backed by 70+ cited standards and published methods (API, ASTM, ASME, IEC, ISO), with explicit units and visible formulas.
+- **Access:** Hosted endpoint at `https://www.refinkit.com/api/mcp` (Streamable HTTP) with browser OAuth 2.1; no API key required. Free tier supports connecting and inspecting schemas; Pro ($19/mo) unlocks tool execution. Docs at https://www.refinkit.com/en/mcp
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
