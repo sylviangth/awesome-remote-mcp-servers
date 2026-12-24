@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [Tenderline.uk UK Public Procurement](https://tenderline.uk/ai-assistant)
+
+- **Offers:** Read-only UK public procurement intelligence over official Find a Tender and Contracts Finder OCDS records (search live tenders, inspect notices, profile contracting authorities and winning suppliers, look up CPV codes, and review lot-level competition and recent awards)
+- **Access:** Hosted Streamable HTTP endpoint at `https://mcp.tenderline.uk/mcp` using OAuth 2.1 with PKCE S256, DCR and CIMD (listed in Official MCP Registry as `uk.tenderline/supplier-mcp`; public client & skills repo at https://github.com/vividanalyticsuk/tenderline-ai-integrations)
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
