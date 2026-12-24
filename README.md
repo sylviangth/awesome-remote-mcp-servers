@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [CarsXE MCP](https://www.carsxe.com)
+
+- **Offers:** Vehicle data for AI agents: VIN decode and specs, international VIN decode, license plate decode, market value, vehicle history, recalls, vehicle images, and OBD-II code decoding
+- **Access:** Hosted Streamable HTTP endpoint at `https://mcp.carsxe.com/mcp?source=awesome_hosted_mcp`; sign in with OAuth 2.1 (Authorization Code + PKCE), or use a CarsXE API key (`X-API-Key` header, Bearer token, or `?key=`)
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
