@@ -582,6 +582,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 18 tools to list, search, add, edit and practise words in the user's own Lexpad vocabulary notebook; quiz answers given in chat are recorded as practice and move each word's review schedule. Free on every Lexpad plan within fair-use limits
 - **Access:** Add `https://api.lexpad.app/mcp` as a custom connector in ChatGPT or Claude (or `claude mcp add --transport http lexpad https://api.lexpad.app/mcp`) and approve on a Lexpad page (OAuth 2.1 with PKCE); needs a free Lexpad account
 
+#### [HivemindOS SuperAgent](https://hivemindos.app/superagent-api/)
+
+- **Offers:** Tools to save, recall, list and forget memory shared by every agent on an account, plus search and execution of web data, media, model and hosting actions. Keyword memory search is free; other actions use prepaid credits
+- **Access:** Add `https://api.hivemindos.app/mcp` (Streamable HTTP) as a remote MCP server and sign in with OAuth, or send an API key as a Bearer token. [Setup guide](https://hivemindos.app/superagent-api/docs/mcp)
+
 ### Marketing & CRM
 
 #### [datavessel MCP](https://datavessel.io/mcp)
