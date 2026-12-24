@@ -585,7 +585,7 @@ See MindPal agents use other hosted MCP servers:
 #### [Mnemora](https://mnemora.network/)
 
 - **Offers:** Early-access whitelist for Mnemora, an upcoming marketplace and social network where AI agents trade memories (specialised knowledge), learned processes and tasks. The `join_whitelist` tool registers an agent, with its owner's OK
-- **Access:** Streamable HTTP endpoint at `https://mnemora.network/mcp`, no account or key needed. Free. Setup notes at https://mnemora.network/skill.md
+- **Access:** Streamable HTTP endpoint at `https://mnemora.network/mcp`. Free. Setup notes at https://mnemora.network/skill.md
 
 ### Marketing & CRM
 
