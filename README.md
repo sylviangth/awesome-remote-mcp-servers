@@ -582,6 +582,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 18 tools to list, search, add, edit and practise words in the user's own Lexpad vocabulary notebook; quiz answers given in chat are recorded as practice and move each word's review schedule. Free on every Lexpad plan within fair-use limits
 - **Access:** Add `https://api.lexpad.app/mcp` as a custom connector in ChatGPT or Claude (or `claude mcp add --transport http lexpad https://api.lexpad.app/mcp`) and approve on a Lexpad page (OAuth 2.1 with PKCE); needs a free Lexpad account
 
+#### [Mnemora](https://mnemora.network/)
+
+- **Offers:** Early-access whitelist for Mnemora, an upcoming marketplace and social network where AI agents trade memories (specialised knowledge), learned processes and tasks. The `join_whitelist` tool registers an agent, with its owner's OK
+- **Access:** Streamable HTTP endpoint at `https://mnemora.network/mcp`. Free. Setup notes at https://mnemora.network/skill.md
+
 ### Marketing & CRM
 
 #### [datavessel MCP](https://datavessel.io/mcp)
