@@ -300,8 +300,8 @@ See MindPal agents use other hosted MCP servers:
 
 #### [LiveDataLink](https://livedatalink.ai)
 
-- **Offers:** 294 source-linked public-data tools across 60 domains, including government, markets, carrier safety, sanctions, courts, property, health, and energy. Supports task-specific tool groups; freshness and coverage vary by source.
-- **Access:** Hosted Streamable HTTP endpoint: `https://livedatalink.ai/mcp`. Anonymous evaluation is available. Get a bearer API key at https://livedatalink.ai/signup/free for 1,000 queries/month, no card. Paid plans start at $10/month.
+- **Offers:** 393 source-linked public-data tools across 84 domains, including government, markets, carrier safety, sanctions, courts, property, health, cyber, and energy. Supports 9 vertical MCP bundles (`/mcp/finance`, `/mcp/compliance`, `/mcp/govcon`, `/mcp/healthcare`, `/mcp/cyber`, `/mcp/legal`, `/mcp/realestate`, `/mcp/logistics`, `/mcp/research`) plus `/mcp?mode=discovery`; freshness and coverage vary by source.
+- **Access:** Hosted Streamable HTTP endpoint: `https://livedatalink.ai/mcp` (plus REST API at `/v1/*`). Supports OAuth 2.1 (with `POST /oauth/revoke`) and bearer API keys. Anonymous evaluation is available; get a free key at https://livedatalink.ai/signup/free (1,000 queries/month, no card). Paid plans start at $10/month.
 
 #### [CareClinic Health Tracker](https://cdn.careclinic.io/mcp/help/index.html)
 
