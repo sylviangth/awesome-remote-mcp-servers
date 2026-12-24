@@ -169,6 +169,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Runs a containerized GPU job on a rented cloud machine under a hard dollar cap and returns the files it writes, with their SHA-256 hashes. Seven tools: a free estimate (expected price, time limit, whether prepaid credit covers it), submit, status, results, job list, dataset measurement and cancel
 - **Access:** Streamable HTTP endpoint at `https://symbioza.dev/mcp`. OAuth 2.1 sign-in in the browser (dynamic client registration, no API key). Estimates are free; running a job spends prepaid credit, never more than the job's budget. Pricing: https://symbioza.dev/pricing. Docs: https://symbioza.dev/agent
 
+#### [CoreHu](https://corehu.com/developers/mcp)
+
+- **Offers:** Searches live cloud GPU offers, compares hourly USD prices, estimates job cost and recommends a GPU for a model. After sign-in it can also rent, monitor, stop and start the user's machines, with the user's approval before each rental.
+- **Access:** Streamable HTTP. Read-only catalog without sign-in at `https://corehu.com/api/mcp`; account tools at `https://corehu.com/api/mcp/account` with OAuth 2.1 (dynamic client registration). The catalog is free; rentals are billed per second from prepaid balance.
+
 ### Databases & Storage
 
 #### [Egnyte MCP](https://developers.egnyte.com/docs/Remote_MCP_Server)
