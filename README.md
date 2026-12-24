@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [SlateRule Compliance Checks](https://slaterule.com)
+
+- **Offers:** Seven read-only compliance and web-trust checks for a domain, URL, or public GitHub repository: a combined suite score and grade, DMARC/SPF/DKIM email authentication, EU EAA and WCAG 2.2 AA accessibility, PCI DSS 4.0.1 payment-page script integrity, Trust Center posture, EU CRA SBOM readiness, and the BreachRate external security grade
+- **Access:** Remote MCP server at `https://slaterule.com/mcp` (Streamable HTTP, protocol `2025-06-18`); no account or API key required. Free to use. [Setup guide](https://github.com/karimdjermoun-svg/slaterule-grok-plugin)
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
