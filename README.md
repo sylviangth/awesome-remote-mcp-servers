@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Blazly MCP](https://docs.blazly.ai/docs/blazly/mcp-tools)
+
+- **Offers:** SEO, GEO and AI visibility tools: site audits, keyword research, AI visibility across Google AI Overview, ChatGPT, Claude, Gemini and Grok, brand sentiment, blog writing and publishing
+- **Access:** Create a Blazly API key in your project under "Connect AI tools" (Basic plan or above) and connect to `https://app.blazly.ai/mcp` over Streamable HTTP with the header `Authorization: Bearer <key>`
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
