@@ -169,6 +169,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Runs a containerized GPU job on a rented cloud machine under a hard dollar cap and returns the files it writes, with their SHA-256 hashes. Seven tools: a free estimate (expected price, time limit, whether prepaid credit covers it), submit, status, results, job list, dataset measurement and cancel
 - **Access:** Streamable HTTP endpoint at `https://symbioza.dev/mcp`. OAuth 2.1 sign-in in the browser (dynamic client registration, no API key). Estimates are free; running a job spends prepaid credit, never more than the job's budget. Pricing: https://symbioza.dev/pricing. Docs: https://symbioza.dev/agent
 
+#### [Enverge](https://enverge.ai)
+
+- **Offers:** Rent and manage GPU machines on Enverge from your AI client: list your instances and SSH keys, check an instance's live status, and create or delete NVIDIA DGX Spark, RTX Pro 6000 and Mac Studio instances, reached over SSH and billed by the minute. Create and delete are marked destructive, so the client asks first.
+- **Access:** Streamable HTTP endpoint at `https://api.enverge.ai/api/mcp`. OAuth 2.1 sign-in with your Enverge account (dynamic client registration), or an Enverge API key as `Authorization: Bearer`. Needs an Enverge account with a payment method and an SSH key; instances are billed per minute. Docs: https://github.com/Enverge-Labs/enverge-mcp
+
 ### Databases & Storage
 
 #### [Egnyte MCP](https://developers.egnyte.com/docs/Remote_MCP_Server)
