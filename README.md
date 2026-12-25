@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [GSC PAP](https://gscpap.com)
+
+- **Offers:** Read-only Google Search Console, Google Analytics 4, Bing Webmaster Tools and PageSpeed data for your own sites (55 tools): AI Overviews clicks, quick wins, content decay, indexing audits, weekly rank tracking, Search Console pages joined to GA4 conversions, and an archive that keeps history past Google's 16-month limit. Free
+- **Access:** Add `https://mcp.gscpap.com/mcp` (Streamable HTTP) to your MCP client and sign in with Google (OAuth, dynamic client registration). Setup per client: [gscpap.com/integrations](https://gscpap.com/integrations)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
