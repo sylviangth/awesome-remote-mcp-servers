@@ -807,7 +807,7 @@ See MindPal agents use other hosted MCP servers:
 #### [Warmr](https://warmr.pt-pro.ch/en/ai-assistant)
 
 - **Offers:** Plan, schedule and publish posts on Instagram, TikTok, LinkedIn and YouTube, read account statistics, and reply to Instagram comments (18 tools; scheduling and public replies need an explicit confirmation)
-- **Access:** Connect to `https://warmr.pt-pro.ch/app/mcp` over Streamable HTTP and sign in with OAuth. A Warmr account is required; the free plan includes the server and 4 posts a month per network, paid plans from CHF 19 a month
+- **Access:** Connect to `https://warmr.pt-pro.ch/app/mcp` over Streamable HTTP and sign in with OAuth. A Warmr account is required; the free plan includes the server and 12 posts a month per network, paid plans from CHF 19 a month
 
 ### Search & Data Extraction
 
