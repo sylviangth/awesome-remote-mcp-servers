@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [Bump.fm Artist Audio & Rig Tools MCP](https://tools.bump.fm/mcp)
+
+- **Offers:** All 36 free non-AI audio mastering, LUFS, cover art, stem prep, royalty audit, mix QC, DJ/stage rig, tuner, MIDI & hardware DSP tools from tools.bump.fm (+ 8 modular Agent Skills)
+- **Access:** Streamable HTTP endpoint `https://tools.bump.fm/api/mcp` with a free Bump.fm Artist Account (OAuth 2.1 PKCE or Bearer token via [tools.bump.fm/mcp](https://tools.bump.fm/mcp)). Source & skills: [BumpIntoPresent/bump-tools-mcp](https://github.com/BumpIntoPresent/bump-tools-mcp)
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
