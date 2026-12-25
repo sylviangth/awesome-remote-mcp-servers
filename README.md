@@ -532,6 +532,11 @@ See MindPal agents use other hosted MCP servers:
 
 ### Knowledge & Memory
 
+#### [ClickHouse Loom](https://github.com/ClickHouse/loom)
+
+- **Offers:** Open-source (Apache-2.0) self-hosted context plane for coding agents (Claude Code, Codex, Cursor, Gemini CLI) combining shared team memory, a code index, document search, and decision records on one ClickHouse server. Links lessons to indexed code symbols and flags them when the underlying code changes.
+- **Access:** Streamable HTTP MCP at `<your-loom-host>/mcp` with namespace-scoped Bearer token authentication (self-hosted via Docker with embedded chDB Keeper, Kubernetes, or locally without Docker via `pip install clickhouse-loom-lite`). Docs at `https://loom.clickhouse.com/docs`
+
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
 
 - **Offers:** Personal, universal memory layer that travels with you across different AI platforms. Store and retrieve memories, create a persistent knowledge base
