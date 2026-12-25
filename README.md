@@ -1110,6 +1110,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** AI video and image generation: find trending video templates and put a person, pet or character from a photo into them, or generate with Kling, Veo and Seedance; check credit balance and get the finished MP4. Paid credits, each video quoted before it runs
 - **Access:** Remote MCP server at `https://honeyvid.ai/mcp` (Streamable HTTP); OAuth sign-in with a HoneyVid account, no API key. Setup guides for Claude, ChatGPT, Claude Code, Codex and Cursor at https://honeyvid.ai/mcp
 
+#### [aivd.ai](https://aivd.ai)
+
+- **Offers:** Multi-model AI video generation workspace (Kling 3.0, Sora 2, Veo 3.1, Hailuo 2.3, Seedance 2.0, Wan 2.6, Vidu Q3): list available video models, compare capabilities, estimate credit costs, and plan text-to-video or image-to-video workflows
+- **Access:** Zero-auth Streamable HTTP remote MCP server at `https://aivd.ai/api/mcp` (read-only tools require no login or API key; discovery metadata at `https://aivd.ai/.well-known/mcp.json`)
+
 #### [Diopter AI MCP](https://diopter.ai/integrations/claude)
 
 - **Offers:** Check whether images, video and audio are AI-generated or deepfakes. Send a direct media link and get a verdict, a confidence score and a link to the full report. Tools: `detect_media`, `get_detection_result` (read-only)
