@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Listvaro MCP](https://listvaro.com/developers)
+
+- **Offers:** Clean, deduplicate, and verify B2B email lists and CRM CSV files via five tools: RFC 5322 email extraction with disposable/role-inbox filtering, live DNS-over-HTTPS MX/SPF/DMARC verification, HubSpot/Shopify CSV schema & UTF-8 BOM validation, A-B suppression list diffing, and AI contact normalization
+- **Access:** Server available at `https://listvaro.com/api/mcp` over Streamable HTTP. Deterministic & MX tools work immediately with no signup or API key; free Google sign-in and Pro credit plans unlock higher quotas and AI normalization at [listvaro.com/developers](https://listvaro.com/developers)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
