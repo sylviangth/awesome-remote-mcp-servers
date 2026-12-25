@@ -948,8 +948,8 @@ See MindPal agents use other hosted MCP servers:
 
 #### [ScraperSocial](https://scrapersocial.com/mcp/)
 
-- **Offers:** 14 read-only tools for public social media data: profiles, posts, engagement stats, comments, keyword and hashtag search, reviews, trending and video transcripts across 30+ platforms including TikTok, Instagram, LinkedIn, YouTube, X and Reddit
-- **Access:** Streamable HTTP at `https://mcp.scrapersocial.com` with OAuth 2.0 (dynamic client registration) or an `Authorization: Bearer <API_KEY>` header. 100 free credits at signup, then $5/mo for 1,000 credits, charged per item returned
+- **Offers:** 14 read-only tools for public social media data: profiles, posts, engagement stats, comments, keyword and hashtag search, reviews, trending and video transcripts across 30+ platforms including TikTok, Instagram, LinkedIn, X and Reddit
+- **Access:** Streamable HTTP at `https://mcp.scrapersocial.com` with OAuth 2.0 (dynamic client registration) or an `Authorization: Bearer <API_KEY>` header. 25 free credits at signup, then $5/mo for 1,000 credits, charged per item returned
 
 #### [WellFred](https://app.wellfred.com)
 
