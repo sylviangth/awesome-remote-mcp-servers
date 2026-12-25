@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Zell MCP](https://docs.getzell.com/guides/mcp-integration)
+
+- **Offers:** Sales coaching from real calls for sales teams: coaching priorities for managers, morning reviews for reps, call coaching moments and drills, and rep 1:1 preparation from Zell call evidence
+- **Access:** Remote server at `https://api.getzell.com/mcp` (Streamable HTTP) with OAuth sign-in; no API key required. Requires a Zell account. Works with Claude, ChatGPT and Codex. [Setup guide](https://docs.getzell.com/guides/mcp-integration)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
