@@ -169,6 +169,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Runs a containerized GPU job on a rented cloud machine under a hard dollar cap and returns the files it writes, with their SHA-256 hashes. Seven tools: a free estimate (expected price, time limit, whether prepaid credit covers it), submit, status, results, job list, dataset measurement and cancel
 - **Access:** Streamable HTTP endpoint at `https://symbioza.dev/mcp`. OAuth 2.1 sign-in in the browser (dynamic client registration, no API key). Estimates are free; running a job spends prepaid credit, never more than the job's budget. Pricing: https://symbioza.dev/pricing. Docs: https://symbioza.dev/agent
 
+#### [Uno Cloud Computer & Hosting](https://uno.place/)
+
+- **Offers:** Manage Linux cloud computers, run commands, work with files in Uno Drive and publish static sites.
+- **Access:** Connect to `https://console.uno4.dev/api/v1/mcp` over Streamable HTTP and sign in with Uno via OAuth. Static hosting has a free tier. Persistent computers require a paid plan after the trial. [Setup](https://uno.place/how-it-works/api-and-mcp/) · [Plans](https://uno.place/how-it-works/plans/)
+
 ### Databases & Storage
 
 #### [Egnyte MCP](https://developers.egnyte.com/docs/Remote_MCP_Server)
