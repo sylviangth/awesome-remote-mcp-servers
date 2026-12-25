@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [FetchDelta](https://fetchdelta.com)
+
+- **Offers:** Extract Markdown and HTML tables from public pages, compare page versions, and monitor changes in listed product prices and availability.
+- **Access:** Connect to `https://fetchdelta.com/mcp` over Streamable HTTP. Discovery and previews need no account or wallet. Paid tools cost 0.002 to 0.99 USDC per call via x402 on Base. [Tool guide](https://fetchdelta.com/skill.md)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
