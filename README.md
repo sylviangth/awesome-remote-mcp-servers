@@ -1381,6 +1381,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Hosted service for making small personalized browser games from a sender's description of the recipient's habits, interests or inside jokes. Free use is within daily allowances. Optional subscriptions include more games and editing.
 - **Access:** Connect to `https://playablegift.com/mcp` over Streamable HTTP. No sign in is needed. See the [agent guide](https://playablegift.com/agents) for setup and tool details.
 
+#### [OddiseusWire](https://oddiwire.com)
+
+- **Offers:** Read-only esports odds: live and pre-match decimal prices with no-vig probabilities for League of Legends, CS2, Dota 2, Valorant and other titles
+- **Access:** Connect to `https://oddiwire.com/mcp` with no key for a shared demo (10 requests per 5 minutes across all users); a free personal key is available at the website, and paid plans start at $29 per month
+
 ## Auto Counter
 
 This repository automatically tracks the number of MCP servers listed. The counter is updated automatically via GitHub Actions whenever the README is modified, or you can run the update scripts manually:
