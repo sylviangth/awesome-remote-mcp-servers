@@ -169,6 +169,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Runs a containerized GPU job on a rented cloud machine under a hard dollar cap and returns the files it writes, with their SHA-256 hashes. Seven tools: a free estimate (expected price, time limit, whether prepaid credit covers it), submit, status, results, job list, dataset measurement and cancel
 - **Access:** Streamable HTTP endpoint at `https://symbioza.dev/mcp`. OAuth 2.1 sign-in in the browser (dynamic client registration, no API key). Estimates are free; running a job spends prepaid credit, never more than the job's budget. Pricing: https://symbioza.dev/pricing. Docs: https://symbioza.dev/agent
 
+#### [Flyoon](https://flyoon.io)
+
+- **Offers:** Read-only VPS comparison, live stock tracking, China-optimized/APAC network routes (CN2 GIA, China Unicom 9929, China Mobile CMIN2/CMI, SoftBank, IIJ), parent-child brand lineages, 5-year ownership history, status-page incidents, and DKIM-verified buyer reviews across 57+ providers and 2,800+ plans. Six tools: `search_vps`, `search_plans`, `get_vendor_profile`, `compare_vendors`, `get_topic_guide`, and `get_catalog_summary`.
+- **Access:** Stateless Streamable HTTP endpoint at `https://flyoon.io/mcp`. Anonymous guest preview works with no authentication; optional read-only Bearer Personal Access Token (`Authorization: Bearer fly_pat_...`) unlocks full pagination, complete vendor catalogs, and higher rate limits. Also published in the Official MCP Registry as `io.github.flyoon-io/flyoon-mcp` and on npm (`npx -y flyoon-mcp`). Docs: https://github.com/flyoon-io/flyoon-mcp
+
 ### Databases & Storage
 
 #### [Egnyte MCP](https://developers.egnyte.com/docs/Remote_MCP_Server)
