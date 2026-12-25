@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Scopefind](https://scopefind-pilot.up.railway.app/?utm_source=github&utm_medium=community&utm_campaign=github_mcp#docs)
+
+- **Offers:** Search residential interior rendering providers, compare package prices and starting rates, and prepare quote requests for US design studios.
+- **Access:** Connect to `https://scopefind-pilot.up.railway.app/mcp` via Streamable HTTP. Search is free without an account or API key. Rendering services are paid separately.
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
