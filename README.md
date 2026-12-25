@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [TxGuard](https://txguard.aiutino-sfida.workers.dev)
+
+- **Offers:** Pre-sign security checks for AI agents handling Web3 transactions: simulates unsigned transactions on live chain state, runs sell-back honeypot tests on tokens, and checks EIP-712 signatures and x402 payment requests across 10 EVM chains and Solana, returning an ALLOW, WARN or BLOCK verdict
+- **Access:** Connect to `https://txguard.aiutino-sfida.workers.dev/mcp` via Streamable HTTP. Free verdict tools need no account or API key; forensic reports are paid per call via x402 (USDC on Base). Docs: https://txguard.aiutino-sfida.workers.dev/docs
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
