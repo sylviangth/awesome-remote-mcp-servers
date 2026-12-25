@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [ChangelogRadar](https://changelogradar.vercel.app/pages/integrations.html)
+
+- **Offers:** Look up AI model shutdown dates and their replacements, breaking changes, deprecations and price changes from the official changelogs of AI APIs and coding tools, each with a link to the vendor's page (3 read-only tools)
+- **Access:** Free public endpoint at `https://changelogradar.vercel.app/api/mcp` (Streamable HTTP); no account or API key required. Docs at https://changelogradar.vercel.app/pages/integrations.html
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
