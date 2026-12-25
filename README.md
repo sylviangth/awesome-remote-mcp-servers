@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [FanLine Wire](https://fanlinewire.com)
+
+- **Offers:** Read-only FanDuel odds for AI agents: recently changed live and pre-match markets, fixture lookup, market counts, price drops and feed health. Six tools over a public demo snapshot of about 20 markets, not the full board. Not affiliated with FanDuel.
+- **Access:** Free public endpoint at `https://fanlinewire.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://fanlinewire.com/llms.txt
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
