@@ -373,6 +373,10 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [MatchWire](https://matchwire.win/docs/mcp/)
+- **Offers:** Prediction market mapping for sports: one row per game matched across Kalshi, Polymarket US, Polymarket International, Predict.fun and SX Bet, with each venue's own market ID. Read-only mapping, no prices or order books
+- **Access:** Paid, API key required (from $99/month, 14-day trial on Starter with a card on file). Get a key at matchwire.win, then connect to `https://api.matchwire.win/mcp` (Streamable HTTP) with the `x-api-key` header
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
