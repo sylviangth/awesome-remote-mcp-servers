@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Baywick Property Market](https://www.baywick.co.uk/developers/mcp/)
+
+- **Offers:** Read-only UK property research for England and Wales from HM Land Registry sold prices: compare postcode districts, check budgets, resale data and the evidence behind a home estimate
+- **Access:** Free Streamable HTTP endpoint, no auth: `https://www.baywick.co.uk/mcp/`. Docs: https://www.baywick.co.uk/developers/mcp/
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
