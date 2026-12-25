@@ -804,6 +804,12 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Aron Dental Tools](https://getaron.ai/ai-tools)
+
+- **Offers:** Free front-desk tools for dental practices: missed-call, patient recall and marketing budget calculators, Google review link generator, patient SMS and email templates, front-desk phone scripts, patient form templates, plain-English CDT code explanations, and a dental SEO and AI-search checklist
+- **Access:** Streamable HTTP endpoint at `https://tools.getaron.ai/mcp`, no sign-up or authentication. Setup guide: https://getaron.ai/ai-tools
+
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
