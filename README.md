@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [SaaSLister](https://saaslister.co)
+
+- **Offers:** Suggests directories that suit a website or SaaS, stores its listing text, and records where it was submitted and which listings are live. The user's AI fills in the forms in its own browser
+- **Access:** Connect to `https://saaslister.co/mcp` (Streamable HTTP) and sign in with Google (OAuth 2.1). First 10 submissions free, then $49 once for 1 website or $199 once for up to 5. [Setup guide](https://github.com/ninecatlife/saaslister-mcp)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
