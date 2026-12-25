@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [PactKept](https://pactkept.com/developers.html)
+
+- **Offers:** Checks a US business before an agent pays it: what the state's own list shows (eight states read), whether an officer signed authority for its agent to commit that amount, and its counts of past deals. Signed answers; never holds money
+- **Access:** Hosted endpoint at `https://pactkept.com/mcp/open` (Streamable HTTP, no sign-in, no key; free beta). Setup docs at `https://github.com/pactkept/pactkept-mcp`
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
