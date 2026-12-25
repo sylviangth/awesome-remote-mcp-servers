@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [BhookFlix Recipes](https://www.bhookflix.com/bots)
+
+- **Offers:** 995 home recipes from 16 countries, written with AI help. Two read-only tools: search by dish, ingredient, cuisine, total time or vegetarian, and get one recipe in full with a link to its page. Free
+- **Access:** Connect to `https://www.bhookflix.com/mcp/recipes` over Streamable HTTP. No sign in or API key
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
