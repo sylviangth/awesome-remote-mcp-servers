@@ -1381,6 +1381,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Hosted service for making small personalized browser games from a sender's description of the recipient's habits, interests or inside jokes. Free use is within daily allowances. Optional subscriptions include more games and editing.
 - **Access:** Connect to `https://playablegift.com/mcp` over Streamable HTTP. No sign in is needed. See the [agent guide](https://playablegift.com/agents) for setup and tool details.
 
+#### [Seele MCP](https://www.seeles.ai/mcp)
+
+- **Offers:** Build a game from a coding agent, check project progress, and revise the same project after a playtest. Creating and revising projects uses Koin; status checks do not.
+- **Access:** Create a Seele API key and connect to `https://openapi.seeles.ai/mcp` over Streamable HTTP using `x-api-key` or a bearer token. Client setup is documented in the official repository.
+
 ## Auto Counter
 
 This repository automatically tracks the number of MCP servers listed. The counter is updated automatically via GitHub Actions whenever the README is modified, or you can run the update scripts manually:
