@@ -1364,6 +1364,12 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Recupero Ariane Public Forensics MCP](https://recupero.io/terminal.html)
+
+- **Offers:** Stateless, read-only multi-chain blockchain forensics and crypto threat intelligence across 15 deterministic tools: OFAC/EU/UKSL/UN-1718 sanctions screening, offline phishing & ENSIP-15 homoglyph OSINT, CEX deposit & stablecoin freeze-eligibility checks, cross-chain bridge decoding (Allbridge Core, Hyperlane, Wormhole VAA/NTT, Circle CCTP v2, THORChain/Maya), EVM proxy/EIP-7702 drainer contract inspection, post-quantum exposure audits, and OASIS STIX 2.1 / CASE-UCO 1.5.0 / MISP export.
+- **Access:** Connect via Streamable HTTP at `https://recupero.io/mcp` (manifest: `https://recupero.io/.well-known/mcp/server.json`). Unauthenticated `initialize`, `tools/list`, and 5 demo triage calls/hour are open; optional free self-serve Bearer API key (60 credits/month) at https://recupero.io/terminal.html. Companion MIT skills: https://github.com/DONJELESEIN/recupero-ariane-skills.
+
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
