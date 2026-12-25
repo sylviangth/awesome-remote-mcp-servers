@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Short Video Analytics](https://github.com/batumcakar-code/short-video-analytics-mcp)
+
+- **Offers:** Five tools for comparing short video performance, matching audience drop-offs to spoken lines, and checking the opening second of a clip
+- **Access:** Use the Streamable HTTP URL in the linked setup guide and sign in to Apify via OAuth. Each analysis costs $0.05–$0.99 plus Apify platform usage.
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
