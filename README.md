@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Customermates](https://customermates.com/en/docs/mcp)
+
+- **Offers:** Source-available CRM. Search, create, update and link people, organizations and deals, read connected email and LinkedIn conversations, and save reply drafts for you to review
+- **Access:** Server available at `https://customermates.com/api/v1/mcp` (Streamable HTTP) with OAuth sign-in to your Customermates account, or an API key in the `x-api-key` header. MCP is in every plan, including the free plan for one person; the inbox with email and LinkedIn needs a paid plan
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
