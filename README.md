@@ -582,6 +582,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 18 tools to list, search, add, edit and practise words in the user's own Lexpad vocabulary notebook; quiz answers given in chat are recorded as practice and move each word's review schedule. Free on every Lexpad plan within fair-use limits
 - **Access:** Add `https://api.lexpad.app/mcp` as a custom connector in ChatGPT or Claude (or `claude mcp add --transport http lexpad https://api.lexpad.app/mcp`) and approve on a Lexpad page (OAuth 2.1 with PKCE); needs a free Lexpad account
 
+#### [RAMen](https://getramenai.com)
+
+- **Offers:** One memory shared by the AI apps you connect: 7 tools to save, recall and delete dated notes, and to save a long chat and continue it in another app. Free plan: 50 notes, 2 connected apps, 3 saved chats a month. Pro costs $1.99 a month
+- **Access:** Get a free key at https://getramenai.com, then add `https://ramen-online.matthewsleibel.workers.dev/mcp` as a custom connector in Claude or ChatGPT (or `claude mcp add --transport http ramen https://ramen-online.matthewsleibel.workers.dev/mcp`) and sign in with it in the browser (OAuth 2.1 with PKCE)
+
 ### Marketing & CRM
 
 #### [datavessel MCP](https://datavessel.io/mcp)
