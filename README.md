@@ -1381,6 +1381,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Hosted service for making small personalized browser games from a sender's description of the recipient's habits, interests or inside jokes. Free use is within daily allowances. Optional subscriptions include more games and editing.
 - **Access:** Connect to `https://playablegift.com/mcp` over Streamable HTTP. No sign in is needed. See the [agent guide](https://playablegift.com/agents) for setup and tool details.
 
+#### [Pulado Arcade Studio](https://www.pulado.com)
+
+- **Offers:** Design, customize, play-test, and publish HTML5 browser arcade games through 35 tools: apply templates, edit player/enemy/level/power-up specs and gameplay mods, wire built-in or generated sprites and music, check sprites and games, and publish live pulado.app links.
+- **Access:** Remote Streamable HTTP endpoint at `https://www.pulado.com/mcp` with OAuth 2.1 (dynamic client registration and PKCE). Free tier available (up to 3 free games, 30 signup credits, 3 free art generations, playing/publishing/sharing free, BYO OpenAI key option); paid founding plans from $10/month to $99/month. Setup docs: https://www.pulado.com/connect. Registry ID: `io.github.PeacekeeperMCP/pulado-arcade-studio`.
+
 ## Auto Counter
 
 This repository automatically tracks the number of MCP servers listed. The counter is updated automatically via GitHub Actions whenever the README is modified, or you can run the update scripts manually:
