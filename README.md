@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Saffron Browser](https://saffronbrowser.com)
+
+- **Offers:** Hosted browser automation and capture API returning Markdown, PNG screenshots, and offline-verifiable Ed25519-signed execution receipts over Streamable HTTP MCP.
+- **Access:** Connect to `https://mcp.saffronbrowser.com/v1/mcp` (Streamable HTTP) with a Bearer API key. Free developer key includes 1,000 credits (no payment card required). Listed on [Glama](https://glama.ai/mcp/connectors/com.saffronbrowser/mcp) (`com.saffronbrowser/mcp`); docs at [saffronbrowser.com/docs](https://saffronbrowser.com/docs).
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
