@@ -1381,6 +1381,16 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Hosted service for making small personalized browser games from a sender's description of the recipient's habits, interests or inside jokes. Free use is within daily allowances. Optional subscriptions include more games and editing.
 - **Access:** Connect to `https://playablegift.com/mcp` over Streamable HTTP. No sign in is needed. See the [agent guide](https://playablegift.com/agents) for setup and tool details.
 
+#### [Lunonis Astrology MCP](https://lunonis.com/developers/mcp)
+
+- **Offers:** Natal charts, synastry between two people and birth-place search, calculated from an ephemeris (tropical zodiac, Placidus houses). Free and read-only.
+- **Access:** Connect to `https://lunonis.com/mcp` over Streamable HTTP. No sign in or API key is needed. See the [documentation](https://lunonis.com/developers/mcp) for the tools and client setup.
+
+#### [Synastia Compatibility MCP](https://synastia.com/developers/mcp)
+
+- **Offers:** Compares two birth charts and returns a compatibility score, four dimensions and the three strongest aspects. Free and read-only.
+- **Access:** Connect to `https://synastia.com/mcp` over Streamable HTTP. No sign in or API key is needed. See the [documentation](https://synastia.com/developers/mcp) for details.
+
 ## Auto Counter
 
 This repository automatically tracks the number of MCP servers listed. The counter is updated automatically via GitHub Actions whenever the README is modified, or you can run the update scripts manually:
