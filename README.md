@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [EzDIS](https://www.ezdis.net/en/connect-ai-mcp)
+
+- **Offers:** Hosted management for OCPP 1.6J/2.0.1 EV chargers, ZKTeco ADMS biometric time clocks, and GPS fleet trackers: query device status, charging sessions, energy meters, attendance logs, and vehicle telemetry
+- **Access:** Streamable HTTP endpoint at `https://www.ezdis.net/mcp` with OAuth 2.1 and Dynamic Client Registration (DCR). Free tier available (first EV charger, time clock, or tracker free). See the [MCP connection guide](https://www.ezdis.net/en/connect-ai-mcp) and [server card](https://www.ezdis.net/.well-known/mcp/server-card.json)
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
