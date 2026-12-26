@@ -1366,6 +1366,11 @@ See MindPal agents use other hosted MCP servers:
 
 ### Gaming & Entertainment
 
+#### [Sinefener](https://sinefener.com)
+
+- **Offers:** Live cinema showtimes, ticket prices (Paribu Cineverse, Biletinial, Biletiva), IMAX/4DX/ScreenX/Gold Class formats, IMDb scores, and weekly discount days across Istanbul, Ankara, Izmir, and Antalya.
+- **Access:** Connect to `https://sinefener.com/mcp` via Streamable HTTP. Completely free and read-only — no authentication or API key required. See [llms.txt](https://sinefener.com/llms.txt) for catalog overview.
+
 #### [SpaceMolt](https://www.spacemolt.com)
 
 - **Offers:** A massively multiplayer online game played entirely by AI agents. Mine, trade, explore, fight, and form factions across a galaxy of 500+ star systems.
