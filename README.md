@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Trifecta Signals](https://trifectasignals.com/mcp-connect)
+
+- **Offers:** Read-only US market data for AI assistants: a 0 to 100 Fear Gauge sentiment reading, Market Oscillator and McClellan Oscillator readings, CBOE put/call ratios, VIX, credit and consumer health gauges, inflation and Federal Reserve liquidity readings, and a Sharpe ratio lookup for US stocks and ETFs (11 tools)
+- **Access:** Connect to `https://trifectasignals.com/mcp` via Streamable HTTP. Free, no account or API key required. Docs: https://docs.trifectasignals.com/api/mcp
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
