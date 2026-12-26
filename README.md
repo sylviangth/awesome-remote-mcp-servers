@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [Ringtrove](https://www.ringtrove.com/guides/mcp)
+
+- **Offers:** Search and reply to texts, review calls and voicemail, schedule messages, and set business hours for phone numbers on the user's own provider account (13 providers, including Twilio, Telnyx and Plivo)
+- **Access:** Server available at `https://api.ringtrove.com/mcp` (Streamable HTTP) with OAuth sign-in. Requires a Ringtrove account (free plan, or Pro at $3.99/month); the phone provider bills calls and texts separately
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
