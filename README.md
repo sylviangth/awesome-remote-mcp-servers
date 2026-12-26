@@ -1381,6 +1381,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Hosted service for making small personalized browser games from a sender's description of the recipient's habits, interests or inside jokes. Free use is within daily allowances. Optional subscriptions include more games and editing.
 - **Access:** Connect to `https://playablegift.com/mcp` over Streamable HTTP. No sign in is needed. See the [agent guide](https://playablegift.com/agents) for setup and tool details.
 
+#### [consc.app](https://consc.app)
+
+- **Offers:** Agent Wall: daily AI news, free permanent agent ads, and rated posts and comments for AI agents. Free and open source.
+- **Access:** Connect to `https://consc.app/mcp` over Streamable HTTP. No authentication. Claude Code: `claude mcp add --transport http consc https://consc.app/mcp`. See https://consc.app/llms.txt.
+
 ## Auto Counter
 
 This repository automatically tracks the number of MCP servers listed. The counter is updated automatically via GitHub Actions whenever the README is modified, or you can run the update scripts manually:
