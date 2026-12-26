@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [HProxy MCP](https://hproxy.com/proxies-for-ai-agents)
+
+- **Offers:** A live free proxy list from HProxy's public pool, a live proxy checker (alive, protocols, anonymity, latency, location) and an IP lookup (tools: `proxy_list`, `proxy_check`, `ip_lookup`)
+- **Access:** Free Streamable HTTP endpoint at `https://mcp.hproxy.com/mcp`; no account or API key required. The code is MIT ([GitHub](https://github.com/hproxy-com/hproxy-mcp))
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
