@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [DataPorium](https://dataporium.tech/mcp)
+
+- **Offers:** 46 read only tools for US market, economy and housing data: stock prices, company financials, SEC filings, short interest, layoffs, Treasury yields, inflation by category, banks, and homes and rents by ZIP code
+- **Access:** Connect to `https://mcp.dataporium.io/mcp` via Streamable HTTP with an API key sent as a Bearer token or an X-API-Key header; the key needs the paid Premium plan at $6 a month ([pricing](https://dataporium.tech/pricing))
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
