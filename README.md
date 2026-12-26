@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [Shopblips MCP](https://shopblips.com/docs/mcp/)
+
+- **Offers:** Read-only search across recently verified Shopify storefronts, with verification times and detected integrations where available
+- **Access:** Connect to `https://api.shopblips.com/v1/24-hour-list/account/mcp` (Streamable HTTP) and sign in with Shopblips OAuth. The server reads free leads and purchased editions available to the signed-in account. The setup guide includes the public client ID for Claude.
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
