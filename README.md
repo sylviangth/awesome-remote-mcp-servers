@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [ion7](https://ion7.com)
+
+- **Offers:** Build, preview, and publish full-stack Object Pascal (Free Pascal + HTMX) and PHP web apps through 14 tools: list runtimes and projects, create or duplicate apps, steer builds, approve plans, answer build questions, inspect live previews and turn reports, ask read-only codebase questions, stop builds, and publish live URLs. Cannot delete projects or change billing.
+- **Access:** Remote Streamable HTTP endpoint at `https://ion7.com/mcp` with OAuth 2.1 (dynamic client registration and PKCE). Free to start (no card, limited access, free-tier models); paid plans $20–$99/month, with one-time credit top-ups for subscribers. Setup docs: https://ion7.com/docs/agent-integrations. Registry ID: `io.github.PeacekeeperMCP/ion7`.
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
