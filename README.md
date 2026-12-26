@@ -2,11 +2,11 @@
 
 A curated list of remote Model Context Protocol (MCP) Servers accessible via a simple URL endpoint.
 
-🚀 <!-- MCP_COUNT -->**259 MCP servers**<!-- /MCP_COUNT --> 🔥 ready for instant integration!
+🚀 <!-- MCP_COUNT -->**260 MCP servers**<!-- /MCP_COUNT --> 🔥 ready for instant integration!
 
 <div align="center">
 
-![MCP Servers](https://img.shields.io/badge/MCP%20Servers-259-brightgreen?style=for-the-badge&logo=server&logoColor=white)
+![MCP Servers](https://img.shields.io/badge/MCP%20Servers-260-brightgreen?style=for-the-badge&logo=server&logoColor=white)
 ![Categories](https://img.shields.io/badge/Categories-13-blue?style=for-the-badge&logo=folder&logoColor=white)
 ![Zero Setup](https://img.shields.io/badge/Zero%20Setup-✅-success?style=for-the-badge&logo=rocket&logoColor=white)
 ![Instant Integration](https://img.shields.io/badge/Instant%20Integration-⚡-yellow?style=for-the-badge&logo=zap&logoColor=white)
@@ -990,6 +990,11 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
+
+#### [SpecBridge](https://nsnbridge.com/developers)
+
+- **Offers:** Seven procurement and supply-chain tools built on unclassified U.S. government open data (DLA PUB LOG FLIS/MCRD and GSA SAM.gov): cross-reference 103,000+ commercial OEM and MIL-SPEC part numbers to 13-digit National Stock Numbers (NSNs), inspect 5-character CAGE manufacturer dossiers, analyze multi-line BOM cost, sole-source risk, and DEMIL controls, query open federal hardware solicitations, and verify USDOT carrier authority.
+- **Access:** Hosted Streamable HTTP endpoint at `https://nsnbridge.com/mcp`. Public sandbox queries work without authentication; full throughput and automated 4-hour watchlist alerts use an `X-API-Key` header (14-day free trial with no card required at `https://nsnbridge.com/developers`). Listed in the Official MCP Registry as `com.nsnbridge/specbridge-industrial-mcp`.
 
 ### Communication & Collaboration
 
