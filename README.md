@@ -806,7 +806,7 @@ See MindPal agents use other hosted MCP servers:
 #### [Top10Gap](https://top10gap.com)
 
 - **Offers:** Read-only YouTube buyer-keyword SERP audits for 320 commercial keywords (3,200 videos), with a 0–100 Hijack Score for stale top-10 results
-- **Access:** Server available at `https://top10gap.com/api/mcp` (Streamable HTTP), keyless
+
 - 
 ### Search & Data Extraction
 
