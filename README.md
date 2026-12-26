@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [SuperMacaw](https://supermacaw.com)
+
+- **Offers:** Compare partner referrals and sales, review commissions and check recorded payouts. Changes require brand owner approval.
+- **Access:** Connect to `https://api.supermacaw.com/mcp` over Streamable HTTP and sign in as a brand owner with OAuth. Checking identity works before launch. Program data requires a paid plan, verified tracking and a live program. [Setup guide](https://supermacaw.com/docs/mcp)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
