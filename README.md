@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [MentionMCP](https://mentionmcp.com)
+
+- **Offers:** Social listening, lead discovery and app review monitoring for AI agents across Hacker News, GitHub, Bluesky, YouTube, App Store, Google Play, Dev.to, Lobste.rs and RSS: saved radars, live search and stored mentions. Free plan available; paid Solo and Pro plans; x402 pay-per-search ($0.02 USDC on Base) for autonomous agents
+- **Access:** Streamable HTTP endpoint at `https://mentionmcp.com/api/mcp` with OAuth 2.1 (PKCE and dynamic client registration) or an API key from https://mentionmcp.com/auth. Listed in the Official MCP Registry as `com.mentionmcp/mentionmcp`. Docs: https://mentionmcp.com/llms.txt
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
