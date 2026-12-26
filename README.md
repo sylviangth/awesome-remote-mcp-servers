@@ -806,7 +806,7 @@ See MindPal agents use other hosted MCP servers:
 
 #### [Krokul CRM](https://krokul.com/en/integrations/claude/)
 
-- **Offers:** Official MCP server of Krokul, a B2B CRM: deals, client companies, contacts, documents, payments, projects, hours and reports. Access follows the role and permissions of the signed-in user. The product interface is in Ukrainian; tool descriptions are in English
+- **Offers:** Official MCP server of Krokul, a B2B CRM: deals, client companies, contacts, documents, payments, projects, hours and reports. Access follows the role and permissions of the signed-in user. The web interface is available in English and Ukrainian; tool descriptions are in English
 - **Access:** Server available at `https://app.krokul.com/mcp` (Streamable HTTP) with OAuth 2.1 sign-in (dynamic client registration + PKCE) using a Krokul account. Free and paid plans
 
 ### Search & Data Extraction
