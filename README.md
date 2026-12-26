@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [CloneSite](https://clonesite.dev/website-cloner-mcp)
+
+- **Offers:** Measures a public web page (layout, text, colors, hovers, motion, computer and phone) and hands a coding agent the instructions to rebuild it as code, copy it or explain it; also single sections, free pictures and finished website templates
+- **Access:** Add `https://clonesite.dev/mcp` (Streamable HTTP) to your MCP client and sign in with OAuth in the browser. 2 pages are free without a card; paid plans from $29/month
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
