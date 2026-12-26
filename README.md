@@ -1220,6 +1220,12 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [Seedream 5.5 image generator](https://veida.ai/image/seedream-5-5)
+
+- **Offers:** Veida AI hosted multi-model AI image generation and photo editing across 14 models (including Seedream 5.5, GPT Image 2.5/2.6, and Nano Banana 3) with batch workflows, retouching, and up to 4K watermark-free commercial output on flat-rate unlimited plans
+- **Access:** Streamable HTTP MCP endpoint at `https://veida.ai/api/mcp` (setup guide at `https://veida.ai/mcp`, open-source skills at `https://github.com/Kirandai/veida-ai-agent-skills`); Google sign-in unlimited Veida AI Image v1 with no card, paid unlimited plans from $14.99/mo
+
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
