@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [CyberStory AI](https://cyberstory.ai)
+
+- **Offers:** Browse and author interactive fiction through 8 tools: search published stories, list personal stories and reading adventures, create, inspect, and revise story drafts, set cover and scene image styles, and submit stories for review.
+- **Access:** Remote Streamable HTTP endpoint at `https://cyberstory.ai/mcp` with OAuth 2.1 (dynamic client registration and PKCE). Free tier available (opening scene free; free accounts use free-tier models); paid plans start at $9.99/month, with one-time credit top-ups from $2.99. Setup docs: https://cyberstory.ai/connect. Registry ID: `io.github.PeacekeeperMCP/cyberstory-ai`.
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
