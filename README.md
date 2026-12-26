@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [FITsociety](https://fitsociety.io/mcp-integration)
+
+- **Offers:** Search client records, review bookings and check assigned training plans for a fitness business.
+- **Access:** Connect to `https://mcp.fitsociety.io/mcp/v1` over Streamable HTTP and sign in with OAuth. Requires a FITsociety account with MCP permissions. [Setup guide](https://docs.fitsociety.io/mcp/setup-for-coaches)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
