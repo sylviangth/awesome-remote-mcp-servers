@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [TuneSizzle](https://tunesizzle.com)
+
+- **Offers:** Generate AI-produced songs and music videos from text prompts, search the public song catalog with full lyrics and style tags, browse your library, toggle track visibility, check generation jobs, and retrieve release packages (9 tools).
+- **Access:** Remote Streamable HTTP endpoint at `https://tunesizzle.com/mcp` with OAuth 2.1 (dynamic client registration and PKCE). Signup includes 100 free credits (no card required); pay-per-song ($1/song, 50 credits), credit packs from $10 (500 credits, never expire), and optional monthly plans apply. Setup docs: https://tunesizzle.com/connect. Registry ID: `io.github.PeacekeeperMCP/tunesizzle`.
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
