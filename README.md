@@ -805,10 +805,11 @@ See MindPal agents use other hosted MCP servers:
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 ####
 
-[Top10Gap](https://top10gap.com)- **Offers:** Read-only YouTube buyer-keyword SERP audits for 320 commercial keywords (3,200 videos), with a 0–100 Hijack Score for 
-sta
-le top-10 results- **Access:** Server available at `https://top10gap.com/api/mcp` (Streamable HTTP), keyless
 
+#### [Top10Gap](https://top10gap.com)
+
+- **Offers:** Read-only YouTube buyer-keyword SERP audits for 320 commercial keywords (3,200 videos), with a 0–100 Hijack Score for stale top-10 results
+- **Access:** Server available at `https://top10gap.com/api/mcp` (Streamable HTTP), keyless
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
