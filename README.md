@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Seabird](https://tryseabird.com/integrations/mcp)
+
+- **Offers:** Read-only website and revenue analytics for your own websites: visitors, sources, social posts, pages, goals, funnels, traffic from AI assistants, and the revenue each one brought
+- **Access:** Connect to `https://tryseabird.com/mcp` and sign in via OAuth 2.1 with PKCE, no API key needed. Needs a Seabird account: 7-day free trial, then from $5 a month
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
