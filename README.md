@@ -169,6 +169,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Runs a containerized GPU job on a rented cloud machine under a hard dollar cap and returns the files it writes, with their SHA-256 hashes. Seven tools: a free estimate (expected price, time limit, whether prepaid credit covers it), submit, status, results, job list, dataset measurement and cancel
 - **Access:** Streamable HTTP endpoint at `https://symbioza.dev/mcp`. OAuth 2.1 sign-in in the browser (dynamic client registration, no API key). Estimates are free; running a job spends prepaid credit, never more than the job's budget. Pricing: https://symbioza.dev/pricing. Docs: https://symbioza.dev/agent
 
+#### [GridRocket](https://gridrocket.dev)
+
+- **Offers:** Provision and manage cloud AI agent servers (Hermes, Paperclip, PasClaw, OpenClaw, OpenCode) through 13 tools: browse 45 server plans across regions, inspect server status and tests, launch, relaunch, reboot, or destroy machines (`destroy_test_machine`, `destroy_all_test_machines`, `destroy_server_machine`), and send HTTP requests to deployed agents with server-side token injection.
+- **Access:** Remote Streamable HTTP endpoint at `https://gridrocket.dev/mcp` with OAuth 2.1 (dynamic client registration and PKCE). Paid-only servers starting at $99/month (GPU pod $199/month); no card required to create an account, pay when launching. Setup docs: https://gridrocket.dev/connect. Registry ID: `io.github.PeacekeeperMCP/gridrocket`.
+
 ### Databases & Storage
 
 #### [Egnyte MCP](https://developers.egnyte.com/docs/Remote_MCP_Server)
