@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [GridRocket Relay](https://gridrocket.dev/relay)
+
+- **Offers:** Connect AI coding assistants to a paired local Windows Delphi or Free Pascal compiler over an outbound HTTPS relay (6 tools): list paired relays, check compiler versions and target platforms, upload source zips (deleted after 7 days), trigger builds, inspect diagnostics, cancel jobs, and retrieve artifacts. No shell access or file browsing.
+- **Access:** Remote Streamable HTTP endpoint at `https://gridrocket.dev/mcp/relay` with OAuth 2.1 (DCR + PKCE) or Bearer token (`Authorization: Bearer <tool token>`). Compiling requires pairing the outbound HTTPS Windows Relay Connector and supplying your own Delphi/FPC license. Paid: $9.99/month standalone, or included at $0 extra with any paid GridRocket server ($99/month+). Setup docs: https://gridrocket.dev/relay. Registry ID: `io.github.PeacekeeperMCP/gridrocket-relay`.
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
