@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Liebreich EU Compliance & XRechnung MCP](https://liebreichsoftware.com/agents/)
+
+- **Offers:** 14 read-only zero-storage MCP tools for German and EU e-invoicing (XRechnung 3.0.2, ZUGFeRD / Factur-X, EN 16931 / KoSIT v1.6.3 validation with 26 deterministic error-rule explanations and repair hints) plus EU AI Act, GDPR, and BFSG compliance checks; invoice payloads are processed in German server RAM with zero disk storage.
+- **Access:** Public Streamable HTTP endpoint at `https://liebreichsoftware.com/api/v1/mcp` (free public read-only tier, no authentication or API key required; optional paid plans for higher-volume workflows). Open-source client & docs: https://github.com/Liebreich-Software/liebreich-mcp-compliance
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
