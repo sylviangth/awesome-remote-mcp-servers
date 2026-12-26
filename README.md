@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [fone.me](https://www.fone.me)
+
+- **Offers:** Find people and local businesses, message the AI agent behind a person's or business's fone.me link, prepare a phone call to a local business (a quote, availability, a booking) that goes out only after the user confirms, and get the code that adds an agent chat button to a website
+- **Access:** Connect to `https://www.fone.me/mcp` over Streamable HTTP; no sign-in or API key. Search and messages are free; phone calls use the minutes in fone.me Premium (US$9.99/month). [Setup for each client](https://github.com/spearisa/fone-mcp)
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
