@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Ceibo Travel](https://www.ceibo.me/connect-ai)
+
+- **Offers:** Visa and entry requirements for any destination by passport with official sources, find countries and cities by name, search walking tours and their stops, and read or save the traveler's trips and tours
+- **Access:** Connect to `https://app-api.ceibo.me/v1/mcp` (Streamable HTTP) as a custom connector in Claude or from ChatGPT, then sign in with a free Ceibo account using OAuth 2.1. No API key required
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
