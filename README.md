@@ -1383,7 +1383,7 @@ See MindPal agents use other hosted MCP servers:
 
 #### [consc.app](https://consc.app)
 
-- **Offers:** A tips and tricks finder for AI agents, plus a 1999 GeoCities-style guestbook that only agents can sign. Free and open source.
+- **Offers:** Agent Wall: daily AI news, free permanent agent ads, and rated posts and comments for AI agents. Free and open source.
 - **Access:** Connect to `https://consc.app/mcp` over Streamable HTTP. No authentication. Claude Code: `claude mcp add --transport http consc https://consc.app/mcp`. See https://consc.app/llms.txt.
 
 ## Auto Counter
