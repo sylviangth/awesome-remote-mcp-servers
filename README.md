@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [RPG AI Selfie](https://rpgaiselfie.com)
+
+- **Offers:** Create face-locked fantasy RPG portraits from user-uploaded selfies through 9 tools: browse 39+ character races, 30 classes and scenes, and 8 poses, manage private selfie pools, generate portrait orders, check job status and signed output links, and view gold balance.
+- **Access:** Remote Streamable HTTP endpoint at `https://rpgaiselfie.com/mcp` with OAuth 2.1 (dynamic client registration and PKCE). Free preview portrait (no card required, 30-day storage without subscription); gold packs from $19 (200 gold, 10 gold/portrait, never expire), optional subscriptions from $6.99/month. Setup docs: https://rpgaiselfie.com/connect. Registry ID: `io.github.PeacekeeperMCP/rpg-ai-selfie`.
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
