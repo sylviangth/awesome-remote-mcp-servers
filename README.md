@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [Makio 3D Printing](https://makio.cl/desarrolladores/mcp)
+
+- **Offers:** 3D printing in Chile: measure and quote STL, 3MF, OBJ and STEP files, design parts from measurements, make reliefs of places in Chile, and get the total with delivery and a checkout link (tool responses in Spanish)
+- **Access:** Server available at `https://makio.cl/mcp` (Streamable HTTP), no authentication required. Quoting is free; printed parts are paid on the website and delivered only in Chile
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
