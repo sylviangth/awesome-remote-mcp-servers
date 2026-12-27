@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Sumora](https://trysumora.com/mcp)
+
+- **Offers:** LinkedIn and Instagram outreach workspace: read leads, campaigns and replies, prepare campaigns, draft replies (sending on LinkedIn must be allowed separately), and approve or reject LinkedIn messages that wait for a decision (40 tools). Instagram messages are drafted, not sent
+- **Access:** Server available at `https://mcp.trysumora.com/workspace/mcp` (Streamable HTTP) with OAuth 2.1 sign-in or a workspace API key. Paid: needs a Sumora account, from $79.99 a month (7-day trial, card required)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
