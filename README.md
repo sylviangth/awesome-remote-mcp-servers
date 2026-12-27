@@ -684,6 +684,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Finds Reddit buyer-intent threads, filters monitored conversations by intent, relevance, sentiment, mentions, and keywords, checks subreddit rules, reads full posts and comments, and manages tags, feeds, and lead statuses through 16 typed MCP tools.
 - **Access:** Connect to `https://mcp.grabbit.sh/mcp` using Streamable HTTP. OAuth-capable clients use Dynamic Client Registration with PKCE S256; personal bearer tokens are available for headless clients. Grabbit does not automatically post replies to Reddit.
 
+#### [UpvotePulse MCP](https://upvotepulse.com/mcp/)
+
+- **Offers:** Read-only public Reddit data and monitoring MCP exposing seven typed tools: subreddit listings, keyword search, single post lookup, nested comment trees, author overview, author activity, and saved monitor events. Built for teams replacing retired `.rss` feeds (November 13, 2026). Unaffiliated with Reddit, Inc.
+- **Access:** Connect to `https://upvotepulse.com/mcp` using Streamable HTTP. `initialize` and `tools/list` work unauthenticated; tool calls require `Authorization: Bearer $UPVOTEPULSE_API_KEY` (recurring Free Developer tier available: 12,500 credits / 50 requests per month, no card). Official MCP Registry: `io.github.upvotepulse/upvotepulse-mcp`.
+
 #### [Autoposting MCP](https://autoposting.ai)
 
 - **Offers:** Draft, rewrite, schedule and publish social posts to X, LinkedIn, Instagram, Threads and YouTube, plus AI idea generation, carousel building, video clipping and knowledge base search (69 tools)
