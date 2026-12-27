@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [VAT Number API](https://vatnumberapi.com)
+
+- **Offers:** One `check_vat` tool that validates EU, UK, Norwegian, Swiss and Australian VAT numbers: format, checksum where the country publishes one, and live EU VIES registry status with company name and address when the member state returns them. A VIES outage is reported as a separate status, not as an invalid number.
+- **Access:** Streamable HTTP at `https://vatnumberapi.com/mcp`, no authentication for 20 checks per day per IP. Paid plan (9 EUR/month, 5,000 checks) uses an `Authorization: Bearer` key. Docs: https://github.com/ricco020/vat-number-mcp
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
