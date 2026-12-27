@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [SerpWiz](https://serpwiz.com/docs/mcp)
+
+- **Offers:** Live Google Search and Google Maps results as JSON: `google_search` (organic results, ads, top stories, knowledge panel, People Also Ask), `google_maps` (up to 200 places per call with address, phone, website, rating and reviews) and a free `get_account` balance check. $0.1125 per 1,000 queries on annual plans, failed calls free, 1,000 free queries a month with no card.
+- **Access:** Streamable HTTP endpoint at `https://api.serpwiz.com/mcp`; clients sign in with OAuth on first use, or send an `X-API-Key` header with a key from [serpwiz.com](https://serpwiz.com). Setup for each client: [serpwiz.com/docs/mcp](https://serpwiz.com/docs/mcp)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
