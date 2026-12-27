@@ -993,6 +993,16 @@ See MindPal agents use other hosted MCP servers:
 
 ### Communication & Collaboration
 
+#### [MocoVoice](https://products.mocomoco.ai/mocoVoice/)
+
+- **Offers:** Enterprise AI meeting transcription, speaker-diarized minutes, and cross-meeting Q&A with timestamped citations for teams.
+- **Access:** Streamable HTTP endpoint `https://api.mocomoco.ai/mcp/read-only` (OAuth 2.1 / Bearer token). Official MCP Registry: `ai.mocomoco/mocovoice`.
+
+#### [LiveWhisper](https://livewhisper.mocomoco.ai)
+
+- **Offers:** Zero-retention real-time live microphone & speech-to-text MCP server built exclusively for Meta Muse (RAM-only 15-min TTL, no server disk storage, 60 min/mo free).
+- **Access:** Streamable HTTP endpoint `https://livewhisper.mocomoco.ai/mcp/read-only` (OAuth 2.1 + PKCE + DCR for Meta Muse). Official MCP Registry: `ai.mocomoco/livewhisper`.
+
 #### [DialMCP](https://dialmcp.com)
 
 - **Offers:** Let AI agents place real phone calls from your own SMS-verified number, with transcripts, recordings, and structured outcomes (US & Canada)
