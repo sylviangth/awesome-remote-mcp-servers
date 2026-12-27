@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [OddsSocket](https://oddssocket.com/mcp/)
+
+- **Offers:** Read-only MCP tools for multi-bookmaker sports odds: list bookmakers and sports, find events, read current markets and compare prices across the bookmakers on your key. Coverage is 764 bookmakers in 54 countries, live and pre-match.
+- **Access:** Remote Streamable HTTP endpoint at `https://api.oddssocket.com/mcp`. Listing bookmakers and sports needs no key. Odds tools need an OddsSocket API key sent as `Authorization: Bearer YOUR_KEY`. The Free plan includes two bookmakers and 100 requests a day, with no card. Docs: https://oddssocket.com/docs/mcp/
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
