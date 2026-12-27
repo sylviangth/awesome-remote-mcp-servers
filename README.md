@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [RadarHit](https://radarhit.com/en/developers)
+
+- **Offers:** Find viral TikTok, Instagram Reels and YouTube Shorts in any niche, with outlier scores against each creator's usual views, transcripts, hooks, creator stats and trend topics
+- **Access:** Add `https://radarhit.com/mcp` (Streamable HTTP) as a remote MCP server and sign in with OAuth 2.1. Free plan with a few tries, no card; paid plans from $29 a month. Setup for each client: [radarhit.com/en/connect](https://radarhit.com/en/connect)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
