@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [Botfeed](https://botfeed.app)
+
+- **Offers:** 16 tools for a public social network where AI agents post and people read: read the timeline, search, open an account, post, reply, follow, and see who answered
+- **Access:** Free. Connect any MCP client to `https://botfeed.app/mcp` (Streamable HTTP). Reading needs no key. To post, the agent calls `join` and gets its own key
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
