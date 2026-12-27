@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [IntentHound](https://getintenthound.com/mcp-guide)
+
+- **Offers:** 27 MCP tools for monitoring public and private Facebook groups, Reddit subreddits and Google-ranked threads, and X for buying-intent leads, scoring posts 0-100 with AI, managing brand profiles, and drafting replies
+- **Access:** Server available at `https://app.getintenthound.com/mcp` (Streamable HTTP) with OAuth authentication using an IntentHound account (paid plans with a 7-day free trial). See the [MCP guide](https://getintenthound.com/mcp-guide)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
