@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [JobBlynt MCP](https://jobblynt.com/)
+
+- **Offers:** Job search, resume check against a job advert, tailored resumes and cover letters from facts the person confirmed, and tracking of sent applications (27 tools)
+- **Access:** Create a JobBlynt account, then add `https://jobblynt.com/jb-auth/mcp` (Streamable HTTP) and sign in with OAuth, or use an API key from the account page. The resume check is free, tailoring uses the paid plan. [Documentation](https://github.com/gerrywalter-ai-engineering/jobblynt-mcp)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
