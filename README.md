@@ -107,6 +107,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Agents can search and get task-based recommendations across MCP servers, agent skills, plugins, agents, prompts and rules, with repository and compatibility evidence. Read-only tools: `recommend_resources`, `search_resources`, `get_resource`.
 - **Access:** No authentication required. Use the server URL directly: `https://mcpcharts.com/mcp`
 
+#### [Agent Native Registry](https://agentnativeregistry.com/mcp)
+
+- **Offers:** Meta-MCP discovery index across 1,450+ software APIs and physical-commerce vendors with 1,300+ verified first-party MCP server endpoints, `llms.txt` docs, OpenAPI specs, onboarding friction warnings, stack recommendations (`recommend_stack`, `recommend_tools`), and live deterministic URL auditing (`audit_tool_url`).
+- **Access:** Free public Streamable HTTP endpoint at `https://agentnativeregistry.com/api/mcp`; no account or API key required. Claude Code: `claude mcp add --transport http agent-native-registry https://agentnativeregistry.com/api/mcp`. Open-source standard & stdio bridge: [github.com/cushmachine/anr-standard](https://github.com/cushmachine/anr-standard)
+
 #### [Supermachine Public MCP Servers](https://supermachine.ai/public-mcp-servers)
 
 - **Offers:** Access to 3939+ public MCP servers by spinning up virtual machines that run these MCP servers with minimal configuration
