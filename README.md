@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [Lure3D MCP](https://www.lure3d.com/en/ai/)
+
+- **Offers:** Create 3D fishing lure drafts, compare weight and buoyancy estimates, and save a chosen version for editing in the browser.
+- **Access:** Connect to `https://www.lure3d.com/mcp` using Streamable HTTP and sign in with a Lure3D account via OAuth. Free during beta, with usage limits.
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
