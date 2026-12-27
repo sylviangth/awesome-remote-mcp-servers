@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [TranscriptFeed](https://transcriptfeed.com/mcp-guide)
+
+- **Offers:** 9 read-only YouTube tools returning transcripts (JSON, Markdown, SRT, text, chapter-aware RAG chunks), batch extraction, video metadata, playlists, filtered search, comments, and 0-credit RSS polling
+- **Access:** Streamable HTTP at `https://transcriptfeed.com/mcp` (`protocolVersion: 2025-03-26`). `initialize` and `tools/list` are public; `tools/call` requires `Authorization: Bearer` or `X-API-Key`. Sign up at [transcriptfeed.com/sign-up](https://transcriptfeed.com/sign-up) for 100 free trial credits (90 days, no card); non-expiring PAYG packs start from $0.90/1K
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
