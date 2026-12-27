@@ -1,0 +1,10 @@
+name = "MartLLM"
+vendor = "MartLLM"
+endpoint = "https://api.martllm.com/mcp"
+transport = "streamable-http"
+auth = "api-key"
+docs_url = "https://martllm.com/docs/mcp"
+category = "design"
+blurb = "Lists models, prices a request, and makes images or videos on MartLLM's marketplace."
+official = true
+maintainer = false
