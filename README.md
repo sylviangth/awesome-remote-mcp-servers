@@ -1222,7 +1222,7 @@ See MindPal agents use other hosted MCP servers:
 
 #### [Chroma Audio](https://haidood.github.io/chroma-release/)
 
-- **Offers:** Search 24 native 64-bit Windows VST3/VST2 audio plugins (2 free forever), recommend DAW signal chains, calculate bundle quotes, and verify SHA-256 checksums across 6 read-only tools
+- **Offers:** Search 25 native Windows VST3/VST2 plugins and 12 Universal macOS AUv2/VST3 builds (5 permanently free, $5 Indie Mix Pack, $15 Complete Suite, zero iLok), recommend DAW signal chains, calculate bundle quotes, and verify SHA-256 checksums across 9 read-only tools
 - **Access:** Public Streamable HTTP endpoint at `https://chroma-cdn.chromaaudio.workers.dev/mcp` with no authentication or API key required. Also available as an MIT stdio bridge at [haidood/chroma-audio-mcp](https://github.com/haidood/chroma-audio-mcp) and listed in the official MCP Registry as `io.github.haidood/chroma-audio-mcp`
 
 ### Payments & Commerce
