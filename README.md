@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [Hadj Studio n8n Workflow Security Auditor (Apify MCP)](https://apify.com/hadj_studio/n8n-workflow-json-auditor)
+
+- **Offers:** Enterprise Remote MCP server on Apify for auditing n8n workflow JSON files for security vulnerabilities, hardcoded credentials, error-handling gaps, and production readiness, backed by self-hosted zero-data-retention automation architectures.
+- **Access:** API Key (Apify API Token / Remote MCP). Actor endpoint: https://apify.com/hadj_studio/n8n-workflow-json-auditor | Provider profile: https://apify.com/hadj_studio | Docs & repository: https://github.com/hadjsaidaissa8-ctrl/hadj-studio-automation-kit
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
