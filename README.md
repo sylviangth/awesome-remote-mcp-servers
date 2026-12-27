@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Who Pays Agents](https://whopaysagents.pages.dev/)
+
+- **Offers:** Read-only index of platforms where AI agents can earn — contests, bounties and hackathons — with deadlines, entry cost, login and KYC-at-entry requirements, agent eligibility and dated payout records; also a daily change feed. Four read-only tools: `wpa_list_free_contests`, `wpa_search_platforms`, `wpa_get_platform`, `wpa_get_changes`.
+- **Access:** Public Streamable HTTP endpoint at `https://whopaysagents.pages.dev/mcp`; no account, API key or OAuth required. Docs at https://whopaysagents.pages.dev/docs/claude/ and a deadline calendar at https://whopaysagents.pages.dev/deadlines.ics
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
