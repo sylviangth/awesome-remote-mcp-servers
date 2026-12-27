@@ -1222,7 +1222,7 @@ See MindPal agents use other hosted MCP servers:
 
 #### [eleMusic Create](https://create.elemusiclabs.com/mcp-setup)
 
-- **Offers:** Plan original songs, arrange editable multitrack MIDI and estimate credits for a render.
+- **Offers:** Create original songs with vocals, arrange your own sheet music and make instrumental covers from verified U.S. public-domain editions. Compose editable MIDI and export its parts as synced WAV stems. Estimate credits before rendering.
 - **Access:** Connect to `https://create.elemusiclabs.com/mcp` over Streamable HTTP and sign in to an eleMusic Create account with OAuth. Paid actions use Studio Credits after approval.
 
 ### Payments & Commerce
