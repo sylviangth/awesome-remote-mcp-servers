@@ -2,11 +2,11 @@
 
 A curated list of remote Model Context Protocol (MCP) Servers accessible via a simple URL endpoint.
 
-🚀 <!-- MCP_COUNT -->**259 MCP servers**<!-- /MCP_COUNT --> 🔥 ready for instant integration!
+🚀 <!-- MCP_COUNT -->**260 MCP servers**<!-- /MCP_COUNT --> 🔥 ready for instant integration!
 
 <div align="center">
 
-![MCP Servers](https://img.shields.io/badge/MCP%20Servers-259-brightgreen?style=for-the-badge&logo=server&logoColor=white)
+![MCP Servers](https://img.shields.io/badge/MCP%20Servers-260-brightgreen?style=for-the-badge&logo=server&logoColor=white)
 ![Categories](https://img.shields.io/badge/Categories-13-blue?style=for-the-badge&logo=folder&logoColor=white)
 ![Zero Setup](https://img.shields.io/badge/Zero%20Setup-✅-success?style=for-the-badge&logo=rocket&logoColor=white)
 ![Instant Integration](https://img.shields.io/badge/Instant%20Integration-⚡-yellow?style=for-the-badge&logo=zap&logoColor=white)
@@ -1283,6 +1283,11 @@ See MindPal agents use other hosted MCP servers:
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
 ### Finance & Crypto
+
+#### [PlatformDTC](https://platformdtc.com/agents/connect-your-own-agent)
+
+- **Offers:** Hosted MCP server for a direct-to-consumer store: manage products, orders, customers, discounts, subscriptions, payments, shipping, ads, emails and reports. No plan fee; 2.9% + $0.30 per card sale.
+- **Access:** Add `https://api.platformdtc.com/mcp` (Streamable HTTP) to your MCP client and sign in with OAuth 2.1 to choose a store and approve scopes. Docs: https://platformdtc.com/agents/connect-your-own-agent
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
 
