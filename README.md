@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [Cosend MCP](https://cosend.app/mcp)
+
+- **Offers:** Reading and answering customer chats on WhatsApp, Instagram, Telegram and 6 more channels, plus campaigns, message templates, contacts and automations. More than 180 tools.
+- **Access:** Add `https://mcp.cosend.app/mcp` as a remote server (Streamable HTTP) and sign in with a Cosend account over OAuth. Free plan, paid plans from $14.95/month.
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
