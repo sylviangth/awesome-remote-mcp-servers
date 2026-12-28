@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [Dropify](https://dropify.cloud/openapi.json)
+
+- **Offers:** Restocks, new drops, prices and stock by size across official artist and brand merch stores. Read-only tools.
+- **Access:** Add `https://production.dropify.cloud/api/v1/mcp` (Streamable HTTP) with a Bearer token, included with Dropify All Access (paid once). A local [stdio server](https://github.com/xozxro/dropify-mcp) has brand lookups with no token.
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
