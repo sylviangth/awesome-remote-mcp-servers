@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [T-Compare Telehealth Prices](https://www.t-compare.com/data)
+
+- **Offers:** Verified cash prices for 54 US telehealth clinics across TRT, enclomiphene, sermorelin and GLP-1 (114 treatment rows), with tools to compare clinics by category, budget and state, look up medication prices, and check FDA and DEA telehealth rules. Dataset is CC BY 4.0 (DOI 10.5281/zenodo.25399713)
+- **Access:** Free public endpoint at `https://www.t-compare.com/api/mcp` (Streamable HTTP); no account or API key required. Docs at https://www.t-compare.com/data
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
