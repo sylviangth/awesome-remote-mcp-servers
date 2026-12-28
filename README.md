@@ -991,6 +991,10 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [IPtorch Patent Search MCP](https://iptorch.com/free-patent-search-connector)
+- **Endpoint:** `https://iptorch.com/mcp/open` (Streamable HTTP, no API key required)
+- **Description:** Free mechanical prior-art search across 6.2M combined US utility grants (1976+) and European patent publications (1978+).
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
