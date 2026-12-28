@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [VergabeMeister](https://vergabemeister.de)
+
+- **Offers:** Search German and EU public tenders, check whether one fits your company, record requirements and deadlines with quotes, prepare forms and the ESPD, and check what is missing before submission. It does not submit bids
+- **Access:** Server available at `https://mcp.vergabemeister.de/mcp` (Streamable HTTP) with OAuth sign-in to a VergabeMeister account; free plan (1 active case, 3 document fetches a month), then 49 € and 149 € a month net. Also in the official MCP Registry as `de.vergabemeister/vergabemeister`
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
