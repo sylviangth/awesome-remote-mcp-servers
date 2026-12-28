@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [MealPrepFinder True Cost](https://mealprepfinder.com/mcp/)
+
+- **Offers:** 6 read-only tools for all-in US meal delivery True Cost pricing (shipping and mandatory fees included across 54 verified brands), cook-vs-buy break-even math, and 655 food services and meal planning apps under CC BY 4.0.
+- **Access:** Connect any MCP client to `https://mealprepfinder.com/mcp` (Streamable HTTP on Cloudflare Edge, free, no API key or OAuth required). Docs at https://mealprepfinder.com/mcp/ and official MCP Registry `com.mealprepfinder/true-cost-mcp`.
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
