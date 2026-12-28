@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Sidechair](https://sidechair.trading/mcp)
+
+- **Offers:** Read-only tools for trading education: recent price bars, daily options levels (call wall, put wall, gamma flip), a strategy library with rules and backtest results, lessons and a glossary. It cannot place orders.
+- **Access:** Connect to `https://sidechair.trading/edu-api/mcp` via Streamable HTTP with a Bearer key from a free Sidechair account (Settings, Create key). Free allows 100 calls a day. Repo: https://github.com/sidechairhq/sidechair-mcp
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
