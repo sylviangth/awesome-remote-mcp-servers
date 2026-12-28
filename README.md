@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [FDA Orange Book via Apify MCP](https://github.com/legion-factory/open-regulatory-datasets)
+
+- **Offers:** Query FDA Orange Book patents, exclusivity dates and calculated loss-of-exclusivity dates by product strength, ingredient or application number (tool `viktorov_aa/fda-orange-book`). Maintained by legion-factory; the MCP server is hosted by Apify
+- **Access:** Connect a Streamable HTTP MCP client to `https://mcp.apify.com?tools=viktorov_aa/fda-orange-book` and sign in to Apify with OAuth, or send an Apify API token as a Bearer token. Usage draws on Apify credit (pay per result). Docs: [FDA Orange Book via Apify MCP](https://github.com/legion-factory/open-regulatory-datasets#fda-orange-book-via-apify-mcp)
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
