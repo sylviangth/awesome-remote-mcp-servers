@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [RunsBy.ai](https://www.runsby.ai/mcp/)
+
+- **Offers:** 7 read-only tools for querying 244 tracked AI businesses, verified open-dashboard revenue vs. founder-reported MRR benchmarks, and RunsBy Autonomy Levels (A0 to A5) under CC BY 4.0.
+- **Access:** Connect any MCP client to `https://www.runsby.ai/mcp` (Streamable HTTP, free, no API key or OAuth required). Docs at https://www.runsby.ai/mcp/ and official MCP Registry `ai.runsby.www/runsby-mcp`.
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
