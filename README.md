@@ -806,7 +806,7 @@ See MindPal agents use other hosted MCP servers:
 
 #### [Chime Scheduler](https://schedule.getchime.co/?utm_source=gh-sylviangth-awesome-remote-mcp-servers&utm_medium=directory&utm_campaign=scheduler_listings)
 
-- **Offers:** Schedule, publish, edit, and cancel social posts on 18 networks (LinkedIn, X, Facebook Pages, Instagram, Threads, YouTube, Pinterest, Google Business Profile, Bluesky, Mastodon, WordPress, Hashnode, Dev.to, Slack, Discord, Telegram, Nostr, and Lemmy), with Instagram Reels, carousels and Stories, threads, polls, images, and video, and one post to several networks and accounts
+- **Offers:** Schedule, publish, edit, and cancel social posts on 20 networks (LinkedIn, X, Facebook Pages, Instagram, Threads, TikTok, YouTube, Pinterest, Google Business Profile, Bluesky, Mastodon, WordPress, Ghost, Hashnode, Dev.to, Slack, Discord, Telegram, Nostr, and Lemmy), with Instagram Reels, carousels and Stories, threads, polls, images, and video, and one post to several networks and accounts
 - **Access:** Add `https://schedule.getchime.co/mcp` (Streamable HTTP) to your MCP client and sign in with OAuth 2.1; no API key and nothing to install. Free with no channel limit, trial, or card; the exception is X, at 5 cents a post or 75 cents with a link
 
 ### Search & Data Extraction
