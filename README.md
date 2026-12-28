@@ -993,7 +993,7 @@ See MindPal agents use other hosted MCP servers:
 
 #### [IPtorch Patent Search MCP](https://iptorch.com/free-patent-search-connector)
 - **Endpoint:** `https://iptorch.com/mcp/open` (Streamable HTTP, no API key required)
-- **Description:** Free mechanical prior-art search across 7.2M combined US utility grants (1976+) and European patent publications (1978+).
+- **Description:** Free mechanical prior-art search across 6.2M combined US utility grants (1976+) and European patent publications (1978+).
 
 ### Communication & Collaboration
 
