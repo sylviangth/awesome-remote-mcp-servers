@@ -582,6 +582,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 18 tools to list, search, add, edit and practise words in the user's own Lexpad vocabulary notebook; quiz answers given in chat are recorded as practice and move each word's review schedule. Free on every Lexpad plan within fair-use limits
 - **Access:** Add `https://api.lexpad.app/mcp` as a custom connector in ChatGPT or Claude (or `claude mcp add --transport http lexpad https://api.lexpad.app/mcp`) and approve on a Lexpad page (OAuth 2.1 with PKCE); needs a free Lexpad account
 
+#### [Linnex](https://linnex.io/documentation/en/mcp/)
+
+- **Offers:** Search documents by meaning, compare a contract clause with a dated project decision and cite both sources.
+- **Access:** Add `https://linnex.io/mcp` over Streamable HTTP, sign in with a Linnex account using OAuth with PKCE and select a collection and memory bank. Workspace permissions and plan limits apply.
+
 ### Marketing & CRM
 
 #### [datavessel MCP](https://datavessel.io/mcp)
