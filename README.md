@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Appcanto MCP](https://appcanto.com/en)
+
+- **Offers:** Unified mobile app revenue, downloads, payouts, and analytics across App Store Connect, Google Play, AdMob, AdSense, and GA4 through 21 tools (12 read-only Finance and 9 workspace Admin).
+- **Access:** Hosted Streamable HTTP endpoint at `https://api.appcanto.com/mcp` using Personal Bearer token authentication (`act_...`). Free tier supports 1 app. Docs and client configs: https://github.com/Younkyum/appcanto-mcp
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
