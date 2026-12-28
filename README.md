@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Управляй AI - MCP-сервер для ИИ-агентов](https://smitc.ru/upravlyai)
+
+- **Offers:** MCP server for Bitrix24. An AI agent reads CRM records, tasks, chats, open lines and Disk files, and creates or updates records and tasks within the rights of the employee and the permissions set in the app. The app keeps a history of agent requests.
+- **Access:** Install the app from Bitrix24 Market (https://www.bitrix24.ru/apps/app/smitc.upravlyay_ai/), add `https://mcp.upravlyai-ai.ru/mcp` to an AI client that supports remote MCP servers, and sign in with OAuth 2.1. A personal connection link issued in the app can also be used. Free start. Documentation: https://github.com/sm-devstudio/upravlyay-ai-mcp
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
