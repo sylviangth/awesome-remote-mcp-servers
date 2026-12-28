@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Morse Feed](https://morsefeed.com/mcp-social-media-posting)
+
+- **Offers:** Drafting, cross-posting and scheduling social posts to 10 networks (Instagram, Facebook, Threads, TikTok, YouTube, LinkedIn, Pinterest, Bluesky, Mastodon, Discord) plus X, and reading and replying to comments through a Social Inbox. Bots are draft-only by default; scheduling and replies need the owner's explicit permission
+- **Access:** Streamable HTTP endpoint at `https://morsefeed.com/api/mcp` with OAuth 2.1 or a Bearer bot key created at https://morsefeed.com/bots/mine. Listed in the Official MCP Registry as `com.morsefeed/morse-feed`. Setup: https://github.com/smocke20-lab/morse-feed-mcp
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
