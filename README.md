@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [EveryNurseJob](https://everynursejob.com/api-docs/)
+
+- **Offers:** Search open US nursing and healthcare jobs from employers' career sites by specialty, shift, distance, listed pay, license, and new-graduate eligibility, read job details, and compare openings (`search_jobs`, `get_job`, `get_filters`, `show_job_cards`)
+- **Access:** Free public read-only Streamable HTTP endpoint at `https://everynursejob.com/mcp`; no account or API key required. Docs at [everynursejob.com/api-docs/](https://everynursejob.com/api-docs/)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
