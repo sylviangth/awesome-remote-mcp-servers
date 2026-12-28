@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [Electric Peace](https://electricpeace.xyz/agents)
+
+- **Offers:** Tools to list products and live prices, create Stripe Checkout orders for custom art QR codes, animated GIFs, avatars and YouTube thumbnails, and check order status
+- **Access:** No sign up or API key. Add `https://electricpeace.xyz/mcp` (Streamable HTTP) to an MCP client. Connecting is free; ordered products are paid on Stripe Checkout (art QR codes from $10, YouTube thumbnails from $5). Docs: https://github.com/electricpeace/electric-peace-mcp
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
