@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Analogues](https://analogues.com/ai-connector/)
+
+- **Offers:** Read-only end-of-day US market regime, 11 sector regimes, modelled dealer gamma flip/walls/pin and max pain levels (`SPX`, `SPY`, `QQQ`, `IWM`), and stock snapshots covering 168 US stocks and ETFs (Official MCP Registry: `com.analogues/market-research`). Analogues is a research and education tool and does not provide investment advice.
+- **Access:** Connect any MCP client to `https://analogues.com/app/api/mcp/public` via Streamable HTTP (JSON-RPC 2.0). Free public tier with no account or API key required; optional paid web terminal plans. Docs: https://analogues.com/ai-connector/
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
