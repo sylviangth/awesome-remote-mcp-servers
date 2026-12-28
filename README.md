@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [SecBot](https://secbot.trade/agents)
+
+- **Offers:** 42 read-only tools for US stocks: SEC filings, insider trades, 13F holdings, congressional trades, lobbying, FDA dates and analyst ratings (closed-source hosted service)
+- **Access:** Connect to `https://secbot.trade/mcp` via Streamable HTTP and sign in with OAuth 2.1; free account for life (25 credits a month), paid plans for more
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
