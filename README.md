@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [eleMusic Create](https://create.elemusiclabs.com/mcp-setup)
+
+- **Offers:** Create original songs with vocals, plan bulk catalogs of 2 to 500 distinct originals, arrange your own sheet music and render editable MIDI parts as synced WAV stems. With an eligible U.S. account, make instrumental covers of verified public-domain scores or add vocals to supported English editions after reviewing the lyrics. Estimate credits before rendering.
+- **Access:** Connect to `https://create.elemusiclabs.com/mcp` over Streamable HTTP and sign in to an eleMusic Create account with OAuth. Paid actions use Studio Credits after approval.
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
