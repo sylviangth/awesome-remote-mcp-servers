@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [DPF Commerce](https://dpfcommerce.com/)
+
+- **Offers:** Synthetic datasets for ETL regression tests, free CSV and Parquet samples with expected results, and custom data estimates and quotes.
+- **Access:** Connect to `https://api.dpfcommerce.com/mcp` (Streamable HTTP) without an API key. Fixed datasets start at 2.99 USDC on Base. Optional x402 purchases outside MCP require a DPF Bearer token and order nonce. [Documentation](https://dpfcommerce.com/mcp/)
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
