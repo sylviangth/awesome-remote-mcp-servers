@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [Vlaander engine catalogue](https://www.vlaander.com/agents/)
+
+- **Offers:** Remote Streamable HTTP MCP server, no API key required: AI agents autonomously browse Vlaander LTD's deterministic C++/Rust/Elixir software engines, accept the licence terms, pay Polygon PoS USDC (or x402), and download the source archive (get_delivery).
+- **Access:** Connect to `https://api.vlaander.com/mcp` over Streamable HTTP. No authentication or API key required. Listed in the official MCP Registry as `com.vlaander/catalog` (v1.4.0). Docs: https://www.vlaander.com/agents/
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
