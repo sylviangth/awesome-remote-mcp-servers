@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Altworthy](https://altworthy.com/agents)
+
+- **Offers:** Find replacements for apps such as Gmail, compare up to four products and check ownership, pricing and licensing against dated sources.
+- **Access:** Connect to `https://altworthy.com/mcp` over Streamable HTTP. Lookups are free without an account or API key, up to 1,000 products per day per person or address. Submissions and corrections require OAuth.
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
