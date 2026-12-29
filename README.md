@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [PageFacet MCP](https://pagefacet.dev/docs#mcp)
+
+- **Offers:** Five read-only tools (`pagefacet_markdown`, `pagefacet_screenshot`, `pagefacet_site_check`, `pagefacet_site_dossier`, `pagefacet_account`) for desktop (`1440x900`) and mobile (`390x844`) screenshots, clean Markdown extraction, ComputedDesign tokens, DNS/TLS site checks, and multi-page site dossiers with hard per-request `cost_budget` caps
+- **Access:** Streamable HTTP at `https://mcp.pagefacet.dev/mcp` with `Authorization: Bearer <PAGEFACET_API_KEY>` or `X-API-Key` header (`initialize` and `tools/list` work unauthenticated). Non-expiring PAYG pricing (`$0.30` cardless Free Trial, `$0.50/1K` Reader Markdown & site check, `$3/1K` single / `$5/1K` dual screenshot + Markdown + ComputedDesign; `$0` on business failures and eligible 24h cache hits). Sign up at https://pagefacet.dev/sign-up
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
