@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [Voice Infra](https://docs.miraiminds.co/connect-claude-chatgpt)
+
+- **Offers:** Build and test AI phone agents in 10 Indian languages, plan and run outbound calling campaigns, and read call transcripts. Actions that ring people or spend credit wait for the user to confirm
+- **Access:** Add `https://console.voice.miraiminds.co/mcp` as a remote MCP server (Streamable HTTP) and sign in with OAuth using a work email. Signing in is free and new accounts get a sandbox; calls are paid ([pricing](https://voice.miraiminds.co/pricing)). In the official MCP Registry as `co.miraiminds.voice/voice-infra`
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
