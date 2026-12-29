@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [WhatFliesWhere](https://whatflieswhere.com/mcp)
+
+- **Offers:** Answers which airlines fly between two places, with days, times and aircraft, and lists an airport's destinations, an airline's routes, and routes that start or end soon.
+- **Access:** Connect to `https://mcp.whatflieswhere.com/mcp` using Streamable HTTP. Free, no account or API key required.
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
