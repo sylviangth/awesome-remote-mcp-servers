@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [UAE FineShield](https://fineshield.bizhacksdaily.com)
+
+- **Offers:** Bilingual (English/Arabic) UAE 2027 e-invoicing readiness checks for SMEs, plus separate Saudi Arabia ZATCA Phase 2 wave checks. Free quick checks; full readiness reports cost $0.05 USDC per call via x402 on Base. Informational readiness check only, not legal or tax advice.
+- **Access:** Streamable HTTP endpoint, no auth: `https://fineshield.bizhacksdaily.com/mcp`. Docs: https://fineshield.bizhacksdaily.com/llms.txt
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
