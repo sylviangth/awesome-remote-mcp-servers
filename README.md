@@ -994,7 +994,7 @@ See MindPal agents use other hosted MCP servers:
 #### [Hackobar](https://hackobar.com/pro)
 
 - **Offers:** Daily and weekly AI news briefs, source and audience filters, and custom digests with links to original coverage.
-- **Access:** [Connect through ChatGPT](https://github.com/janag0uda/hackobar-mcp#connect-in-chatgpt) using OAuth. The [hosted endpoint](https://hackobar-chatgpt-plugin.satya-3bf.workers.dev/v2/mcp) currently supports ChatGPT only. Pro costs US$5/month after a seven-day trial for new subscribers with a payment method.
+- **Access:** [Connect through ChatGPT](https://github.com/janag0uda/hackobar-mcp#connect-in-chatgpt) using OAuth. The hosted endpoint `https://hackobar-chatgpt-plugin.satya-3bf.workers.dev/v2/mcp` currently supports ChatGPT only. Pro costs US$5/month after a seven-day trial for new subscribers with a payment method.
 
 ### Communication & Collaboration
 
