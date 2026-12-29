@@ -806,7 +806,7 @@ See MindPal agents use other hosted MCP servers:
 
 #### [AskSERP](https://askserp.com)
 
-- **Offers:** Read-only Google Search Console, Google Analytics 4 and Bing Webmaster data for AI assistants. Hosted, closed source.
+- **Offers:** Google Search Console, Google Analytics 4 and Bing Webmaster data for AI assistants; can submit sitemaps and page addresses when you ask. Hosted, closed source.
 - **Access:** Server available at `https://mcp.askserp.com/mcp` (Streamable HTTP) with OAuth and Google sign-in. 15 free lookups, then a paid plan. Google's review of the app is pending, so sign-in shows a warning page for now. Docs at https://askserp.com/docs
 
 ### Search & Data Extraction
