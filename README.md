@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Octobooks](https://octobooks.ai)
+
+- **Offers:** Accounting for companies and sole traders in the UK, Germany and Austria: read the books, propose and post entries under the rules the user sets, and upload receipts
+- **Access:** Connect to `https://mcp.octobooks.ai/octobooks/mcp` (Streamable HTTP) and sign in with OAuth 2.1 (scopes read, propose, upload). Requires an Octobooks account: 7 days free with no card, then paid plans from GBP 15 or EUR 19 a month ([pricing](https://octobooks.ai/pricing.html)). [Setup guide](https://octobooks.ai/help/connect-claude.html)
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
