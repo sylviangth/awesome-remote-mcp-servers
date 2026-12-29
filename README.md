@@ -1381,6 +1381,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Hosted service for making small personalized browser games from a sender's description of the recipient's habits, interests or inside jokes. Free use is within daily allowances. Optional subscriptions include more games and editing.
 - **Access:** Connect to `https://playablegift.com/mcp` over Streamable HTTP. No sign in is needed. See the [agent guide](https://playablegift.com/agents) for setup and tool details.
 
+#### [Libo](https://libokang.com/mcp/)
+
+- **Offers:** Cast Chinese astrology charts including BaZi and Zi Wei Dou Shu, check true solar time, and revisit saved charts and readings.
+- **Access:** Connect to `https://libo.libokang.com/mcp` over Streamable HTTP and sign in with Libo via OAuth. Chart calculations are free within rate limits. Readings use the account's quota and may consume points.
+
 ## Auto Counter
 
 This repository automatically tracks the number of MCP servers listed. The counter is updated automatically via GitHub Actions whenever the README is modified, or you can run the update scripts manually:
