@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Clickwise](https://partners.clickwise.net/developers/)
+
+- **Offers:** Find affiliate programs, get tracked links and browse merchant deals; with a publisher API key, search products by text or GTIN
+- **Access:** Server available at `https://partners.clickwise.net/api/v1/mcp` (Streamable HTTP). Program search, tracked links and deals work without an account; for product search, send the API key of a Clickwise publisher account in the `X-API-Key` header (see the developer docs)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
