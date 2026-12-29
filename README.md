@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Jerusalem Center (JCFA)](https://raily.jcfa.org/)
+
+- **Offers:** Search JCFA research on Israel and the Middle East and open the original sources (one read-only tool)
+- **Access:** Server available at `https://raily.jcfa.org/mcp` (Streamable HTTP) with OAuth sign-in. Free account
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
