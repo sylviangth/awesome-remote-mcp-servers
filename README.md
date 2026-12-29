@@ -1364,6 +1364,10 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [tokensto.cash](https://tokensto.cash)
+- **Offers:** Checks live AI API market prices and estimates the value of spare AI API credit, which sellers can sell for USDC on tokensto.cash
+- **Access:** Connect to https://tokensto.cash/mcp over Streamable HTTP; free, read-only, no sign-in
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
