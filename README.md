@@ -376,7 +376,7 @@ See MindPal agents use other hosted MCP servers:
 #### [All AI Data API](https://allai-api.allaihq.workers.dev/)
 
 - **Offers:** Hosted tools for documents, PDFs, codes and data (over 1,100 tools). Client configs + docs (MIT).
-- **Access:** Connect over streamable HTTP at https://allai-api.allaihq.workers.dev/mcp. No key to connect, or for the 3 free calls a day. After that, one-time prepaid credits or x402 in USDC on Base. No subscription.
+- **Access:** Connect over streamable HTTP at https://allai-api.allaihq.workers.dev/mcp. No key to connect, or for the 3 free calls a day. After that, one-time prepaid credits or x402 in USDC on Base.
 
 ### Developer Tools
 
