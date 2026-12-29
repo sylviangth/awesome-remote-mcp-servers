@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [ExhibitDay MCP](https://mcp.exhibitday.com/)
+
+- **Offers:** Trade show and conference planning for exhibitor teams: find and update events, tasks, booth services, staff travel, shipments, booth assets, budgets and ROI
+- **Access:** Server available at `https://mcp.exhibitday.com/mcp` (Streamable HTTP) with OAuth sign-in to your ExhibitDay account; no API key. Works on every plan, including the free one, with a daily number of AI actions for each plan
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
