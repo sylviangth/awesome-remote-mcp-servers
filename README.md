@@ -1381,6 +1381,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Hosted service for making small personalized browser games from a sender's description of the recipient's habits, interests or inside jokes. Free use is within daily allowances. Optional subscriptions include more games and editing.
 - **Access:** Connect to `https://playablegift.com/mcp` over Streamable HTTP. No sign in is needed. See the [agent guide](https://playablegift.com/agents) for setup and tool details.
 
+#### [Gameprijs.nl](https://gameprijs.nl)
+
+- **Offers:** Current prices of PC and console games, consoles, accessories and gift cards in the Netherlands, with the fees a shop adds at the checkout, and paid games that are free to claim right now. Read-only.
+- **Access:** Connect to `https://gameprijs.nl/mcp` over Streamable HTTP. No sign in or API key needed. Setup and tools are on the [developers page](https://gameprijs.nl/developers).
+
 ## Auto Counter
 
 This repository automatically tracks the number of MCP servers listed. The counter is updated automatically via GitHub Actions whenever the README is modified, or you can run the update scripts manually:
