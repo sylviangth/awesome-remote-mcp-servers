@@ -1381,6 +1381,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Hosted service for making small personalized browser games from a sender's description of the recipient's habits, interests or inside jokes. Free use is within daily allowances. Optional subscriptions include more games and editing.
 - **Access:** Connect to `https://playablegift.com/mcp` over Streamable HTTP. No sign in is needed. See the [agent guide](https://playablegift.com/agents) for setup and tool details.
 
+#### [SpriteAI MCP Server](https://spriteai.io/agents)
+
+- **Offers:** Generate 2D character frames, tilesets and interface assets, estimate credit use and export timed sprite sheets. Free and paid plans are available.
+- **Access:** Connect to `https://spriteai.io/api/mcp` via Streamable HTTP and authorize in the browser. Call `estimate_cost` before generation.
+
 ## Auto Counter
 
 This repository automatically tracks the number of MCP servers listed. The counter is updated automatically via GitHub Actions whenever the README is modified, or you can run the update scripts manually:
