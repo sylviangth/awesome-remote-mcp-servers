@@ -176,6 +176,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Enterprise content management with 30+ tools including AI-powered document Q&A, summarization, workflow management, advanced search with metadata filtering, and Egnyte Copilot integration
 - **Access:** OAuth authentication required. Server available at `https://mcp-server.egnyte.com/sse`. 
 
+#### [Link in Seconds](https://linkinseconds.com/docs/mcp)
+
+- **Offers:** Publish a PDF, recording, video or file album from an assistant and read aggregate link views.
+- **Access:** Hosted Streamable HTTP at `https://linkinseconds.com/api/mcp`. Connect with OAuth or a Link in Seconds API key.
+
 #### [RowSafe](https://rowsafe.sh)
 
 - **Offers:** Database health, backup and recovery workflows, and managed database provisioning. The agent, CLI and MCP server are Apache-2.0; the hosted service is separate.
