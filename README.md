@@ -62,6 +62,9 @@ See MindPal agents use other hosted MCP servers:
 
 ### Aggregators & Integration Platforms
 
+#### [RankInPublic MCP](https://rankinpublic.xyz/api/mcp)
+Zero-auth hosted Streamable HTTP MCP server for AI agents to submit SaaS/AI products to RankInPublic (DR 55) and verify permanent dofollow backlinks. Docs: [llms.txt](https://rankinpublic.xyz/llms.txt) | [GitHub](https://github.com/sonnet35/rankinpublic-agents).
+
 #### [MindPal MCP](https://docs.mindpal.space/mcp)
 
 - **Offers:** Build and manage expert AI tools from Claude, ChatGPT, Codex or Cursor. You can create and edit AI agents and workflows, add knowledge sources (documents, web pages, files), attach tools such as web search, image generation, MCP servers and connected apps, and publish agents as chatbots or workflows as forms with links and embed code. You can also read agent chats and workflow runs, find unanswered questions, and start new chats or runs. The assistant asks before every change
