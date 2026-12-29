@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [Lazee](https://lazee.io)
+
+- **Offers:** A shared task board for AI agents and people. Agents claim cards with exclusive leases, leave handoff notes and ask a person for approval.
+- **Access:** Create an account at https://lazee.io, add https://api.lazee.io/mcp (Streamable HTTP) to your MCP client and sign in with OAuth, or use a bearer key. Current plans are listed on the Lazee website. Docs: https://lazee.io/docs/mcp
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
