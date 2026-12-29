@@ -1392,6 +1392,7 @@ This repository automatically tracks the number of MCP servers listed. The count
 # Using Node.js
 node scripts/update-counter.js
 ```
+- [Shuka Price](https://shukaplanet.com/developers/mcp/) - Free read-only remote MCP server comparing ChatGPT Plus, Claude Pro and Gemini subscription prices across sellers, with sourced listings and verification dates. Endpoint: `https://shukaplanet.com/mcp` (no API key).
 
 ## Contributing
 
