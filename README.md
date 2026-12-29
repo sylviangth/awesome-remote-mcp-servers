@@ -147,6 +147,10 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** One remote MCP endpoint connecting AI agents (Codex, Claude Code, Cursor, ChatGPT, and other MCP clients) to 1,000+ apps and 400+ expert-built Skills, with shared Vault-protected credentials, cost preflight, and a full audit trail
 - **Access:** Sign in at [aident.ai](https://aident.ai), then connect MCP clients to `https://loadout.aident.ai/mcp` (streamable HTTP + OAuth). Setup prompt: `Follow https://aident.ai/SETUP.md`
 
+#### [AllowOnly](https://www.allowonly.com)
+
+- **Offers:** Privacy gateway providing scoped, read-filtered remote MCP access to connected apps (Gmail, Google Calendar, Google Drive, GitHub, Slack, Notion, and more) with field limits and outbound privacy rules.
+- **Access:** Sign in at [allowonly.com](https://www.allowonly.com), connect your apps and access profile, then connect MCP clients to `https://www.allowonly.com/mcp` (Streamable HTTP + OAuth 2.0 with PKCE S256 and Dynamic Client Registration).
 ### Cloud Platforms
 
 #### [FFxF MCP](https://ffxf.net/agents)
