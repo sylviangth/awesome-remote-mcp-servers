@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Turbolift Strength Standards](https://getturbolift.com/mcp/)
+
+- **Offers:** 4 stateless read-only tools for barbell 1RM estimates (Epley and Brzycki plus working-set tables), lb/kg per-side barbell plate loading, and OpenPowerlifting CC0 strength standards across 323,617 drug-tested raw adult lifters.
+- **Access:** Connect any MCP client to `https://getturbolift.com/mcp` (Streamable HTTP, free, zero authentication or API key required). Docs at https://getturbolift.com/mcp/ and Official MCP Registry `com.getturbolift/strength-standards-mcp`.
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
