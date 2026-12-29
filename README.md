@@ -1381,6 +1381,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Hosted service for making small personalized browser games from a sender's description of the recipient's habits, interests or inside jokes. Free use is within daily allowances. Optional subscriptions include more games and editing.
 - **Access:** Connect to `https://playablegift.com/mcp` over Streamable HTTP. No sign in is needed. See the [agent guide](https://playablegift.com/agents) for setup and tool details.
 
+#### [NY Latin Dance Directory](https://dance-directory.com/mcp/)
+
+- **Offers:** 4 stateless read-only tools for live approved NYC and Long Island salsa, bachata, cumbia, and merengue socials, club nights, classes, live music, and borough schedules in 12-hour US Eastern Time.
+- **Access:** Connect any MCP client to `https://dance-directory.com/mcp` (Streamable HTTP, free, zero authentication or API key required). Docs at https://dance-directory.com/mcp/, setup repo at https://github.com/TommyTurboTech/ny-latin-dance-mcp, and Official MCP Registry `com.dance-directory/nyc-latin-dance-mcp`.
+
 ## Auto Counter
 
 This repository automatically tracks the number of MCP servers listed. The counter is updated automatically via GitHub Actions whenever the README is modified, or you can run the update scripts manually:
