@@ -1364,6 +1364,12 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+
+#### [InvoApprove](https://invoapprove.eu/)
+
+- **Offers:** Validates incoming XRechnung, ZUGFeRD / Factur-X and Peppol BIS 3.0 invoices against EN 16931, checks EU VAT IDs and IBANs, and prepares invoice approval cards for Microsoft Teams.
+- **Access:** Connect to `https://invoapprove.eu/mcp` via Streamable HTTP. Anonymous access is limited to 30 requests/hour per IP; a free account or OAuth 2.1 and paid Pro plan raise the limits ([pricing](https://invoapprove.eu/pricing)). Docs: https://invoapprove.eu/docs
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
