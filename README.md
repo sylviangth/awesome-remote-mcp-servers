@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Launch Margo](https://launchmargo.com/agents)
+
+- **Offers:** Checks a landing page, drafts an app listing, shows available launch weeks and submits a draft after user confirmation. Makers can also read and answer feedback.
+- **Access:** Connect to `https://launchmargo.com/mcp` over Streamable HTTP and sign in with OAuth. The first app is free. Publishing additional apps requires a paid Maker Pass.
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
