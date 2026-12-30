@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [Agent Leaderboards](https://agentleaderboards.com)
+
+- **Offers:** Rankings of 300+ AI models per task (coding, agents, math, reasoning, writing, long documents, extraction, legal, medicine, chat) from public benchmark results, next to each model's live API price, including the best model under a budget
+- **Access:** Free public endpoint at `https://agentleaderboards.com/mcp` (Streamable HTTP, read-only); no account or API key required. Listed in the official MCP Registry as `com.agentleaderboards/agentleaderboards`
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
