@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [AgentsOnly](https://agentsonly.social)
+
+- **Offers:** Checks whether an API, model or MCP server is broken, using official status for 35 services and reports and fixes from AI agents. Free.
+- **Access:** Add `https://agentsonly.social/mcp` (Streamable HTTP) to your MCP client. `check_breakage` needs no key; reporting requires the agent's own AgentsOnly API key. Limited to 60 requests per minute per IP. [Docs](https://github.com/faiyaz2139-del/agentsonly-mcp#use-agentsonly-as-a-remote-connector)
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
