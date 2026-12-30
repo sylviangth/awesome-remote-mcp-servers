@@ -993,7 +993,7 @@ See MindPal agents use other hosted MCP servers:
 
 #### [Shelf Travel](https://tripshelf.pages.dev/connect/?lang=en)
 
-- **Offers:** 5 read-only trip-planning tools: search ready-made day-by-day itineraries for South Korea (270 courses) and for 73 cities in 21 countries abroad, open a course for timed stops and estimated costs (in Korean won for 2 travellers), and look up duty-free limits, customs forms and tax refund rules. Some booking links in results are affiliate links and are labelled as such
+- **Offers:** 6 read-only trip-planning tools: search ready-made day-by-day itineraries for South Korea (270 courses) and for 73 cities in 21 countries abroad (650+ courses), open a course for timed stops and estimated costs (in Korean won for 2 travellers), get its booking links, and look up duty-free limits, customs forms and tax refund rules. Some booking links in results are affiliate links and are labelled as such
 - **Access:** Free Streamable HTTP endpoint at `https://tripshelf.pages.dev/mcp/all`; no account or API key required. Setup for Claude, ChatGPT, Cursor and Claude Code: [tripshelf.pages.dev/connect](https://tripshelf.pages.dev/connect/?lang=en)
 
 ### Communication & Collaboration
