@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [识趣 Shiqu MCP](https://www.shiqu.net/mcp)
+
+- **Offers:** Read-only access to Chinese new-tech product rankings, product details, and site search; OAuth-authorized tools can draft and submit product listings.
+- **Access:** Public Streamable HTTP endpoint at `https://www.shiqu.net/api/mcp` with no token required for read-only tools; OAuth 2.1 or a `submit` bearer token is required for product drafting and submission. Documentation: https://www.shiqu.net/mcp
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
