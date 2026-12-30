@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Verpeak](https://verpeak.com/mcp-use-cases)
+
+- **Offers:** AI search visibility and citation optimization (GEO) metrics across 10 AI engines and 44 locales, factual and pricing claim verification against stored AI answers, fix pack generation, and 42 AI crawler crawlability audits
+- **Access:** Hosted remote MCP endpoint at `https://verpeak.com/api/mcp` (Streamable HTTP, Bearer token auth via Verpeak workspace API key). Agent integration docs at https://verpeak.com/SKILL.md
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
