@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [Gamelooks](https://gamelooks.dev/connect)
+
+- **Offers:** Lookup of how 5,867 published games handle interface, characters, maps, light and color, and 64 Three.js effects with code, tuned numbers and a check. All tools are read-only
+- **Access:** Streamable HTTP at `https://gamelooks.dev/mcp` with OAuth sign-in. A free account can search; opening games, effect code and art kits needs a paid plan (https://gamelooks.dev/pricing)
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
