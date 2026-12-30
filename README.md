@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [AceChange Agent API](https://www.acechange.io/ai-agents/)
+
+- **Offers:** Tools for crypto swaps, payouts, invoices, checkouts and payment links for AI agents; non-custodial, the agent signs every transfer with its own key
+- **Access:** Connect to `https://www.acechange.io/wp-json/acechange-agent/v1/mcp` via Streamable HTTP; call the `ace_register` tool to get a key and send it as `Authorization: Bearer <key_id>:<secret>`. The key is free; each swap returns a quote with the rate before the agent confirms
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
