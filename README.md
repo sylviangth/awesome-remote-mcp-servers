@@ -585,7 +585,7 @@ See MindPal agents use other hosted MCP servers:
 #### [RA Legal](https://ralegal.com.tr/tools/ai-assistant)
 
 - **Offers:** Turkish citizenship by investment: cost calculator, route comparison, document checklist and timeline check, with programme rules and guides from an Istanbul law firm
-- **Access:** Free Streamable HTTP endpoint at `https://mcp.ralegal.com.tr/mcp`; no sign-in or API key required
+- **Access:** Streamable HTTP endpoint at `https://mcp.ralegal.com.tr/mcp`; no sign-in or API key required
 
 ### Marketing & CRM
 
