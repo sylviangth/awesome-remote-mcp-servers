@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [HostPOP Stays](https://gethostpop.com/stays)
+
+- **Offers:** Read-only search of HostPOP Stays, a 50-state directory of direct-booking vacation rentals where guests book straight with independent hosts. Search by state, city, place, dates, and guests, or retrieve one listing. HostPOP does not charge booking fees.
+- **Access:** Add https://gethostpop.com/api/mcp/stays (Streamable HTTP), no authentication or sign-in required. Documentation: https://gethostpop.com/llms.txt
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
