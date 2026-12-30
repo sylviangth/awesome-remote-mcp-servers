@@ -1364,6 +1364,12 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [DeedArc MCP Server](https://deedarc.com/mcp/)
+
+- **Offers:** Hosted MCP access to UK company bridging-finance workflows. Three guest tools provide indicative quotes, verified contact details and scenario calculations. With OAuth sign-in and the relevant borrower or lender permissions, 17 additional tools support deal and file lookup, deal questions and chat, source opening, support messages and receipts, deal scenarios, intake and case-answer access and updates, deal status and updates, evidence checklists, proposal comparison, and sharing history. Exact live tool IDs: `get_indicative_quote`, `get_deedarc_contact`, `calculate_scenario`, `list_deals`, `list_deal_files`, `ask_deal`, `get_deal_chat`, `open_deal_source`, `prepare_support_message`, `get_support_receipt`, `calculate_deal_scenario`, `get_intake_answers`, `get_case_answers`, `save_intake_answers`, `save_case_answers`, `get_deal_status`, `list_deal_updates`, `get_evidence_checklist`, `compare_proposals`, and `get_sharing_history`. DeedArc is a broker, not a lender. Quotes and calculations are indicative.
+
+- **Access:** Streamable HTTP at `https://mcp.deedarc.com/mcp`. Three tools are available to guests. The remaining 17 require OAuth, a DeedArc account, and the relevant permissions. Setup and permissions: https://deedarc.com/mcp/.
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
