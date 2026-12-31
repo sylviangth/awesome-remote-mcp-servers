@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [Sealroom MCP](https://sealroom.com/docs/developer/mcp)
+
+- **Offers:** Share confidential documents through protected links, run data rooms, send files for signature, and see who read which page
+- **Access:** Add `https://mcp.sealroom.com/mcp` (Streamable HTTP) and sign in with OAuth 2.1 (dynamic client registration), or pass an API key. Paid: Business plan, with a 14-day trial and no card for new teams. Client configs: [sealroom/sealroom-mcp](https://github.com/sealroom/sealroom-mcp)
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
