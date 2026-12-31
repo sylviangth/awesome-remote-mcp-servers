@@ -1085,6 +1085,11 @@ See MindPal agents use other hosted MCP servers:
 
 ### Media & Content
 
+#### [ContentRoof](https://contentroof.com/mcp)
+
+- **Offers:** Generate finished narrated 1080p videos directly from chat or agents: 22 Editorial Explainer designs, 3D Animation films, real 3D science simulations, data stories, product films, and microdramas in 14 languages (plus publishing kits). Free tier includes 2 videos/month, no credit card; paid plans from $9/mo.
+- **Access:** Hosted Streamable HTTP endpoint at `https://contentroof.com/mcp` with OAuth 2.1 (PKCE + dynamic client registration) or Bearer Personal Access Key. Docs: https://contentroof.com/mcp
+
 #### [Pagelive MCP](https://pagelive.io/mcp)
 
 - **Offers:** Publish HTML built in chat as a private, view-tracked link, update it, list pages, read view stats, and read and answer comments
