@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [Vibe API Hub by Liquid Lotus Technologies](https://vibeapihub.com/agents/)
+
+- **Offers:** A hosted MCP server for AI teams that lists professional services, returns prices and quotes for the A2A Data Control Perimeter Audit and Deployment, and hands back a checkout link that a person confirms. Nothing is charged automatically.
+- **Access:** Connect to `https://vibeapihub.com/mcp` over Streamable HTTP. No authentication is needed for catalog, pricing and quotes. Paid services are confirmed by a person on the checkout page.
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
