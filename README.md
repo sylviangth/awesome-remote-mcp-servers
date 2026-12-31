@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [StableDomains](https://stabledomains.net/mcp?utm_source=awesome-remote-mcp-sylvian&utm_medium=directory&utm_campaign=100sales)
+
+- **Offers:** Remote MCP server from StableDomains, a domain registrar for people and AI agents. Tools to search, quote, register, renew, transfer and manage DNS for domains across 502 endings. Agents can pay in USDC on Base over x402, and people can pay by card or in crypto.
+- **Access:** Add https://stabledomains.net/api/mcp as a Streamable HTTP server. Search and quotes are available with no sign-in or key. Buying and managing domains needs OAuth 2.1 sign-in or a Bearer API key with a spend cap. Registering a domain requires payment. A no-login server is at https://stabledomains.net/api/mcp/discover.
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
