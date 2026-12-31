@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Praxis Agent](https://praxisai.legal)
+
+- **Offers:** Written answers to US public-law questions with links to the sources, court opinion search, and federal regulation text
+- **Access:** Server available at `https://praxisai.legal/a/public/mcp` (streamable). Sign in with OAuth, or send an `Authorization: Bearer <API_KEY>` header. Setup guide at https://praxisai.legal/a/public/connect
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
