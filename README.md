@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Picked Fairly Directory](https://pickedfairly.com/for-ai-agents)
+
+- **Offers:** Search a global directory of companies and software by keyword, category and country, retrieve listings by domain, list categories, and submit a business on behalf of its owner
+- **Access:** Free public Streamable HTTP endpoint at `https://pickedfairly.com/mcp`, no account or API key. [Documentation](https://pickedfairly.com/for-ai-agents)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
