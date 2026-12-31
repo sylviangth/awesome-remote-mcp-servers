@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [ROAZ](https://roaz.app/mcp)
+
+- **Offers:** Read-only Meta Ads and Google Ads analytics. Talk to campaigns, ads, and keywords in plain English and see what to scale, fix, or cut.
+- **Access:** Remote Streamable HTTP endpoint at `https://roaz.app/api/mcp` with OAuth 2.1. Docs: [roaz.app/mcp](https://roaz.app/mcp)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
