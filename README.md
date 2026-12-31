@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Lens & Vows](https://lensandvows.com/mcp)
+
+- **Offers:** Search wedding photographers in 28 countries by region, date, style and budget, compare prices by country, and read the rules for marrying legally abroad with six read-only tools
+- **Access:** Connect to `https://lensandvows.com/api/mcp` using Streamable HTTP; no account or API key is required
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
