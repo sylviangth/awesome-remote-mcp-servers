@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [LiveAPISec](https://liveapisec.com)
+
+- **Offers:** API security scans from AI agents: projects, scans, findings, CI verdict, compliance mapping and certificates (12 tools). Read-only by default; write tools require scope and opt-in
+- **Access:** Add `https://api.liveapisec.com/mcp` (Streamable HTTP) with your LiveAPISec developer API key as `Authorization: Bearer las_dev_...`, or run local stdio via `uvx --from liveapisec-mcp liveapisec-mcp`. Developer plan is free (read-only); Hacker/Ask modes are SaaS+ only. Docs: https://liveapisec.com/docs#mcp
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
