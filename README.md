@@ -1381,6 +1381,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Hosted service for making small personalized browser games from a sender's description of the recipient's habits, interests or inside jokes. Free use is within daily allowances. Optional subscriptions include more games and editing.
 - **Access:** Connect to `https://playablegift.com/mcp` over Streamable HTTP. No sign in is needed. See the [agent guide](https://playablegift.com/agents) for setup and tool details.
 
+#### [Vyom Vedic Astrology](https://vyomastro.com/connect/)
+
+- **Offers:** Vedic astrology calculations from the birth charts saved in your Vyom account: divisional charts, dasha periods, transits, yogas, Panchang, good days and festivals. Read-only.
+- **Access:** Connect to `https://mcp.myoracular.com/mcp` over Streamable HTTP and sign in with OAuth. Requires a Vyom account with a paid plan (60 or 150 calls a day).
+
 ## Auto Counter
 
 This repository automatically tracks the number of MCP servers listed. The counter is updated automatically via GitHub Actions whenever the README is modified, or you can run the update scripts manually:
