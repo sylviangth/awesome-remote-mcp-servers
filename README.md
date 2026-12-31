@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [Twistavo](https://twistavo.com/mcp)
+
+- **Offers:** Read-only price quotes from the Twistavo AI video studio: what replacing one to four people in an existing video costs for a given clip length, starting prices of its video and image models, model settings and presets. Eight tools; none starts a generation. Quotes are free; making videos in the studio is paid (plans from $3.99/month)
+- **Access:** Streamable HTTP endpoint at `https://twistavo.com/api/mcp`, no account or key needed. In the official MCP Registry as `com.twistavo/creative`. Setup steps: https://twistavo.com/mcp
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
