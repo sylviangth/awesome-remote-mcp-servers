@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Scale Sensor](https://scalesensor.com/mcp)
+
+- **Offers:** Answers about your App Store and Google Play apps: reviews and ratings, refund requests, revenue, ad spend and ROAS. It only reads your data and never changes anything in Scale Sensor.
+- **Access:** Connect to `https://core.scalesensor.com/mcp/read` (Streamable HTTP) and sign in with your Scale Sensor account (OAuth). There is a free plan and paid plans. Setup steps: https://scalesensor.com/mcp
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
