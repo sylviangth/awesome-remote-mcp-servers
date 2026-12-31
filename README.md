@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [WareRushAI MCP](https://warerushai.com)
+
+- **Offers:** European multichannel e-commerce, <200ms WMS, and 0% GMV commission B2B wholesale operations across 30+ webshops, 165 Mirakl marketplaces, 60+ EU parcel carriers (GLS, DPD, Packeta, Foxpost, DHL, FedEx, UPS), and an 18-language AI Photo Studio & Dynamic Repricer
+- **Access:** Official hosted Streamable HTTP MCP server (MCP Registry `com.warerushai/warerushai`) with OAuth 2.1 authentication; setup documentation at [gastom1987-prog/WareRushAI-Public](https://github.com/gastom1987-prog/WareRushAI-Public) (commercial SaaS with 0% GMV commission)
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
