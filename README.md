@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [Zipline](https://zipline.fast/docs/mcp)
+
+- **Offers:** List GitHub Actions runs on Zipline's hosted Linux runners, read job logs, rerun jobs or cancel runs, and check run time and cost
+- **Access:** Connect to `https://zipline.fast/mcp` (Streamable HTTP) and sign in with OAuth through GitHub. Requires a Zipline account; 12,000 runner vCPU-minutes a month are free, then $0.001 per vCPU-minute
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
