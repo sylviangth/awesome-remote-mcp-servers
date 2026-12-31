@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Mélange Yarns Patterns](https://patterns.melangeyarns.com/)
+
+- **Offers:** Find free knitting and crochet patterns by yarn and skill level. Read steps in seven languages.
+- **Access:** Free Streamable HTTP endpoint at `https://patterns.melangeyarns.com/mcp`. No account or API key required. [Setup instructions](https://github.com/rasat-io/melange-patterns-mcp).
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
