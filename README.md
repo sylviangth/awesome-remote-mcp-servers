@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [NeoMundi Measurement](https://github.com/neomundi-io/neomundi-measurement-mcp)
+
+- **Offers:** Retrieves behavioral measurements and identifies unavailable signals for an AI execution.
+- **Access:** Connect to `https://mcp.neomundi.org/mcp` with OAuth. Hosted measurement calls are subject to the service quota and billing policy. [Connection guide](https://github.com/neomundi-io/neomundi-measurement-mcp/blob/main/CHATGPT_CONNECTION_GUIDE.md).
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
