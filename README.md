@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Sponsor4Me](https://sponsor4me.app)
+
+- **Offers:** Influencer marketing guides, engagement rate and escrow fee calculators, and brand benchmarks, through 7 read-only tools
+- **Access:** Connect to `https://sponsor4me.app/api/mcp` over Streamable HTTP. No sign-in needed. Full account reports on sponsor4me.app are paid with credits. Docs: https://sponsor4me.app/mcp
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
