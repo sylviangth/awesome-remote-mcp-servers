@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Shelf Travel](https://tripshelf.pages.dev/connect/?lang=en)
+
+- **Offers:** 7 trip-planning tools: search ready-made day-by-day itineraries for South Korea (270 courses) and for 73 cities in 21 countries abroad (650+ courses), open a course for timed stops and estimated costs in Korean won, get its booking links, look up duty-free limits, customs forms and tax refund rules, and build a short link that opens an edited plan (`build_itinerary_link` saves only that plan; the other six tools are read-only). Some booking links in results are affiliate links and are labelled as such
+- **Access:** Free Streamable HTTP endpoint at `https://tripshelf.pages.dev/mcp/all`; no account or API key required. Setup for Claude, ChatGPT, Cursor and Claude Code: [tripshelf.pages.dev/connect](https://tripshelf.pages.dev/connect/?lang=en)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
