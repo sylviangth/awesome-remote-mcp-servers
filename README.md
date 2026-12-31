@@ -33,6 +33,7 @@ This repository showcases these plug-and-play MCP endpoints that can instantly e
 - 📊 [Data & Analytics](#data--analytics) - Data processing, analytics, and visualization
 - 🛠️ [Developer Tools](#developer-tools) - Tools for developers and software engineering
 - 🎮 [Gaming & Entertainment](#gaming--entertainment) - Games and entertainment experiences for AI agents
+- 🎓 [Education](#education) - Tools for teachers, schools and learning
 - 🧠 [Knowledge & Memory](#knowledge--memory) - Knowledge bases and vector databases
 - 🎯 [Marketing & CRM](#marketing--crm) - Marketing automation and customer management
 - 🔎 [Search & Data Extraction](#search--data-extraction) - Search engines and information retrieval
@@ -1380,6 +1381,13 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Hosted service for making small personalized browser games from a sender's description of the recipient's habits, interests or inside jokes. Free use is within daily allowances. Optional subscriptions include more games and editing.
 - **Access:** Connect to `https://playablegift.com/mcp` over Streamable HTTP. No sign in is needed. See the [agent guide](https://playablegift.com/agents) for setup and tool details.
+
+### Education
+
+#### [Examplary](https://examplary.ai/product/mcp)
+
+- **Offers:** Create tests and review results with your AI agent. Find, create and update tests, questions, practice spaces and results in Examplary, with your own permissions.
+- **Access:** Connect your AI agent to `https://mcp.examplary.ai` over Streamable HTTP and sign in with your Examplary account (OAuth 2.0). Personal API keys are also supported. See the [setup guide](https://examplary.ai/guides/integrations/ai-assistants).
 
 ## Auto Counter
 
