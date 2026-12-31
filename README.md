@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Telekoala](https://telekoala.com/en/assistants)
+
+- **Offers:** Search in a free, human-reviewed directory of public Telegram bots, channels, groups, sticker packs and emoji packs, with filters for type, topic and language
+- **Access:** Free, no login and no key. Add `https://telekoala.com/mcp` (Streamable HTTP) to your MCP client
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
