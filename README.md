@@ -624,6 +624,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Keyword research, SERP analysis, backlinks, rank tracking, site audits and AI search visibility for answer engine optimization (AEO).
 - **Access:** Connect to `https://www.agentseo.dev/mcp` over Streamable HTTP. Create an AgentSEO account and use your API key in the `x-api-key` header. Tool calls use credits. The starter plan includes 100 one-time credits, and paid plans start at $9/month.
 
+#### [Postbing](https://www.postbing.com/)
+
+- **Offers:** Done-for-you auto-blogging and programmatic SEO: plan, write, and publish articles to WordPress, Shopify, Webflow, Ghost, and Git-based sites.
+- **Access:** Remote MCP server at `https://www.postbing.com/mcp`. A paid plan is required for API, CLI, and MCP access. Local MCP is `npx postbing mcp`.
+
 #### [Distribution MCP](https://distribution.tech/docs)
 
 - **Offers:** Plan and run paid launch distribution on X: creators on sale by audience, all in price per post, campaign plans, approvals inside a spending mandate, proof and results
