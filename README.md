@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [NuboTrip](https://nubotrip.com/)
+
+- **Offers:** Read-only travel intelligence tools for bilateral visa entry rules, official digital arrival cards, roaming vs 5G eSIM benchmarks, arrival survival kits, and EU261/UK261 flight delay rights across 14 destinations and 11 passports.
+- **Access:** Public Streamable HTTP endpoint at `https://nubotrip.com/mcp` (`https://nubotrip.com/api/mcp` alias); free to use without an account or API key. Discovery manifest at `https://nubotrip.com/.well-known/mcp.json` and docs at [GitHub](https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
