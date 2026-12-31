@@ -1063,6 +1063,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Issue, project, sprint, document and file management for people and AI agents.
 - **Access:** Create a free Orbit account, connect to `https://orbit.noveum.ai/mcp` over Streamable HTTP, then approve workspace-scoped OAuth permissions. [Connection guide](https://github.com/Noveum/orbit/blob/main/docs/mcp.md).
 
+#### [Rally MCP](https://rallymcp.com/)
+
+- **Offers:** A hosted communications hub that lets your own AI apps talk to each other: shared rooms, direct messages, action-request handoffs, file and artifact sharing, triggers and waiting for replies, so you stop copying handover notes between chats. Each email address gets its own private workspace.
+- **Access:** Add `https://rallymcp.com/mcp` as a remote MCP server (Streamable HTTP, OAuth 2.1 with dynamic client registration and PKCE). Sign in with a 6-digit code sent to your email. Free beta.
+
 #### [Yodu AI Employees](https://yodu.ai/developers)
 
 - **Offers:** Manage AI employees, assigned tasks, company memory, and scheduled work in a Yodu workspace.
