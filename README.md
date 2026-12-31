@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [ZhiSheng Radar](https://aivipradar.com/mcp/)
+
+- **Offers:** Real-time AI subscription price comparison across 500+ verified stores (fees included), LLM API relay cost-per-dollar pricing across 60+ relays (with clone-cluster filtering), global official low-price region lookup, and official Codex, Claude & Gemini quota reset tracking via 5 tools.
+- **Access:** Public Streamable HTTP endpoint at `https://aivipradar.com/mcp` with no authentication or API key required. Free to connect in Claude Code, Cursor, VS Code, Antigravity, and OpenClaw. [Setup guide](https://aivipradar.com/mcp/)
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
