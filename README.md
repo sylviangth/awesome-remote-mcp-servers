@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [Tally by koromo](https://tally.koromo.io/developers)
+
+- **Offers:** Team spend and seats for GitHub Copilot, Cursor, Claude Code and the OpenAI API, seats unused for 30 days, Claude and ChatGPT rate limits, and budget caps
+- **Access:** Connect to `https://tally.koromo.io/api/mcp` (Streamable HTTP) and sign in with OAuth, or send `Authorization: Bearer <agent key>`. Requires a Tally account: 14-day free trial without a card, then from $99 a month
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
