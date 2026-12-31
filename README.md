@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [Tokino](https://tokino.ai/developers)
+
+- **Offers:** A free, dated saved check of whether AI recommends a local business, including the question tested, businesses named and next step; eight authenticated readers bring saved AI answers, cited sources, rival comparisons, Maps results, site findings, Google reviews and work awaiting action into the conversation
+- **Access:** Connect to `https://tokino.ai/mcp` (Streamable HTTP). The free business check needs no Tokino account or card. Saved-data readers use OAuth sign-in to a Tokino account with the Tokino plan, including during its 14 free days; the plan is $79/month
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
