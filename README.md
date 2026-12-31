@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [PG-SER Public Data Tools](https://pgser-x402-micro-apis.otcmgrove.workers.dev/)
+
+- **Offers:** Six read-only tools summarizing data from SEC, CFTC, NOAA National Weather Service, US Treasury, Frankfurter and EIA; general information only, not financial advice.
+- **Access:** Connect to `https://pgser-x402-micro-apis.otcmgrove.workers.dev/mcp` over Streamable HTTP; no account is needed. Listing tools is free; tool calls cost 0.01 to 0.03 USDC each on Base via x402. See the [documentation](https://pgser-x402-micro-apis.otcmgrove.workers.dev/openapi.json), [Terms](https://pgser-x402-micro-apis.otcmgrove.workers.dev/terms) and [Privacy Policy](https://pgser-x402-micro-apis.otcmgrove.workers.dev/privacy).
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
