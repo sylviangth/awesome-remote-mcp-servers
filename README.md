@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [Sailgrid](https://sailgrid.io/connect)
+
+- **Offers:** Read project briefs, find related tasks and update tasks and docs in a shared workspace when granted write access.
+- **Access:** Connect to `https://app.sailgrid.io/mcp` with OAuth and choose a workspace and read-only or read-write access. The free plan includes 100 agent calls per person per day. Unavailable in the EU and UK.
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
