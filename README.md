@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [PC LAB 24 Agent Workshop](https://mcp.pclab-24.com/)
+
+- **Offers:** Match AI coding agent failures to 34 troubleshooting checklists in English and Russian, including repeated fixes and conflicting edits.
+- **Access:** Connect to `https://mcp.pclab-24.com/mcp` via Streamable HTTP. Public troubleshooting is free without authentication. Optional paid services require separate confirmation.
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
