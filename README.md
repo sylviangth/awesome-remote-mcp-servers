@@ -1090,7 +1090,7 @@ See MindPal agents use other hosted MCP servers:
 
 #### [VOYGR PlaceCall](https://voygr.tech/placecall/)
 
-- **Offers:** Lets your AI agent call US businesses to book or cancel reservations and appointments, ask about hours, prices and availability, and get quotes. Gets through phone menus and hold, and returns the verified outcome and full transcript. First calls free
+- **Offers:** Lets your AI agent call businesses in the US, UK, Canada, Australia and 25+ more countries to book or cancel reservations and appointments, ask about hours, prices and availability, and get quotes. Gets through phone menus and hold, and returns the verified outcome and full transcript. First calls free
 - **Access:** Add `https://api.voygr.tech/mcp` (Streamable HTTP) as a remote MCP server and sign in with OAuth in the browser, or use a VOYGR API key. Setup: https://github.com/voygr-tech/placecall
 
 ### Media & Content
