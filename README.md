@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [wai](https://www.wellnessa-i.com/agents)
+
+- **Offers:** Information on wai, a clinic platform for notes, letters, referrals and front desk calls: what it does, plans and prices, security status, integrations and demo requests
+- **Access:** Remote endpoint at `https://www.wellnessa-i.com/api/mcp` (Streamable HTTP). No authentication required and free to use. wai itself is paid software
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
@@ -990,6 +995,11 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
+
+#### [The Wellness](https://www.thewellnesslondon.com/agents)
+
+- **Offers:** Private healthcare in London and 18 more cities: GP visits, blood tests, scans, IV drips and specialists with their fees, insurer recognition, a supplement shop, and a link where the person confirms on The Wellness website
+- **Access:** Remote endpoint at `https://www.thewellnesslondon.com/api/mcp` (Streamable HTTP). No authentication required and free to use. Appointments and products are paid
 
 ### Communication & Collaboration
 
