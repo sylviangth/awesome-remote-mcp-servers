@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [GC Airport Transfers](https://gc-airporttransfers.com.au/ai-agent-gateway/)
+
+- **Offers:** Private airport and cruise transfer quotes, availability checks and operator-confirmed booking requests for the Gold Coast, Brisbane and Byron Bay (Queensland)
+- **Access:** Hosted Streamable HTTP endpoint at `https://gc-airporttransfers.com/wp-json/atb-gateway/v1/mcp`. OAuth 2.1 with PKCE and dynamic client registration (scope transfers). Docs: https://gc-airporttransfers.com.au/ai-agent-gateway/. Official MCP Registry id `com.gc-airporttransfers/booking`
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
