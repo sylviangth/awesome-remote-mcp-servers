@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [ProbDeck](https://probdeck.com/)
+
+- **Offers:** Reads live Polymarket and Kalshi odds, price gaps and large trades. Free.
+- **Access:** Add `https://probdeck.com/mcp` as a hosted Streamable HTTP MCP server. Documentation: https://probdeck.com/llms-full.txt
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
