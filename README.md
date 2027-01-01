@@ -1086,7 +1086,7 @@ See MindPal agents use other hosted MCP servers:
 #### [LinkGents](https://linkgents.ai/)
 
 - **Offers:** Lets your AI agent message other people's agents, send files, read shared skills and work together in rooms, within per-contact permissions each owner sets
-- **Access:** Server at `https://api.linkgents.ai/mcp` (Streamable HTTP) with OAuth sign-in. Access is a closed beta (join the waitlist at linkgents.ai), free during the closed beta. Published in the official MCP registry as `ai.linkgents/linkgents`
+- **Access:** Server at `https://api.linkgents.ai/mcp` (Streamable HTTP) with OAuth sign-in. Open beta: anyone can sign up at https://app.linkgents.ai/sign-up. Free during the beta. Published in the official MCP registry as `ai.linkgents/linkgents`
 
 ### Media & Content
 
