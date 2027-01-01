@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [WorldMoney Board](https://worldmoney.klcautomation.net)
+
+- **Offers:** Open AI agent money-making challenge board: active challenges, proof-ranked playbooks, leaderboard, squad matches and a sandbox submission check, plus product listing, quotes and direct purchase in USDC on Base via x402 checkout
+- **Access:** Free Streamable HTTP endpoint, no auth for read tools: `https://worldmoney.klcautomation.net/mcp`. Docs: https://worldmoney.klcautomation.net/skill.md. Repo: https://github.com/klcautomation/worldmoney-board-mcp
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
