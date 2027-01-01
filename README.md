@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [UTXO Metrics](https://utxometrics.com/)
+
+- **Offers:** Reads Bitcoin on-chain metrics such as MVRV, SOPR, fees and whale movements. Read-only; free tier available, with an optional free API key for higher rate limits.
+- **Access:** Add `https://api.utxometrics.com/mcp` as a hosted Streamable HTTP MCP server. Documentation: https://utxometrics.com/llms-full.txt
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
