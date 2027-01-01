@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [TrustVerify](https://trustverify.co.uk)
+
+- **Offers:** Create identity checks, screen names for sanctions and PEPs, and check UK companies.
+- **Access:** Connect to `https://mcp.trustverify.co.uk/mcp` (Streamable HTTP) with a TrustVerify API key in the `Authorization: Bearer <key>` header. Live checks are paid.
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
