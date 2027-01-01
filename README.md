@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Peptides For Pets](https://peptidesfor.dog/ai/connect/)
+
+- **Offers:** Seven checks on shops that sell peptides for dogs, cats and horses, and look-ups of peptides and pet conditions with their sources; no doses
+- **Access:** Connect to `https://peptidesfor.dog/api/mcp/` with a Streamable HTTP client. Free, with no account or API key
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
