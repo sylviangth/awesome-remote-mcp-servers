@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [EspeleoWorld](https://espeleoworld.com/)
+
+- **Offers:** Search European cave records by location, compare depths and lengths, and retrieve photos, topographic surveys and exploration history.
+- **Access:** Connect to `https://espeleoworld.com/mcp` over Streamable HTTP. Free, read-only and available without an account or API key. [Setup instructions](https://github.com/planadecu/espeleoworld-plugins#connect).
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
