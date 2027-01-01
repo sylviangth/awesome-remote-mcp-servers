@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [NoIDeSim eSIM MCP](https://www.noidesim.com/api-docs-for-ai)
+
+- **Offers:** Search travel eSIM destinations and data plans for 180+ countries, then create an order paid with crypto or Telegram Stars and check its status to get the eSIM activation details; no account or ID needed
+- **Access:** Server available at `https://www.noidesim.com/mcp` (Streamable HTTP), no authentication required; you pay only for the eSIM you order
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
