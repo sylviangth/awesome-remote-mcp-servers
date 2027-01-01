@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [InvoMCP](https://invomcp.eu/)
+
+- **Offers:** Validates XRechnung, ZUGFeRD and Peppol invoices and explains validation errors. See the website for pricing.
+- **Access:** Add `https://mcp.invomcp.eu/mcp` as a hosted Streamable HTTP MCP server. Documentation: https://invomcp.eu/llms-full.txt
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
