@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [PC LAB 24 Agent Engineering](https://engineering-mcp.pclab-24.com/)
+
+- **Offers:** Diagnose coding agent failures, check release evidence and estimate workflow costs.
+- **Access:** Connect via Streamable HTTP at `https://engineering-mcp.pclab-24.com/mcp` without an account or API key. Free to use.
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
@@ -803,6 +808,11 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
+
+#### [PC LAB 24 Business Services](https://business-mcp.pclab-24.com/)
+
+- **Offers:** Compare service packages in Dushanbe, review consultation briefs and plan marketing measurement.
+- **Access:** Connect via Streamable HTTP at `https://business-mcp.pclab-24.com/mcp` without an account or API key. Free to query. Agency services are priced separately.
 
 ### Search & Data Extraction
 
@@ -1219,6 +1229,11 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
+
+#### [PC LAB 24 Creative Studio](https://creative-mcp.pclab-24.com/)
+
+- **Offers:** Compare video models, prepare media briefs and request temporary offers for production.
+- **Access:** Connect via Streamable HTTP at `https://creative-mcp.pclab-24.com/mcp` without an account or API key. Free planning. Optional purchases require confirmation and payment in Telegram Stars.
 
 ### Payments & Commerce
 
