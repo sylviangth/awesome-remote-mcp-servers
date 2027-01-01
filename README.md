@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [AskTender](https://asktender.com.au/)
+
+- **Offers:** Searches Australian government tenders, contract awards, buyers and suppliers. Some tools are available anonymously; full use requires OAuth or an API key. Paid plans from A$49/month plus GST.
+- **Access:** Add `https://mcp.asktender.com.au` as a hosted Streamable HTTP MCP server. Documentation: https://asktender.com.au/llms-full.txt
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
