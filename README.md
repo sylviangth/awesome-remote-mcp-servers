@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [Haszno](https://haszno.com/en/mcp)
+
+- **Offers:** Tools for online stores on WooCommerce, Shopify or Medusa: read orders, products and stock, rewrite product texts with a preview before saving, and read SEO and market data (market data is fullest for Hungary)
+- **Access:** Add `https://haszno.com/api/mcp` (Streamable HTTP) as a remote MCP server and sign in with OAuth 2.1, read-only or with write access. Free plan available, paid plans above it
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
