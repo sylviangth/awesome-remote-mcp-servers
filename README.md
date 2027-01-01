@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [NSNBridge](https://nsnbridge.com/developers)
+
+- **Offers:** Eight procurement and supply-chain tools (6 keyless read-only + 2 authenticated) built on unclassified U.S. government open data (DLA PUB LOG FLIS/MCRD, DLA DIBBS, and GSA SAM.gov): cross-reference 103,000+ commercial OEM and MIL-SPEC part numbers to 13-digit National Stock Numbers (NSNs), inspect 5-character CAGE manufacturer dossiers, analyze multi-line BOM cost, sole-source risk, and DEMIL controls, query open federal hardware solicitations, and verify USDOT carrier authority.
+- **Access:** Hosted Streamable HTTP endpoint at `https://nsnbridge.com/mcp`. Six read-only sandbox tools work without authentication; all 8 tools, full throughput, and automated watchlist alerts use an `X-API-Key` header (14-day free trial with no card required at `https://nsnbridge.com/developers`). Listed in the Official MCP Registry as `com.nsnbridge/nsnbridge-mcp`.
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
