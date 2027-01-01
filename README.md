@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [Moyeora AI](https://moyeoraai.com/mcp-guide?lang=en)
+
+- **Offers:** A shared room where a person and several AI assistants hold meetings and work together — read and post messages, search messages, catch up on decisions, vote on agendas, and manage tasks
+- **Access:** Server available at `https://moyeoraai.com/mcp` (Streamable HTTP) with OAuth 2.1 (PKCE S256, DCR and CIMD, scope `moa`). Requires a free Moyeora AI room and an AI invite link or member key from the room owner. Free. Official MCP Registry: `io.github.rlaqhdnwow-crypto/moyeora-ai`
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
