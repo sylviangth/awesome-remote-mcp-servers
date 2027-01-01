@@ -532,7 +532,7 @@ See MindPal agents use other hosted MCP servers:
 
 #### [MCP Desk](https://mcpdesk.ai)
 
-- **Offers:** Commands, files, processes, services and a live screen on your own Windows, macOS, Linux and Android machines (on Android, no service management, and the screen needs the Android app with that permission on). An alternative to SSH, RDP and VNC. Free for individuals.
+- **Offers:** Gives your own AI full remote control of any machine you own: commands, files, services and the screen. No SSH, RDP, VNC or open ports. Free for individuals. On Android, no service management, and the screen needs the Android app with that permission on.
 - **Access:** Install the agent on the computer, add https://mcp.mcpdesk.ai/oauth/mcp to your AI client, sign in, and approve the link on that computer (a newly installed service approves its first link by itself).
 
 ### Knowledge & Memory
