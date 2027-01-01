@@ -586,8 +586,8 @@ See MindPal agents use other hosted MCP servers:
 
 #### [Brevily MCP](https://brevily.com/mcp)
 
-- **Offers:** Short links on custom domains, bulk link creation (up to 100 in one call), click analytics, lifetime value and cohort reads, broken-link diagnostics, QR code styling, and live API/webhook documentation (17 tools; free and paid plans)
-- **Access:** Server available at `https://console.brevily.com/api/mcp` (Streamable HTTP) with API key authentication (`x-api-key` and `x-api-secret` headers); 3 help tools work without a key. Docs at [console.brevily.com/docs/mcp](https://console.brevily.com/docs/mcp)
+- **Offers:** Short links on custom domains, bulk link creation (up to 100 in one call), click analytics, lifetime value and cohort reads, broken-link diagnostics, QR code styling, and live API/webhook documentation (38 tools; free and paid plans)
+- **Access:** Server available at `https://api.brevily.com/mcp` (Streamable HTTP) with OAuth sign-in or API key authentication (`x-api-key` and `x-api-secret` headers); 3 help tools work without a key at `https://api.brevily.com/help/mcp`. Docs at [brevily.com/mcp](https://brevily.com/mcp)
 
 #### [datavessel MCP](https://datavessel.io/mcp)
 
