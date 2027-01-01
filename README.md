@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [iShine B2B Catalog MCP](https://iplmanufacturer.com/)
+
+- **Offers:** B2B product catalogue, MOQ and order terms, return policy and per-model certification scope for iShine (Shenzhen iShine Technology Co., Ltd.), an OEM/ODM maker of home-use IPL hair-removal and LED light-therapy devices. 14 tools, free. Read-only lookups need no account or API key; factory pricing and custom-project submissions need an iShine-issued key.
+- **Access:** Server available at `https://mcp.iplmanufacturer.com/mcp` (Streamable HTTP) — connect with just the URL. Public repo at [ishine-b2b-mcp](https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp)
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
