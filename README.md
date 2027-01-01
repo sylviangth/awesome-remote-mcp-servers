@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [AppXpose](https://appxpose.app/connector)
+
+- **Offers:** Privacy facts about Android apps: which permissions ask the user first and which are granted silently, which tracking SDKs were found, and whether the Google Play data safety label fits the app. Two read-only tools, covering only apps seen on at least three phones
+- **Access:** Free Streamable HTTP endpoint at `https://api.appxpose.app/mcp`; no account or API key required. Setup for each client: [GitHub](https://github.com/Bahoz420/appxpose-mcp)
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
