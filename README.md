@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [Krate](https://krate.tech)
+
+- **Offers:** Compile, check and host an app the assistant wrote, returning a link that opens it in any browser and a file that runs on macOS, Windows and Linux; also search the public app gallery
+- **Access:** Add `https://hub.krate.tech/mcp` as a remote MCP server (Streamable HTTP). Searching needs no account, building asks for a free OAuth sign-in. [Setup guide](https://krate.tech/docs/pages/make-an-app-with-claude.html)
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
