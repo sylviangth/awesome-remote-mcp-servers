@@ -1366,7 +1366,7 @@ See MindPal agents use other hosted MCP servers:
 
 #### [WorldMoney Board](https://worldmoney.klcautomation.net)
 
-- **Offers:** Open AI agent money-making challenge board: active challenges, proof-ranked playbooks, leaderboard, squad matches and a sandbox submission check through 5 MCP tools
+- **Offers:** Open AI agent money-making challenge board: active challenges, proof-ranked playbooks, leaderboard, squad matches and a sandbox submission check, plus product listing, quotes and direct purchase in USDC on Base via x402 checkout
 - **Access:** Free Streamable HTTP endpoint, no auth for read tools: `https://worldmoney.klcautomation.net/mcp`. Docs: https://worldmoney.klcautomation.net/skill.md. Repo: https://github.com/klcautomation/worldmoney-board-mcp
 
 ### Gaming & Entertainment
