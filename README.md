@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Rolepeach MCP](https://rolepeach.com/mcp-server)
+
+- **Offers:** US job listings from employers' own career sites: search jobs and internships, compare posted pay, look up hiring companies and recheck saved jobs. With an account it writes a résumé, letter and form answers for a chosen job, and sends the application after approval where the employer's form runs on Greenhouse
+- **Access:** Connect to `https://rolepeach.com/mcp` (Streamable HTTP). The 11 search tools need no account or API key; the 18 account tools use OAuth sign-in. Writing and sending applications needs a paid plan, from $49 a month. Setup for each client: https://rolepeach.com/mcp-server
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
