@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Declara5472](https://declara5472.com/en?utm_source=github-sylviangth-declara5472)
+
+- **Offers:** Declara5472 (declara5472.com) helps foreign owners of single-member US LLCs check which Form 5472 and pro forma 1120 filings are due, get a filing quote, and check an existing order. The service files these IRS forms through a PTIN preparer for a one-time fee.
+- **Access:** Connect to https://declara5472.com/mcp over Streamable HTTP; no sign-in required. MCP checks and quotes are free. Filing is a paid service. Documentation: https://declara5472.com/agents?utm_source=github-sylviangth-declara5472
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
