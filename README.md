@@ -147,6 +147,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** One remote MCP endpoint connecting AI agents (Codex, Claude Code, Cursor, ChatGPT, and other MCP clients) to 1,000+ apps and 400+ expert-built Skills, with shared Vault-protected credentials, cost preflight, and a full audit trail
 - **Access:** Sign in at [aident.ai](https://aident.ai), then connect MCP clients to `https://loadout.aident.ai/mcp` (streamable HTTP + OAuth). Setup prompt: `Follow https://aident.ai/SETUP.md`
 
+#### [Ace MCP](https://tryacee.com/developers)
+
+- **Offers:** Finds and runs actions in the apps you connected to Ace, such as Gmail, Slack, GitHub and Notion, and watches them for events (11 tools)
+- **Access:** Create a free Ace account, connect your apps, make a key at [tryacee.com/developers](https://tryacee.com/developers), and use `https://tryacee.com/mcp` with `Authorization: Bearer <key>`
+
 ### Cloud Platforms
 
 #### [FFxF MCP](https://ffxf.net/agents)
@@ -530,6 +535,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [Utah MCP](https://aithatsee.com/docs/mcp)
+
+- **Offers:** Web search and page reading, a cloud browser, a cloud Linux computer and chat with Utah's models (17 tools)
+- **Access:** Make a Utah API key, then use `https://aithatsee.com/utah/mcp` with `Authorization: Bearer <key>`. Calls count against the account's plan
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
@@ -803,6 +813,11 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
+
+#### [Business Site Audit](https://github.com/mthburnsbarber-web/black-label-plugins/tree/main/business-site-audit-mcp)
+
+- **Offers:** Read-only check of one public page, its robots.txt and its sitemap for crawl and indexing problems, with a source URL and a fix for each finding
+- **Access:** Free, no account or key. Endpoint: `https://audit-mcp.blacklabelbots.com/mcp`
 
 ### Search & Data Extraction
 
