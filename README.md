@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Opportify](https://www.opportify.ai/integrations/mcp)
+
+- **Offers:** 8 tools to check sign-ups, leads, email addresses and IP addresses for fraud and get a risk score with reasons, one at a time or as email and IP lists of up to 500 items with CSV or JSON export
+- **Access:** Connect to `https://mcp.opportify.ai/mcp` over Streamable HTTP and sign in with OAuth. Needs an Opportify account: paid service with a 14-day free trial, no credit card required. [Setup guide](https://www.opportify.ai/docs/integrations/mcp-connector/setup)
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
