@@ -67,6 +67,10 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Build and manage expert AI tools from Claude, ChatGPT, Codex or Cursor. You can create and edit AI agents and workflows, add knowledge sources (documents, web pages, files), attach tools such as web search, image generation, MCP servers and connected apps, and publish agents as chatbots or workflows as forms with links and embed code. You can also read agent chats and workflow runs, find unanswered questions, and start new chats or runs. The assistant asks before every change
 - **Access:** Server available at `https://mcp.mindpal.space/mcp` (Streamable HTTP) with OAuth sign-in: choose a workspace and click Allow. Scripts can send a workspace API key as a Bearer token instead. Connecting is free on every MindPal plan, including Free; chats and workflow runs use workspace credits. [Setup guide](https://docs.mindpal.space/mcp)
 
+#### [Veselo AI MCP](https://veselo.ai/en/connect)
+
+- **Offers:** 13 multimodal AI tools (video & image generation, TTS, STT, semantic rerank, and 306+ LLMs) directly inside Claude, ChatGPT, OpenCode, Claude Code, Cursor, and VS Code.
+- **Access:** Server available at `https://veselo.ai/mcp` (Streamable HTTP) with keyless OAuth 2.1 (PKCE + DCR) or Bearer API key authentication.
 #### [Zapier MCP](https://zapier.com/mcp)
 
 - **Offers:** Access to 7,000+ apps with fine-grained control over individual actions
