@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Consentoak](https://consentoak.com/)
+
+- **Offers:** Read-only tools to scan public websites for cookies and tracker scripts, generate a cookie banner configuration, and read consent statistics. Free plan available.
+- **Access:** Add `https://consentoak.com/mcp` as a hosted Streamable HTTP MCP server. Site scanning and banner configuration need no key; consent statistics require the site API key. Documentation: https://consentoak.com/docs.html
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
