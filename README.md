@@ -584,6 +584,11 @@ See MindPal agents use other hosted MCP servers:
 
 ### Marketing & CRM
 
+#### [Brevily MCP](https://brevily.com/mcp)
+
+- **Offers:** Short links on custom domains, bulk link creation (up to 100 in one call), click analytics, lifetime value and cohort reads, broken-link diagnostics, QR code styling, and live API/webhook documentation (38 tools; free and paid plans)
+- **Access:** Server available at `https://api.brevily.com/mcp` (Streamable HTTP) with OAuth sign-in or API key authentication (`x-api-key` and `x-api-secret` headers); 3 help tools work without a key at `https://api.brevily.com/help/mcp`. Partners & agencies endpoint: `https://api.brevily.com/partners/mcp`. Docs at [brevily.com/mcp](https://brevily.com/mcp) and [psionic-ventures/brevily-mcp](https://github.com/psionic-ventures/brevily-mcp)
+
 #### [datavessel MCP](https://datavessel.io/mcp)
 
 - **Offers:** Read **and write** access to a full marketing & ecommerce stack — Google Analytics, Search Console, Google & Meta Ads, Shopify, WooCommerce, Shopware, Slack and LinkedIn (100+ tools across 10 connectors). BYOK
