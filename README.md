@@ -804,6 +804,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Marketplace for sponsored posts on X. Search X creators who fit what a brand sells with suggested pricing, send offers, track clicks and sales via tracked links, and estimate the value of one sponsored post on any X account (`get_influencer_value`, no auth required). Free to join; 20% fee on completed paid offers
 - **Access:** Streamable HTTP endpoint at `https://transformer.gg/mcp` (docs: https://transformer.gg/docs). Public tools work with no sign-up; brand and creator tools use a workspace API key from the Transformer.gg dashboard
 
+#### [BasinVault Sales MCP](https://mcp.basinvault.com/mcp)
+
+- **Offers:** Hosted remote MCP server for BasinVault, oil and gas operations software for frac and oilfield service companies. Tools cover Company Vault, Equipment Manager, industries, free field utilities, pricing and FAQs. Commercial product; the sales MCP endpoint itself needs no auth.
+- **Access:** Connect to `https://mcp.basinvault.com/mcp` over Streamable HTTP. No authentication. Docs: https://mcp.basinvault.com/mcp
+
 ### Search & Data Extraction
 
 #### [Apify Actors MCP](https://mcp.apify.com/)
