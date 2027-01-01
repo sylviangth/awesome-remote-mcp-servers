@@ -1083,6 +1083,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [SuperMailbox](https://supermailbox.app/)
+
+- **Offers:** Search connected Gmail, Outlook, iCloud Mail, Yahoo, Fastmail, and IMAP inboxes; read messages, create drafts, and make separately permissioned mail changes.
+- **Access:** Connect a mailbox, then authorize an OAuth Streamable HTTP MCP client at `https://api.supermailbox.app/mcp`. MCP requires a paid plan. [Setup guide](https://supermailbox.app/use-supermailbox-with-ai)
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
