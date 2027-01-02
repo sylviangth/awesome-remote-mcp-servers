@@ -991,6 +991,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search the AI agent and MCP server catalog by task or name, then open matching profiles for details and source links.
 - **Access:** Connect to `https://mcp.agentlist.io/?listing=sylviangth-remote` with a Streamable HTTP MCP client. Free to use without an account or API key.
 
+#### [Freehandy](https://freehandy.me/mcp)
+
+- **Offers:** Find home repair contractors by trade and location in public state records, then check license numbers, expiration dates and verification links.
+- **Access:** Connect to `https://freehandy.me/mcp` over Streamable HTTP. Free, read-only and available without an account or API key.
+
 ### Communication & Collaboration
 
 #### [DialMCP](https://dialmcp.com)
