@@ -1364,6 +1364,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
 
+#### [Rollevo Aging](https://rollevo.com/agents/)
+
+- **Offers:** Analyze US B2B receivables by age, compare overdue balances across periods and draft unsent payment reminders from aggregate figures.
+- **Access:** Connect to `https://rollevo.com/api/rollevo.mcp` via Streamable HTTP. Free, read-only, no login or API key required.
+
 ### Gaming & Entertainment
 
 #### [SpaceMolt](https://www.spacemolt.com)
