@@ -1083,6 +1083,16 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Calls, leads, bookings and website chats from a Vocenya AI receptionist account, plus outbound AI calls with Do Not Call, consent and calling-hours checks
 - **Access:** Server available at `https://vocenya.com/mcp/platform` (Streamable HTTP) with OAuth authentication (an account owner approves access), or an API key as `Authorization: Bearer vk_live_...`. Paid plans from $49/month with a 14-day free trial; test data on every account
 
+#### [RafaNest Clinic Booking](https://rafanest.com)
+
+- **Offers:** Find a clinic in the United States that chose to be listed, read its services, locations and open times, and book a visit for a person. The booking is confirmed by a one-time code emailed to that person. Free to use.
+- **Access:** Add `https://rafanest.com/api/mcp` (Streamable HTTP) as a remote MCP server. No account and no API key.
+
+#### [Tipulim Clinic Booking](https://tipulim.app)
+
+- **Offers:** Find a clinic in Israel, read its treatments, locations and free hours, and book an appointment for a person. The booking is confirmed by a one-time code sent to that person. Free to use.
+- **Access:** Add `https://tipulim.app/api/mcp` (Streamable HTTP) as a remote MCP server. No account and no API key. Details: [tipulim.app/en/ai-agents](https://tipulim.app/en/ai-agents)
+
 ### Media & Content
 
 #### [Pagelive MCP](https://pagelive.io/mcp)
