@@ -1282,6 +1282,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Read-only ecommerce research tools for Amazon, TikTok Shop and other marketplaces (product, keyword, competitor and trend data) over a hosted Streamable HTTP endpoint
 - **Access:** Create a Nexscope API key at nexscope.ai and connect to `https://api.nexscope.ai/mcp` (also listed in the official MCP Registry as `io.github.nexscope/ecommerce`); usage is credit-based
 
+#### [Renviq](https://renviq.io/en/ai-assistants)
+
+- **Offers:** Vehicle rental management for independent car, motorbike, scooter and boat fleets: check availability and quote a rental, create and confirm bookings, import vehicles and customers, send rental agreements for signature, and see unpaid balances (25 tools)
+- **Access:** Server available at `https://renviq.io/api/v1/mcp` (Streamable HTTP) with OAuth 2.1 sign-in (dynamic client registration) using your Renviq account. Included in every plan; free plan for up to 2 vehicles, paid plans from €49/month
+
 ### Finance & Crypto
 
 #### [IPO Radar](https://ipogmpradar.com/mcp-server)
