@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [GenPlenty MCP](https://genplenty.com/)
+
+- **Offers:** Quote, generate and retrieve images or videos from a coding agent. Quotes are free and approved renders use paid subscription credits.
+- **Access:** Connect to `https://genplenty.com/api/mcp` over Streamable HTTP and sign in with OAuth. See the [client setup guide](https://github.com/CreativeValue/genplenty-mcp).
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
