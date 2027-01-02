@@ -582,6 +582,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 18 tools to list, search, add, edit and practise words in the user's own Lexpad vocabulary notebook; quiz answers given in chat are recorded as practice and move each word's review schedule. Free on every Lexpad plan within fair-use limits
 - **Access:** Add `https://api.lexpad.app/mcp` as a custom connector in ChatGPT or Claude (or `claude mcp add --transport http lexpad https://api.lexpad.app/mcp`) and approve on a Lexpad page (OAuth 2.1 with PKCE); needs a free Lexpad account
 
+#### [Revy ASO](https://revy-aso.revyaso.workers.dev/)
+
+- **Offers:** App Store review and keyword intelligence for any storefront (kr, jp, us and more): search apps, read public reviews, mine pain-point insights from review text, and track keyword rank snapshots over time, without an App Store Connect account
+- **Access:** Streamable HTTP endpoint `https://revy-aso.revyaso.workers.dev/mcp` (8 tools: search_apps, get_app, get_reviews, review_insights, keyword_rank, rank_history, compare_apps, get_account). Keyless trial 25 credits/day per IP; free key 100 credits/month via `POST https://revy-aso.revyaso.workers.dev/v1/keys`; credit packs from $9. Docs: https://revy-aso.revyaso.workers.dev/v1/docs
+
 ### Marketing & CRM
 
 #### [datavessel MCP](https://datavessel.io/mcp)
