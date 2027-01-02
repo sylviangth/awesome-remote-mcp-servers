@@ -530,6 +530,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Search production errors, read stack traces and breadcrumbs, check project health and resolve an error with the fixing commit, so a coding agent can fix what broke
 - **Access:** Add https://runheed.com/api/mcp as a remote MCP server and sign in with OAuth, or send an agent key as a bearer token; a demo server with sample errors needs no account at https://runheed.com/api/mcp/demo. Paid plans from $29/month with a 7-day trial
 
+#### [Trustline](https://trustline.app)
+
+- **Offers:** E-signature API and MCP server for AI agents. Create documents from scratch or use existing PDFs, send them for e-signature, and track them until signed.
+- **Access:** Connect to `https://trustline.app/api/mcp` (Streamable HTTP) and sign in with OAuth 2.1, or send a Trustline API key as a Bearer token. Paid subscription with a time-limited trial. Docs: [trustline.app/docs/agents](https://trustline.app/docs/agents)
+
 ### Knowledge & Memory
 
 #### [Supermemory MCP](https://mcp.supermemory.ai/)
