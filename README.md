@@ -2,11 +2,11 @@
 
 A curated list of remote Model Context Protocol (MCP) Servers accessible via a simple URL endpoint.
 
-🚀 <!-- MCP_COUNT -->**259 MCP servers**<!-- /MCP_COUNT --> 🔥 ready for instant integration!
+🚀 <!-- MCP_COUNT -->**260 MCP servers**<!-- /MCP_COUNT --> 🔥 ready for instant integration!
 
 <div align="center">
 
-![MCP Servers](https://img.shields.io/badge/MCP%20Servers-259-brightgreen?style=for-the-badge&logo=server&logoColor=white)
+![MCP Servers](https://img.shields.io/badge/MCP%20Servers-260-brightgreen?style=for-the-badge&logo=server&logoColor=white)
 ![Categories](https://img.shields.io/badge/Categories-13-blue?style=for-the-badge&logo=folder&logoColor=white)
 ![Zero Setup](https://img.shields.io/badge/Zero%20Setup-✅-success?style=for-the-badge&logo=rocket&logoColor=white)
 ![Instant Integration](https://img.shields.io/badge/Instant%20Integration-⚡-yellow?style=for-the-badge&logo=zap&logoColor=white)
@@ -1363,6 +1363,11 @@ See MindPal agents use other hosted MCP servers:
 
 - **Offers:** Read-only tools for US homeowners to estimate home equity, compare borrowing options, and look up HELOC rate ranges and lenders in California and Florida.
 - **Access:** Connect to `https://mcp.alauda.ai/mcp` using Streamable HTTP. Public tools are free to use and support anonymous access.
+
+#### [MyLastWill](https://mylastwill.org)
+
+- **Offers:** Free 501(c)(3) nonprofit U.S. estate-planning toolkit with 15 public tools covering state-specific will execution, 51-state probate and intestacy statutes, IRS 501(c)(3) charity EIN lookup, shadow-estate audits, and pre-tax IRA charitable tax-alpha calculations (IRC § 691 vs. § 1014). 100% free forever with zero accounts or cloud storage.
+- **Access:** Connect your MCP client to `https://mylastwill.org/mcp` via Streamable HTTP (no authentication required). See the [agent docs](https://mylastwill.org/agents/) and [official server card](https://mylastwill.org/.well-known/mcp/server-card.json) for setup and tool details.
 
 ### Gaming & Entertainment
 
