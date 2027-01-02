@@ -373,6 +373,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** 19 deterministic home, garden, and DIY material calculators (concrete, paint, mulch, soil, gravel, roof pitch, roofing, tile, flooring, drywall, deck, fence, stairs, square footage, wallpaper, pavers, grass seed, curtains) with US & metric unit conversions.
 - **Access:** Free public endpoint at `https://tidyuse.com/mcp` (Streamable HTTP); no account or API key required. Docs at https://tidyuse.com/mcp-server/
 
+#### [Medicare NPI & Provider Data MCP](https://medicare-npi-mcp-hub.pages.dev/)
+
+- **Offers:** US public Medicare and NPI data lookup: NPI provider search, billing-provider verification, 2020–2024 Medicare payment statistics, and ICD-10-CM/HCPCS code search (5 read-only tools)
+- **Access:** Hosted Streamable HTTP endpoint at `https://medicare-npi-mcp.mcpize.run/mcp`; sign in with OAuth 2.1 via MCPize (anonymous requests return HTTP 401 by design). Free; docs at https://medicare-npi-mcp-hub.pages.dev/
+
 ### Developer Tools
 
 #### [Linear MCP](https://linear.app/docs/mcp)
